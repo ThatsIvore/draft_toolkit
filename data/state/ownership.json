@@ -307,9 +307,9 @@
     "status": "a",
     "owner_raw": null,
     "owner_entry_id": null,
-    "chance_next_round": 100,
-    "news": "",
-    "news_added": "2026-11-11T01:00:09.173434Z"
+    "chance_next_round": 0,
+    "news": "Suspended until 5 Dec",
+    "news_added": "2026-11-28T21:00:05.849057Z"
   },
   {
     "player_id": 442,
@@ -4012,9 +4012,9 @@
     "status": "a",
     "owner_raw": null,
     "owner_entry_id": null,
-    "chance_next_round": null,
-    "news": "",
-    "news_added": null
+    "chance_next_round": 25,
+    "news": "Groin injury - 25% chance of playing",
+    "news_added": "2026-11-28T23:00:06.007355Z"
   },
   {
     "player_id": 318,
@@ -4818,9 +4818,9 @@
     "status": "a",
     "owner_raw": null,
     "owner_entry_id": null,
-    "chance_next_round": 100,
-    "news": "",
-    "news_added": "2026-10-17T15:00:07.992801Z"
+    "chance_next_round": 75,
+    "news": "Knock - 75% chance of playing",
+    "news_added": "2026-11-28T21:00:05.558457Z"
   },
   {
     "player_id": 141,
