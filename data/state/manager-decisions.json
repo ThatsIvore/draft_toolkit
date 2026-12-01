@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-01T02:18:39.552965+00:00",
+  "updated_at": "2026-12-01T22:43:30.056244+00:00",
   "managers": {
     "307364": {
       "transactions": [
@@ -595,14 +595,15 @@
           ],
           "value_delta": -3.3,
           "outcome": {
-            "status": "pending",
+            "status": "stopped",
             "observed_gameweeks": 2,
             "target_gameweeks": 4,
             "points_gain": -19.0,
             "incoming_started_points": 2.0,
             "incoming_starts": 2,
             "excess_points_per_player_week": -3.43
-          }
+          },
+          "ended_gameweek": 14
         },
         {
           "evaluation_version": 1,
@@ -650,6 +651,46 @@
             "incoming_started_points": 6.0,
             "incoming_starts": 1,
             "excess_points_per_player_week": 5.3
+          }
+        },
+        {
+          "evaluation_version": 1,
+          "eligible": true,
+          "expected_gains": {
+            "14": 0.9,
+            "15": 0.9,
+            "16": 1.5,
+            "17": 1.6
+          },
+          "observations": {},
+          "fingerprint": "2026-12-01T22:43:30.056244+00:00:14:16:45",
+          "captured_at": "2026-12-01T22:43:30.056244+00:00",
+          "gameweek": 14,
+          "adds": [
+            {
+              "player_id": 16,
+              "player": "Madueke",
+              "position": "MID",
+              "roster_score": 79.3
+            }
+          ],
+          "drops": [
+            {
+              "player_id": 45,
+              "player": "McGinn",
+              "position": "MID",
+              "roster_score": 75.7
+            }
+          ],
+          "value_delta": 3.6,
+          "outcome": {
+            "status": "pending",
+            "observed_gameweeks": 0,
+            "target_gameweeks": 4,
+            "points_gain": null,
+            "incoming_started_points": null,
+            "incoming_starts": 0,
+            "excess_points_per_player_week": null
           }
         }
       ],
@@ -7742,6 +7783,61 @@
       "to_team": "FC FC",
       "captured_at": "2026-12-01T02:18:39.552965+00:00",
       "gameweek": 13,
+      "source": "ownership snapshot"
+    },
+    {
+      "type": "add",
+      "player_id": 16,
+      "player": "Madueke",
+      "club": "ARS",
+      "from_team": "Free pool",
+      "to_team": "Vængir Júpíters",
+      "captured_at": "2026-12-01T22:43:30.056244+00:00",
+      "gameweek": 14,
+      "source": "ownership snapshot"
+    },
+    {
+      "type": "drop",
+      "player_id": 45,
+      "player": "McGinn",
+      "club": "AVL",
+      "from_team": "Vængir Júpíters",
+      "to_team": "Free pool",
+      "captured_at": "2026-12-01T22:43:30.056244+00:00",
+      "gameweek": 14,
+      "source": "ownership snapshot"
+    },
+    {
+      "type": "status_change",
+      "player_id": 67,
+      "player": "Rayan",
+      "club": "BOU",
+      "from_team": "Free pool",
+      "to_team": "Free pool",
+      "captured_at": "2026-12-01T22:43:30.056244+00:00",
+      "gameweek": 14,
+      "source": "ownership snapshot"
+    },
+    {
+      "type": "status_change",
+      "player_id": 427,
+      "player": "Mbeumo",
+      "club": "MUN",
+      "from_team": "Free pool",
+      "to_team": "Free pool",
+      "captured_at": "2026-12-01T22:43:30.056244+00:00",
+      "gameweek": 14,
+      "source": "ownership snapshot"
+    },
+    {
+      "type": "status_change",
+      "player_id": 675,
+      "player": "Proctor",
+      "club": "SUN",
+      "from_team": "Free pool",
+      "to_team": "Free pool",
+      "captured_at": "2026-12-01T22:43:30.056244+00:00",
+      "gameweek": 14,
       "source": "ownership snapshot"
     }
   ]
