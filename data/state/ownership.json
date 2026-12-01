@@ -1430,19 +1430,6 @@
     "news_added": "2026-09-01T13:12:39.210133Z"
   },
   {
-    "player_id": 453,
-    "player": "Barnes",
-    "club": "NEW",
-    "team_id": 17,
-    "position": "MID",
-    "status": "a",
-    "owner_raw": null,
-    "owner_entry_id": null,
-    "chance_next_round": null,
-    "news": "",
-    "news_added": null
-  },
-  {
     "player_id": 535,
     "player": "Alderete",
     "club": "SUN",
@@ -1451,9 +1438,9 @@
     "status": "a",
     "owner_raw": null,
     "owner_entry_id": null,
-    "chance_next_round": 100,
-    "news": "",
-    "news_added": "2026-11-27T09:30:06.176281Z"
+    "chance_next_round": 75,
+    "news": "Illness - 75% chance of playing",
+    "news_added": "2026-11-30T18:00:06.452930Z"
   },
   {
     "player_id": 516,
@@ -2167,7 +2154,7 @@
     "owner_raw": null,
     "owner_entry_id": null,
     "chance_next_round": 0,
-    "news": "Calf injury - Expected back 2 Dec",
+    "news": "Calf injury - Expected back 5 Dec",
     "news_added": "2026-09-21T13:30:09.030724Z"
   },
   {
@@ -2283,9 +2270,9 @@
     "status": "a",
     "owner_raw": null,
     "owner_entry_id": null,
-    "chance_next_round": 100,
-    "news": "",
-    "news_added": "2026-10-04T21:30:08.533022Z"
+    "chance_next_round": 50,
+    "news": "Illness - 50% chance of playing",
+    "news_added": "2026-11-30T16:30:06.615649Z"
   },
   {
     "player_id": 194,
@@ -2780,19 +2767,6 @@
     "chance_next_round": 100,
     "news": "",
     "news_added": "2026-08-18T17:00:08.385597Z"
-  },
-  {
-    "player_id": 86,
-    "player": "Lewis-Potter",
-    "club": "BRE",
-    "team_id": 4,
-    "position": "MID",
-    "status": "a",
-    "owner_raw": null,
-    "owner_entry_id": null,
-    "chance_next_round": null,
-    "news": "",
-    "news_added": null
   },
   {
     "player_id": 487,
@@ -4103,8 +4077,8 @@
     "status": "a",
     "owner_raw": null,
     "owner_entry_id": null,
-    "chance_next_round": 25,
-    "news": "Knee injury - 25% chance of playing",
+    "chance_next_round": 0,
+    "news": "Knee injury - Expected back 13 Dec",
     "news_added": "2026-11-29T17:00:06.022267Z"
   },
   {
@@ -7592,6 +7566,32 @@
     "news_added": null
   },
   {
+    "player_id": 427,
+    "player": "Mbeumo",
+    "club": "MUN",
+    "team_id": 16,
+    "position": "MID",
+    "status": "l",
+    "owner_raw": null,
+    "owner_entry_id": null,
+    "chance_next_round": null,
+    "news": "",
+    "news_added": null
+  },
+  {
+    "player_id": 67,
+    "player": "Rayan",
+    "club": "BOU",
+    "team_id": 3,
+    "position": "MID",
+    "status": "l",
+    "owner_raw": null,
+    "owner_entry_id": null,
+    "chance_next_round": null,
+    "news": "",
+    "news_added": null
+  },
+  {
     "player_id": 675,
     "player": "Proctor",
     "club": "SUN",
@@ -7865,6 +7865,19 @@
     "news_added": null
   },
   {
+    "player_id": 453,
+    "player": "Barnes",
+    "club": "NEW",
+    "team_id": 17,
+    "position": "MID",
+    "status": "o",
+    "owner_raw": 336654,
+    "owner_entry_id": 336654,
+    "chance_next_round": null,
+    "news": "",
+    "news_added": null
+  },
+  {
     "player_id": 114,
     "player": "Boscagli",
     "club": "BHA",
@@ -8125,6 +8138,19 @@
     "news_added": "2026-11-11T13:00:09.556609Z"
   },
   {
+    "player_id": 86,
+    "player": "Lewis-Potter",
+    "club": "BRE",
+    "team_id": 4,
+    "position": "MID",
+    "status": "o",
+    "owner_raw": 338272,
+    "owner_entry_id": 338272,
+    "chance_next_round": null,
+    "news": "",
+    "news_added": null
+  },
+  {
     "player_id": 368,
     "player": "Szoboszlai",
     "club": "LIV",
@@ -8253,19 +8279,6 @@
     "chance_next_round": 100,
     "news": "",
     "news_added": "2026-07-23T12:01:23.272929Z"
-  },
-  {
-    "player_id": 427,
-    "player": "Mbeumo",
-    "club": "MUN",
-    "team_id": 16,
-    "position": "MID",
-    "status": "o",
-    "owner_raw": 338272,
-    "owner_entry_id": 338272,
-    "chance_next_round": null,
-    "news": "",
-    "news_added": null
   },
   {
     "player_id": 57,
@@ -8520,19 +8533,6 @@
     "club": "SUN",
     "team_id": 20,
     "position": "GKP",
-    "status": "o",
-    "owner_raw": 336654,
-    "owner_entry_id": 336654,
-    "chance_next_round": null,
-    "news": "",
-    "news_added": null
-  },
-  {
-    "player_id": 67,
-    "player": "Rayan",
-    "club": "BOU",
-    "team_id": 3,
-    "position": "MID",
     "status": "o",
     "owner_raw": 336654,
     "owner_entry_id": 336654,
