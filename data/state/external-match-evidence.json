@@ -4,10 +4,10 @@
   "mode": "shadow",
   "status": "missing_api_key",
   "completed_gameweeks": [
-    9,
     10,
     11,
-    12
+    12,
+    13
   ],
   "mapped_appearances": 0,
   "unmapped_appearances": 0,
