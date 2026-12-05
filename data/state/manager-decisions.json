@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-05T07:55:27.153466+00:00",
+  "updated_at": "2026-12-05T17:15:56.137244+00:00",
   "managers": {
     "307364": {
       "transactions": [
@@ -5479,6 +5479,71 @@
           ],
           "value_delta": 45.1,
           "outcome": {
+            "status": "stopped",
+            "observed_gameweeks": 0,
+            "target_gameweeks": 4,
+            "points_gain": null,
+            "incoming_started_points": null,
+            "incoming_starts": 0,
+            "excess_points_per_player_week": null
+          },
+          "ended_gameweek": 15
+        },
+        {
+          "evaluation_version": 1,
+          "eligible": true,
+          "expected_gains": {
+            "15": 4.7,
+            "16": 4.9,
+            "17": 4.6,
+            "18": 4.1
+          },
+          "observations": {},
+          "fingerprint": "2026-12-05T17:15:56.137244+00:00:15:316,388,591:167,229,95",
+          "captured_at": "2026-12-05T17:15:56.137244+00:00",
+          "gameweek": 15,
+          "adds": [
+            {
+              "player_id": 316,
+              "player": "Emersonn",
+              "position": "FWD",
+              "roster_score": 56.9
+            },
+            {
+              "player_id": 388,
+              "player": "Guéhi",
+              "position": "DEF",
+              "roster_score": 82.7
+            },
+            {
+              "player_id": 591,
+              "player": "Enciso",
+              "position": "MID",
+              "roster_score": 62.8
+            }
+          ],
+          "drops": [
+            {
+              "player_id": 95,
+              "player": "O.Dango",
+              "position": "MID",
+              "roster_score": 86.5
+            },
+            {
+              "player_id": 167,
+              "player": "Delap",
+              "position": "FWD",
+              "roster_score": 29.7
+            },
+            {
+              "player_id": 229,
+              "player": "Tarkowski",
+              "position": "DEF",
+              "roster_score": 44.1
+            }
+          ],
+          "value_delta": 42.1,
+          "outcome": {
             "status": "pending",
             "observed_gameweeks": 0,
             "target_gameweeks": 4,
@@ -8565,6 +8630,160 @@
       "to_team": "Free pool",
       "captured_at": "2026-12-04T23:17:42.773281+00:00",
       "gameweek": 14,
+      "source": "ownership snapshot"
+    },
+    {
+      "type": "status_change",
+      "player_id": 16,
+      "player": "Madueke",
+      "club": "ARS",
+      "from_team": "Free pool",
+      "to_team": "Free pool",
+      "captured_at": "2026-12-05T17:15:56.137244+00:00",
+      "gameweek": 15,
+      "source": "ownership snapshot"
+    },
+    {
+      "type": "drop",
+      "player_id": 95,
+      "player": "O.Dango",
+      "club": "BRE",
+      "from_team": "Gooseboys",
+      "to_team": "Free pool",
+      "captured_at": "2026-12-05T17:15:56.137244+00:00",
+      "gameweek": 15,
+      "source": "ownership snapshot"
+    },
+    {
+      "type": "status_change",
+      "player_id": 116,
+      "player": "Dunk",
+      "club": "BHA",
+      "from_team": "Free pool",
+      "to_team": "Free pool",
+      "captured_at": "2026-12-05T17:15:56.137244+00:00",
+      "gameweek": 15,
+      "source": "ownership snapshot"
+    },
+    {
+      "type": "status_change",
+      "player_id": 127,
+      "player": "Gomez",
+      "club": "BHA",
+      "from_team": "Free pool",
+      "to_team": "Free pool",
+      "captured_at": "2026-12-05T17:15:56.137244+00:00",
+      "gameweek": 15,
+      "source": "ownership snapshot"
+    },
+    {
+      "type": "status_change",
+      "player_id": 129,
+      "player": "Ayari",
+      "club": "BHA",
+      "from_team": "Free pool",
+      "to_team": "Free pool",
+      "captured_at": "2026-12-05T17:15:56.137244+00:00",
+      "gameweek": 15,
+      "source": "ownership snapshot"
+    },
+    {
+      "type": "drop",
+      "player_id": 167,
+      "player": "Delap",
+      "club": "NFO",
+      "from_team": "Gooseboys",
+      "to_team": "Free pool",
+      "captured_at": "2026-12-05T17:15:56.137244+00:00",
+      "gameweek": 15,
+      "source": "ownership snapshot"
+    },
+    {
+      "type": "status_change",
+      "player_id": 204,
+      "player": "Mitchell",
+      "club": "CRY",
+      "from_team": "Free pool",
+      "to_team": "Free pool",
+      "captured_at": "2026-12-05T17:15:56.137244+00:00",
+      "gameweek": 15,
+      "source": "ownership snapshot"
+    },
+    {
+      "type": "drop",
+      "player_id": 229,
+      "player": "Tarkowski",
+      "club": "EVE",
+      "from_team": "Gooseboys",
+      "to_team": "Free pool",
+      "captured_at": "2026-12-05T17:15:56.137244+00:00",
+      "gameweek": 15,
+      "source": "ownership snapshot"
+    },
+    {
+      "type": "add",
+      "player_id": 316,
+      "player": "Emersonn",
+      "club": "IPS",
+      "from_team": "Free pool",
+      "to_team": "Gooseboys",
+      "captured_at": "2026-12-05T17:15:56.137244+00:00",
+      "gameweek": 15,
+      "source": "ownership snapshot"
+    },
+    {
+      "type": "status_change",
+      "player_id": 369,
+      "player": "Ngumoha",
+      "club": "LIV",
+      "from_team": "Free pool",
+      "to_team": "Free pool",
+      "captured_at": "2026-12-05T17:15:56.137244+00:00",
+      "gameweek": 15,
+      "source": "ownership snapshot"
+    },
+    {
+      "type": "add",
+      "player_id": 388,
+      "player": "Guéhi",
+      "club": "MCI",
+      "from_team": "Free pool",
+      "to_team": "Gooseboys",
+      "captured_at": "2026-12-05T17:15:56.137244+00:00",
+      "gameweek": 15,
+      "source": "ownership snapshot"
+    },
+    {
+      "type": "status_change",
+      "player_id": 399,
+      "player": "Cherki",
+      "club": "MCI",
+      "from_team": "Free pool",
+      "to_team": "Free pool",
+      "captured_at": "2026-12-05T17:15:56.137244+00:00",
+      "gameweek": 15,
+      "source": "ownership snapshot"
+    },
+    {
+      "type": "status_change",
+      "player_id": 512,
+      "player": "Kudus",
+      "club": "TOT",
+      "from_team": "Free pool",
+      "to_team": "Free pool",
+      "captured_at": "2026-12-05T17:15:56.137244+00:00",
+      "gameweek": 15,
+      "source": "ownership snapshot"
+    },
+    {
+      "type": "add",
+      "player_id": 591,
+      "player": "Enciso",
+      "club": "IPS",
+      "from_team": "Free pool",
+      "to_team": "Gooseboys",
+      "captured_at": "2026-12-05T17:15:56.137244+00:00",
+      "gameweek": 15,
       "source": "ownership snapshot"
     }
   ]
