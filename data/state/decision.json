@@ -1,6 +1,6 @@
 {
   "schema_version": 4,
-  "captured_at": "2026-12-08T02:08:52.653647+00:00",
+  "captured_at": "2026-12-08T15:33:28.394208+00:00",
   "gameweek": 15,
   "scoring_gameweek": 14,
   "scoring_phase": "FINAL",
@@ -1305,7 +1305,7 @@
       "availability_score": 75.0,
       "expected_minutes": 43.7,
       "role_evidence": "HIGH",
-      "health_trend": "improving",
+      "health_trend": "stable",
       "recommendation": "PASS",
       "roster_score": 56.8,
       "stash_score": 46.4,
@@ -2705,7 +2705,7 @@
       "availability_score": 75.0,
       "expected_minutes": 15.0,
       "role_evidence": "LOW",
-      "health_trend": "improving",
+      "health_trend": "stable",
       "recommendation": "PASS",
       "roster_score": 38.5,
       "stash_score": 30.0,
@@ -4357,7 +4357,7 @@
       "availability_score": 75.0,
       "expected_minutes": 48.6,
       "role_evidence": "MEDIUM",
-      "health_trend": "worsening",
+      "health_trend": "stable",
       "recommendation": "PASS",
       "roster_score": 52.6,
       "stash_score": 39.8,
@@ -9901,7 +9901,7 @@
       "availability_score": 0.0,
       "expected_minutes": 0.0,
       "role_evidence": "HIGH",
-      "health_trend": "worsening",
+      "health_trend": "stable",
       "recommendation": "PASS",
       "roster_score": 28.0,
       "stash_score": 26.1,
@@ -20505,7 +20505,7 @@
       "15": {
         "baseline": {
           "model": "v0.3",
-          "captured_at": "2026-12-08T02:08:52.653647+00:00",
+          "captured_at": "2026-12-08T15:33:28.394208+00:00",
           "captured_phase": "SCHEDULED",
           "calibration_eligible": true,
           "exclusion_reason": null,
@@ -20614,7 +20614,7 @@
         },
         "challenger": {
           "model": "v0.3",
-          "captured_at": "2026-12-08T02:08:52.653647+00:00",
+          "captured_at": "2026-12-08T15:33:28.394208+00:00",
           "captured_phase": "SCHEDULED",
           "calibration_eligible": true,
           "exclusion_reason": null,
@@ -23677,13 +23677,7 @@
         ]
       }
     ],
-    "new_item_ids": [
-      "52b6ade8468257fc",
-      "127ea5abe8bb2024",
-      "ba80b2df7675546b",
-      "8dba535ac218308c",
-      "339a990cb21e742d"
-    ],
+    "new_item_ids": [],
     "changed_player_ids": [
       33,
       42,
