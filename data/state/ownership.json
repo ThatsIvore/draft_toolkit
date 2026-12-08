@@ -437,8 +437,8 @@
     "status": "a",
     "owner_raw": null,
     "owner_entry_id": null,
-    "chance_next_round": 50,
-    "news": "Unspecified injury - 50% chance of playing",
+    "chance_next_round": 75,
+    "news": "Unspecified injury - 75% chance of playing",
     "news_added": "2026-12-05T22:30:06.051830Z"
   },
   {
@@ -1139,8 +1139,8 @@
     "status": "a",
     "owner_raw": null,
     "owner_entry_id": null,
-    "chance_next_round": 0,
-    "news": "Hip injury - Unknown return date",
+    "chance_next_round": 75,
+    "news": "Hip injury - 75% chance of playing",
     "news_added": "2026-10-20T20:00:09.925594Z"
   },
   {
@@ -2075,9 +2075,9 @@
     "status": "a",
     "owner_raw": null,
     "owner_entry_id": null,
-    "chance_next_round": 100,
-    "news": "",
-    "news_added": "2026-10-31T14:00:08.592593Z"
+    "chance_next_round": 75,
+    "news": "Unspecified injury - 75% chance of playing",
+    "news_added": "2026-12-07T15:00:06.115927Z"
   },
   {
     "player_id": 307,
@@ -5455,8 +5455,8 @@
     "status": "a",
     "owner_raw": null,
     "owner_entry_id": null,
-    "chance_next_round": 50,
-    "news": "Hamstring injury - 50% chance of playing",
+    "chance_next_round": 0,
+    "news": "Hamstring injury - Unknown return date",
     "news_added": "2026-12-05T17:00:06.700257Z"
   },
   {
