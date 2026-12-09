@@ -333,8 +333,8 @@
     "status": "a",
     "owner_raw": null,
     "owner_entry_id": null,
-    "chance_next_round": 50,
-    "news": "Unspecified injury - 50% chance of playing",
+    "chance_next_round": 100,
+    "news": "",
     "news_added": "2026-12-05T19:00:06.023910Z"
   },
   {
@@ -437,8 +437,8 @@
     "status": "a",
     "owner_raw": null,
     "owner_entry_id": null,
-    "chance_next_round": 75,
-    "news": "Unspecified injury - 75% chance of playing",
+    "chance_next_round": 100,
+    "news": "",
     "news_added": "2026-12-05T22:30:06.051830Z"
   },
   {
@@ -723,8 +723,8 @@
     "status": "a",
     "owner_raw": null,
     "owner_entry_id": null,
-    "chance_next_round": 75,
-    "news": "Hamstring injury - 75% chance of playing",
+    "chance_next_round": 100,
+    "news": "",
     "news_added": "2026-12-06T10:00:05.141137Z"
   },
   {
@@ -8120,8 +8120,8 @@
     "status": "o",
     "owner_raw": 338272,
     "owner_entry_id": 338272,
-    "chance_next_round": 0,
-    "news": "Calf injury - Expected back 12 Dec",
+    "chance_next_round": 50,
+    "news": "Calf injury - 50% chance of playing",
     "news_added": "2026-11-22T16:30:05.520808Z"
   },
   {
