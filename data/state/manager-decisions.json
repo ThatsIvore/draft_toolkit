@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11T05:55:44.248754+00:00",
+  "updated_at": "2026-12-12T01:34:34.762737+00:00",
   "managers": {
     "307364": {
       "transactions": [
@@ -665,14 +665,15 @@
           ],
           "value_delta": -6.9,
           "outcome": {
-            "status": "pending",
+            "status": "stopped",
             "observed_gameweeks": 3,
             "target_gameweeks": 4,
             "points_gain": -1.0,
             "incoming_started_points": 6.0,
             "incoming_starts": 2,
             "excess_points_per_player_week": 1.2
-          }
+          },
+          "ended_gameweek": 15
         },
         {
           "evaluation_version": 1,
@@ -766,13 +767,66 @@
           ],
           "value_delta": -21.1,
           "outcome": {
-            "status": "pending",
+            "status": "stopped",
             "observed_gameweeks": 1,
             "target_gameweeks": 4,
             "points_gain": 0.0,
             "incoming_started_points": 5.0,
             "incoming_starts": 2,
             "excess_points_per_player_week": 1.8
+          },
+          "ended_gameweek": 15
+        },
+        {
+          "evaluation_version": 1,
+          "eligible": true,
+          "expected_gains": {
+            "15": 3.1,
+            "16": 2.3,
+            "17": 3.0,
+            "18": 2.7
+          },
+          "observations": {},
+          "fingerprint": "2026-12-12T01:34:34.762737+00:00:15:223,95:222,70",
+          "captured_at": "2026-12-12T01:34:34.762737+00:00",
+          "gameweek": 15,
+          "adds": [
+            {
+              "player_id": 95,
+              "player": "O.Dango",
+              "position": "MID",
+              "roster_score": 86.6
+            },
+            {
+              "player_id": 223,
+              "player": "Mateta",
+              "position": "FWD",
+              "roster_score": 69.4
+            }
+          ],
+          "drops": [
+            {
+              "player_id": 70,
+              "player": "Kluivert",
+              "position": "MID",
+              "roster_score": 68.6
+            },
+            {
+              "player_id": 222,
+              "player": "Strand Larsen",
+              "position": "FWD",
+              "roster_score": 63.2
+            }
+          ],
+          "value_delta": 24.2,
+          "outcome": {
+            "status": "pending",
+            "observed_gameweeks": 0,
+            "target_gameweeks": 4,
+            "points_gain": null,
+            "incoming_started_points": null,
+            "incoming_starts": 0,
+            "excess_points_per_player_week": null
           }
         }
       ],
@@ -1512,7 +1566,8 @@
             "incoming_started_points": 4.0,
             "incoming_starts": 2,
             "excess_points_per_player_week": -5.2
-          }
+          },
+          "ended_gameweek": 15
         },
         {
           "evaluation_version": 1,
@@ -1709,6 +1764,46 @@
             "incoming_started_points": 3.0,
             "incoming_starts": 2,
             "excess_points_per_player_week": -0.05
+          }
+        },
+        {
+          "evaluation_version": 1,
+          "eligible": true,
+          "expected_gains": {
+            "15": -0.1,
+            "16": 0.8,
+            "17": 0.4,
+            "18": 0.6
+          },
+          "observations": {},
+          "fingerprint": "2026-12-12T01:34:34.762737+00:00:15:399:455",
+          "captured_at": "2026-12-12T01:34:34.762737+00:00",
+          "gameweek": 15,
+          "adds": [
+            {
+              "player_id": 399,
+              "player": "Cherki",
+              "position": "MID",
+              "roster_score": 72.5
+            }
+          ],
+          "drops": [
+            {
+              "player_id": 455,
+              "player": "Tonali",
+              "position": "MID",
+              "roster_score": 66.0
+            }
+          ],
+          "value_delta": 6.5,
+          "outcome": {
+            "status": "pending",
+            "observed_gameweeks": 0,
+            "target_gameweeks": 4,
+            "points_gain": null,
+            "incoming_started_points": null,
+            "incoming_starts": 0,
+            "excess_points_per_player_week": null
           }
         }
       ],
@@ -2312,7 +2407,8 @@
               "roster_score": 73.1
             }
           ],
-          "value_delta": 9.7
+          "value_delta": 9.7,
+          "ended_gameweek": 15
         },
         {
           "evaluation_version": 1,
@@ -2791,6 +2887,46 @@
             "incoming_started_points": 2.0,
             "incoming_starts": 1,
             "excess_points_per_player_week": -8.2
+          }
+        },
+        {
+          "evaluation_version": 1,
+          "eligible": true,
+          "expected_gains": {
+            "15": 2.4,
+            "16": 2.4,
+            "17": 2.3,
+            "18": 2.3
+          },
+          "observations": {},
+          "fingerprint": "2026-12-12T01:34:34.762737+00:00:15:533:390",
+          "captured_at": "2026-12-12T01:34:34.762737+00:00",
+          "gameweek": 15,
+          "adds": [
+            {
+              "player_id": 533,
+              "player": "Mukiele",
+              "position": "DEF",
+              "roster_score": 83.7
+            }
+          ],
+          "drops": [
+            {
+              "player_id": 390,
+              "player": "Rúben",
+              "position": "DEF",
+              "roster_score": 66.0
+            }
+          ],
+          "value_delta": 17.7,
+          "outcome": {
+            "status": "pending",
+            "observed_gameweeks": 0,
+            "target_gameweeks": 4,
+            "points_gain": null,
+            "incoming_started_points": null,
+            "incoming_starts": 0,
+            "excess_points_per_player_week": null
           }
         }
       ],
@@ -4504,7 +4640,8 @@
             "incoming_started_points": 12.0,
             "incoming_starts": 2,
             "excess_points_per_player_week": 0.15
-          }
+          },
+          "ended_gameweek": 15
         },
         {
           "evaluation_version": 1,
@@ -4682,13 +4819,66 @@
           ],
           "value_delta": 1.6,
           "outcome": {
-            "status": "pending",
+            "status": "stopped",
             "observed_gameweeks": 1,
             "target_gameweeks": 4,
             "points_gain": -2.0,
             "incoming_started_points": 1.0,
             "incoming_starts": 1,
             "excess_points_per_player_week": -2.7
+          },
+          "ended_gameweek": 15
+        },
+        {
+          "evaluation_version": 1,
+          "eligible": true,
+          "expected_gains": {
+            "15": 3.4,
+            "16": 2.3,
+            "17": 3.0,
+            "18": 2.5
+          },
+          "observations": {},
+          "fingerprint": "2026-12-12T01:34:34.762737+00:00:15:502,515:114,336",
+          "captured_at": "2026-12-12T01:34:34.762737+00:00",
+          "gameweek": 15,
+          "adds": [
+            {
+              "player_id": 502,
+              "player": "Robertson",
+              "position": "DEF",
+              "roster_score": 73.2
+            },
+            {
+              "player_id": 515,
+              "player": "Maddison",
+              "position": "MID",
+              "roster_score": 55.4
+            }
+          ],
+          "drops": [
+            {
+              "player_id": 114,
+              "player": "Boscagli",
+              "position": "DEF",
+              "roster_score": 71.5
+            },
+            {
+              "player_id": 336,
+              "player": "Okafor",
+              "position": "MID",
+              "roster_score": 45.1
+            }
+          ],
+          "value_delta": 12.0,
+          "outcome": {
+            "status": "pending",
+            "observed_gameweeks": 0,
+            "target_gameweeks": 4,
+            "points_gain": null,
+            "incoming_started_points": null,
+            "incoming_starts": 0,
+            "excess_points_per_player_week": null
           }
         }
       ],
@@ -5795,6 +5985,59 @@
             }
           ],
           "value_delta": 42.1,
+          "outcome": {
+            "status": "stopped",
+            "observed_gameweeks": 0,
+            "target_gameweeks": 4,
+            "points_gain": null,
+            "incoming_started_points": null,
+            "incoming_starts": 0,
+            "excess_points_per_player_week": null
+          },
+          "ended_gameweek": 15
+        },
+        {
+          "evaluation_version": 1,
+          "eligible": true,
+          "expected_gains": {
+            "15": 1.3,
+            "16": 2.6,
+            "17": 2.2,
+            "18": 2.5
+          },
+          "observations": {},
+          "fingerprint": "2026-12-12T01:34:34.762737+00:00:15:127,156:591,94",
+          "captured_at": "2026-12-12T01:34:34.762737+00:00",
+          "gameweek": 15,
+          "adds": [
+            {
+              "player_id": 127,
+              "player": "Gomez",
+              "position": "MID",
+              "roster_score": 79.6
+            },
+            {
+              "player_id": 156,
+              "player": "Neto",
+              "position": "MID",
+              "roster_score": 78.3
+            }
+          ],
+          "drops": [
+            {
+              "player_id": 94,
+              "player": "Schade",
+              "position": "MID",
+              "roster_score": 73.6
+            },
+            {
+              "player_id": 591,
+              "player": "Enciso",
+              "position": "MID",
+              "roster_score": 61.9
+            }
+          ],
+          "value_delta": 22.4,
           "outcome": {
             "status": "pending",
             "observed_gameweeks": 0,
@@ -9072,6 +9315,182 @@
       "from_team": "Free pool",
       "to_team": "Gooseboys",
       "captured_at": "2026-12-05T17:15:56.137244+00:00",
+      "gameweek": 15,
+      "source": "ownership snapshot"
+    },
+    {
+      "type": "drop",
+      "player_id": 70,
+      "player": "Kluivert",
+      "club": "BOU",
+      "from_team": "Vængir Júpíters",
+      "to_team": "Free pool",
+      "captured_at": "2026-12-12T01:34:34.762737+00:00",
+      "gameweek": 15,
+      "source": "ownership snapshot"
+    },
+    {
+      "type": "drop",
+      "player_id": 94,
+      "player": "Schade",
+      "club": "BRE",
+      "from_team": "Gooseboys",
+      "to_team": "Free pool",
+      "captured_at": "2026-12-12T01:34:34.762737+00:00",
+      "gameweek": 15,
+      "source": "ownership snapshot"
+    },
+    {
+      "type": "add",
+      "player_id": 95,
+      "player": "O.Dango",
+      "club": "BRE",
+      "from_team": "Free pool",
+      "to_team": "Vængir Júpíters",
+      "captured_at": "2026-12-12T01:34:34.762737+00:00",
+      "gameweek": 15,
+      "source": "ownership snapshot"
+    },
+    {
+      "type": "drop",
+      "player_id": 114,
+      "player": "Boscagli",
+      "club": "BHA",
+      "from_team": "Weapon X",
+      "to_team": "Free pool",
+      "captured_at": "2026-12-12T01:34:34.762737+00:00",
+      "gameweek": 15,
+      "source": "ownership snapshot"
+    },
+    {
+      "type": "add",
+      "player_id": 127,
+      "player": "Gomez",
+      "club": "BHA",
+      "from_team": "Free pool",
+      "to_team": "Gooseboys",
+      "captured_at": "2026-12-12T01:34:34.762737+00:00",
+      "gameweek": 15,
+      "source": "ownership snapshot"
+    },
+    {
+      "type": "add",
+      "player_id": 156,
+      "player": "Neto",
+      "club": "CHE",
+      "from_team": "Free pool",
+      "to_team": "Gooseboys",
+      "captured_at": "2026-12-12T01:34:34.762737+00:00",
+      "gameweek": 15,
+      "source": "ownership snapshot"
+    },
+    {
+      "type": "drop",
+      "player_id": 222,
+      "player": "Strand Larsen",
+      "club": "CRY",
+      "from_team": "Vængir Júpíters",
+      "to_team": "Free pool",
+      "captured_at": "2026-12-12T01:34:34.762737+00:00",
+      "gameweek": 15,
+      "source": "ownership snapshot"
+    },
+    {
+      "type": "add",
+      "player_id": 223,
+      "player": "Mateta",
+      "club": "CRY",
+      "from_team": "Free pool",
+      "to_team": "Vængir Júpíters",
+      "captured_at": "2026-12-12T01:34:34.762737+00:00",
+      "gameweek": 15,
+      "source": "ownership snapshot"
+    },
+    {
+      "type": "drop",
+      "player_id": 336,
+      "player": "Okafor",
+      "club": "LEE",
+      "from_team": "Weapon X",
+      "to_team": "Free pool",
+      "captured_at": "2026-12-12T01:34:34.762737+00:00",
+      "gameweek": 15,
+      "source": "ownership snapshot"
+    },
+    {
+      "type": "drop",
+      "player_id": 390,
+      "player": "Rúben",
+      "club": "MCI",
+      "from_team": "FC FC",
+      "to_team": "Free pool",
+      "captured_at": "2026-12-12T01:34:34.762737+00:00",
+      "gameweek": 15,
+      "source": "ownership snapshot"
+    },
+    {
+      "type": "add",
+      "player_id": 399,
+      "player": "Cherki",
+      "club": "MCI",
+      "from_team": "Free pool",
+      "to_team": "My own Wirtz enemy",
+      "captured_at": "2026-12-12T01:34:34.762737+00:00",
+      "gameweek": 15,
+      "source": "ownership snapshot"
+    },
+    {
+      "type": "drop",
+      "player_id": 455,
+      "player": "Tonali",
+      "club": "TOT",
+      "from_team": "My own Wirtz enemy",
+      "to_team": "Free pool",
+      "captured_at": "2026-12-12T01:34:34.762737+00:00",
+      "gameweek": 15,
+      "source": "ownership snapshot"
+    },
+    {
+      "type": "add",
+      "player_id": 502,
+      "player": "Robertson",
+      "club": "TOT",
+      "from_team": "Free pool",
+      "to_team": "Weapon X",
+      "captured_at": "2026-12-12T01:34:34.762737+00:00",
+      "gameweek": 15,
+      "source": "ownership snapshot"
+    },
+    {
+      "type": "add",
+      "player_id": 515,
+      "player": "Maddison",
+      "club": "TOT",
+      "from_team": "Free pool",
+      "to_team": "Weapon X",
+      "captured_at": "2026-12-12T01:34:34.762737+00:00",
+      "gameweek": 15,
+      "source": "ownership snapshot"
+    },
+    {
+      "type": "add",
+      "player_id": 533,
+      "player": "Mukiele",
+      "club": "SUN",
+      "from_team": "Free pool",
+      "to_team": "FC FC",
+      "captured_at": "2026-12-12T01:34:34.762737+00:00",
+      "gameweek": 15,
+      "source": "ownership snapshot"
+    },
+    {
+      "type": "drop",
+      "player_id": 591,
+      "player": "Enciso",
+      "club": "IPS",
+      "from_team": "Gooseboys",
+      "to_team": "Free pool",
+      "captured_at": "2026-12-12T01:34:34.762737+00:00",
       "gameweek": 15,
       "source": "ownership snapshot"
     }
