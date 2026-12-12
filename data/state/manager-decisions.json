@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-12T01:34:34.762737+00:00",
+  "updated_at": "2026-12-12T19:43:47.432806+00:00",
   "managers": {
     "307364": {
       "transactions": [
@@ -6047,6 +6047,46 @@
             "incoming_starts": 0,
             "excess_points_per_player_week": null
           }
+        },
+        {
+          "evaluation_version": 1,
+          "eligible": true,
+          "expected_gains": {
+            "16": 2.1,
+            "17": 2.1,
+            "18": 2.4,
+            "19": 2.0
+          },
+          "observations": {},
+          "fingerprint": "2026-12-12T19:43:47.432806+00:00:16:194:569",
+          "captured_at": "2026-12-12T19:43:47.432806+00:00",
+          "gameweek": 16,
+          "adds": [
+            {
+              "player_id": 194,
+              "player": "Thomas-Asante",
+              "position": "FWD",
+              "roster_score": 57.0
+            }
+          ],
+          "drops": [
+            {
+              "player_id": 569,
+              "player": "Gonzalo",
+              "position": "FWD",
+              "roster_score": 48.6
+            }
+          ],
+          "value_delta": 8.4,
+          "outcome": {
+            "status": "pending",
+            "observed_gameweeks": 0,
+            "target_gameweeks": 4,
+            "points_gain": null,
+            "incoming_started_points": null,
+            "incoming_starts": 0,
+            "excess_points_per_player_week": null
+          }
         }
       ],
       "lineups": {
@@ -9492,6 +9532,116 @@
       "to_team": "Free pool",
       "captured_at": "2026-12-12T01:34:34.762737+00:00",
       "gameweek": 15,
+      "source": "ownership snapshot"
+    },
+    {
+      "type": "status_change",
+      "player_id": 70,
+      "player": "Kluivert",
+      "club": "BOU",
+      "from_team": "Free pool",
+      "to_team": "Free pool",
+      "captured_at": "2026-12-12T19:43:47.432806+00:00",
+      "gameweek": 16,
+      "source": "ownership snapshot"
+    },
+    {
+      "type": "status_change",
+      "player_id": 94,
+      "player": "Schade",
+      "club": "BRE",
+      "from_team": "Free pool",
+      "to_team": "Free pool",
+      "captured_at": "2026-12-12T19:43:47.432806+00:00",
+      "gameweek": 16,
+      "source": "ownership snapshot"
+    },
+    {
+      "type": "status_change",
+      "player_id": 114,
+      "player": "Boscagli",
+      "club": "BHA",
+      "from_team": "Free pool",
+      "to_team": "Free pool",
+      "captured_at": "2026-12-12T19:43:47.432806+00:00",
+      "gameweek": 16,
+      "source": "ownership snapshot"
+    },
+    {
+      "type": "add",
+      "player_id": 194,
+      "player": "Thomas-Asante",
+      "club": "COV",
+      "from_team": "Free pool",
+      "to_team": "Gooseboys",
+      "captured_at": "2026-12-12T19:43:47.432806+00:00",
+      "gameweek": 16,
+      "source": "ownership snapshot"
+    },
+    {
+      "type": "status_change",
+      "player_id": 222,
+      "player": "Strand Larsen",
+      "club": "CRY",
+      "from_team": "Free pool",
+      "to_team": "Free pool",
+      "captured_at": "2026-12-12T19:43:47.432806+00:00",
+      "gameweek": 16,
+      "source": "ownership snapshot"
+    },
+    {
+      "type": "status_change",
+      "player_id": 336,
+      "player": "Okafor",
+      "club": "LEE",
+      "from_team": "Free pool",
+      "to_team": "Free pool",
+      "captured_at": "2026-12-12T19:43:47.432806+00:00",
+      "gameweek": 16,
+      "source": "ownership snapshot"
+    },
+    {
+      "type": "status_change",
+      "player_id": 390,
+      "player": "Rúben",
+      "club": "MCI",
+      "from_team": "Free pool",
+      "to_team": "Free pool",
+      "captured_at": "2026-12-12T19:43:47.432806+00:00",
+      "gameweek": 16,
+      "source": "ownership snapshot"
+    },
+    {
+      "type": "status_change",
+      "player_id": 455,
+      "player": "Tonali",
+      "club": "TOT",
+      "from_team": "Free pool",
+      "to_team": "Free pool",
+      "captured_at": "2026-12-12T19:43:47.432806+00:00",
+      "gameweek": 16,
+      "source": "ownership snapshot"
+    },
+    {
+      "type": "drop",
+      "player_id": 569,
+      "player": "Gonzalo",
+      "club": "FUL",
+      "from_team": "Gooseboys",
+      "to_team": "Free pool",
+      "captured_at": "2026-12-12T19:43:47.432806+00:00",
+      "gameweek": 16,
+      "source": "ownership snapshot"
+    },
+    {
+      "type": "status_change",
+      "player_id": 591,
+      "player": "Enciso",
+      "club": "IPS",
+      "from_team": "Free pool",
+      "to_team": "Free pool",
+      "captured_at": "2026-12-12T19:43:47.432806+00:00",
+      "gameweek": 16,
       "source": "ownership snapshot"
     }
   ]
