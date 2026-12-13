@@ -1373,9 +1373,9 @@
     "status": "a",
     "owner_raw": null,
     "owner_entry_id": null,
-    "chance_next_round": null,
-    "news": "",
-    "news_added": null
+    "chance_next_round": 75,
+    "news": "Illness - 75% chance of playing",
+    "news_added": "2026-12-12T21:00:05.788155Z"
   },
   {
     "player_id": 343,
@@ -3388,9 +3388,9 @@
     "status": "a",
     "owner_raw": null,
     "owner_entry_id": null,
-    "chance_next_round": 100,
-    "news": "",
-    "news_added": "2026-09-14T20:00:09.505598Z"
+    "chance_next_round": 75,
+    "news": "Illness - 75% chance of playing",
+    "news_added": "2026-12-12T21:00:05.776843Z"
   },
   {
     "player_id": 48,
@@ -4727,8 +4727,8 @@
     "status": "a",
     "owner_raw": null,
     "owner_entry_id": null,
-    "chance_next_round": 75,
-    "news": "Thigh injury - 75% chance of playing",
+    "chance_next_round": 50,
+    "news": "Hamstring injury - 50% chance of playing",
     "news_added": "2026-12-12T18:00:05.679898Z"
   },
   {
@@ -7649,6 +7649,45 @@
     "club": "NFO",
     "team_id": 18,
     "position": "MID",
+    "status": "a",
+    "owner_raw": null,
+    "owner_entry_id": null,
+    "chance_next_round": null,
+    "news": "",
+    "news_added": null
+  },
+  {
+    "player_id": 680,
+    "player": "Casey",
+    "club": "FUL",
+    "team_id": 10,
+    "position": "MID",
+    "status": "a",
+    "owner_raw": null,
+    "owner_entry_id": null,
+    "chance_next_round": null,
+    "news": "",
+    "news_added": null
+  },
+  {
+    "player_id": 681,
+    "player": "Ndiaye",
+    "club": "LIV",
+    "team_id": 14,
+    "position": "DEF",
+    "status": "a",
+    "owner_raw": null,
+    "owner_entry_id": null,
+    "chance_next_round": null,
+    "news": "",
+    "news_added": null
+  },
+  {
+    "player_id": 682,
+    "player": "Bernardinho Cá",
+    "club": "NEW",
+    "team_id": 17,
+    "position": "FWD",
     "status": "a",
     "owner_raw": null,
     "owner_entry_id": null,
