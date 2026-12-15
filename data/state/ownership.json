@@ -502,9 +502,9 @@
     "status": "a",
     "owner_raw": null,
     "owner_entry_id": null,
-    "chance_next_round": 100,
-    "news": "",
-    "news_added": "2026-11-20T15:30:06.265590Z"
+    "chance_next_round": 75,
+    "news": "Calf injury - 75% chance of playing",
+    "news_added": "2026-12-14T21:30:06.083509Z"
   },
   {
     "player_id": 2,
@@ -840,9 +840,9 @@
     "status": "a",
     "owner_raw": null,
     "owner_entry_id": null,
-    "chance_next_round": 100,
-    "news": "",
-    "news_added": "2026-07-23T12:01:23.612529Z"
+    "chance_next_round": 0,
+    "news": "Muscular injury - Expected back 30 Jan",
+    "news_added": "2026-12-15T15:30:05.386794Z"
   },
   {
     "player_id": 473,
@@ -2167,7 +2167,7 @@
     "owner_raw": null,
     "owner_entry_id": null,
     "chance_next_round": 0,
-    "news": "Hamstring injury - Unknown return date",
+    "news": "Hamstring injury - Expected back 2 Jan",
     "news_added": "2026-09-25T21:30:10.370384Z"
   },
   {
@@ -3571,7 +3571,7 @@
     "owner_raw": null,
     "owner_entry_id": null,
     "chance_next_round": 0,
-    "news": "Knee injury - Unknown return date",
+    "news": "Knee injury - Expected back 2 Jan",
     "news_added": "2026-09-09T14:00:08.462705Z"
   },
   {
@@ -6392,7 +6392,7 @@
     "owner_raw": null,
     "owner_entry_id": null,
     "chance_next_round": 0,
-    "news": "Knee injury - Unknown return date",
+    "news": "Knee injury - Expected back 30 Dec",
     "news_added": "2026-07-23T12:01:23.596909Z"
   },
   {
@@ -7587,9 +7587,9 @@
     "status": "a",
     "owner_raw": null,
     "owner_entry_id": null,
-    "chance_next_round": null,
-    "news": "",
-    "news_added": null
+    "chance_next_round": 0,
+    "news": "Ankle injury - Unknown return date",
+    "news_added": "2026-12-15T19:00:06.448648Z"
   },
   {
     "player_id": 675,
@@ -7834,9 +7834,9 @@
     "status": "o",
     "owner_raw": 338553,
     "owner_entry_id": 338553,
-    "chance_next_round": 100,
-    "news": "",
-    "news_added": "2026-12-02T21:30:06.230465Z"
+    "chance_next_round": 75,
+    "news": "Thigh injury - 75% chance of playing",
+    "news_added": "2026-12-14T21:30:06.231567Z"
   },
   {
     "player_id": 515,
