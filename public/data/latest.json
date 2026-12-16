@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T09:12:47.424992+00:00",
+  "generated_at": "2026-12-16T21:08:21.200909+00:00",
   "league_id": "58312",
   "league_name": "SD13 Þeir síðustu urðu fyrstir",
   "current_gameweek": 15,
@@ -9,7 +9,7 @@
     "available_count": 491,
     "tracked_players": 683,
     "ownership_changes": 0,
-    "injured_or_doubtful_count": 100
+    "injured_or_doubtful_count": 99
   },
   "my_squad": [
     {
@@ -38004,8 +38004,8 @@
       "team_code": 31,
       "position": "DEF",
       "status": "a",
-      "chance_next_round": 75,
-      "news": "Unspecified injury - 75% chance of playing",
+      "chance_next_round": 100,
+      "news": "",
       "news_added": "2026-12-13T21:00:06.471328Z",
       "event_points": 6,
       "total_points": 11,
@@ -38082,16 +38082,16 @@
         "baseline_score": 18.4,
         "fixture_score": 51.0,
         "future_fixture_score": 46.6,
-        "availability_score": 75.0,
+        "availability_score": 100.0,
         "post_return_fixture_score": null,
-        "stash_fixture_score": 30.3,
-        "start_probability": 55.0,
-        "expected_minutes": 43.9,
-        "usage_score": 52.2,
+        "stash_fixture_score": 46.6,
+        "start_probability": 73.3,
+        "expected_minutes": 58.5,
+        "usage_score": 69.6,
         "sample_confidence": 7.3,
         "role_evidence": "LOW",
-        "floor_score": 40.7,
-        "upside_score": 36.4,
+        "floor_score": 50.0,
+        "upside_score": 45.0,
         "points_per_90": 2.53,
         "attack_returns_per_90": 0.02,
         "historical_prior_active": true,
@@ -38169,12 +38169,12 @@
             }
           ]
         },
-        "injury_return_signal": "near-return",
+        "injury_return_signal": "fit",
         "expected_return": null,
         "expected_return_gameweek": null,
-        "health_trend": "stable",
-        "roster_score": 44.3,
-        "stash_score": 34.1,
+        "health_trend": "improving",
+        "roster_score": 52.5,
+        "stash_score": 44.9,
         "recommendation": "PASS",
         "recommendation_reason": "Current value does not justify using a roster spot.",
         "external_ratings": []
@@ -38185,26 +38185,25 @@
         "drop_player": "Virgil",
         "drop_club": "LIV",
         "position": "DEF",
-        "roster_delta": -15.4,
-        "immediate_delta": -1.3,
-        "future_delta": -19.6,
-        "floor_delta": -22.1,
-        "upside_delta": -17.5,
-        "combined_delta": -13.8,
+        "roster_delta": -7.2,
+        "immediate_delta": 10.9,
+        "future_delta": -8.8,
+        "floor_delta": -12.8,
+        "upside_delta": -8.9,
+        "combined_delta": -4.0,
         "confidence": "LOW",
         "preseason_guardrail": false,
-        "true_stash_candidate": true,
+        "true_stash_candidate": false,
         "action": "HOLD / WATCH",
         "comparison_action": "KEEP ROSTER",
         "policy_revision": "20260910.2",
-        "reason": "Overall improvement is below the priority threshold of 20 heuristic points. Comparison evidence is not HIGH. The move reduces the projected floor. The move reduces four-Gameweek roster value. Production baseline 18.4 versus 70.5: more than 5 points lower. Incoming player is not fully available. Expected minutes are below 65.",
+        "reason": "Overall improvement is below the priority threshold of 20 heuristic points. Comparison evidence is not HIGH. The move reduces the projected floor. The move reduces four-Gameweek roster value. Production baseline 18.4 versus 70.5: more than 5 points lower. Expected minutes are below 65.",
         "priority_checks_failed": [
           "Overall improvement is below the priority threshold of 20 heuristic points.",
           "Comparison evidence is not HIGH.",
           "The move reduces the projected floor.",
           "The move reduces four-Gameweek roster value.",
           "Production baseline 18.4 versus 70.5: more than 5 points lower.",
-          "Incoming player is not fully available.",
           "Expected minutes are below 65."
         ]
       }
@@ -114251,190 +114250,6 @@
       }
     },
     {
-      "player_id": 207,
-      "player": "Mingueza",
-      "club": "CRY",
-      "team_id": 8,
-      "team_code": 31,
-      "position": "DEF",
-      "status": "a",
-      "chance_next_round": 75,
-      "news": "Unspecified injury - 75% chance of playing",
-      "news_added": "2026-12-13T21:00:06.471328Z",
-      "event_points": 6,
-      "total_points": 11,
-      "minutes": 392,
-      "starts": 5,
-      "goals_scored": 0,
-      "assists": 0,
-      "clean_sheets": 1,
-      "bonus": 0,
-      "expected_goal_involvements": "0.21",
-      "form": "1.6",
-      "points_per_game": "1.6",
-      "expected_points_next": null,
-      "fixtures": [
-        {
-          "gameweek": 16,
-          "matches": [
-            {
-              "opponent_id": 20,
-              "opponent": "SUN",
-              "venue": "A",
-              "difficulty": 3,
-              "kickoff_time": "2026-12-20T14:00:00Z",
-              "started": false,
-              "finished": false
-            }
-          ]
-        },
-        {
-          "gameweek": 17,
-          "matches": [
-            {
-              "opponent_id": 1,
-              "opponent": "ARS",
-              "venue": "H",
-              "difficulty": 4,
-              "kickoff_time": "2026-12-27T19:00:00Z",
-              "started": false,
-              "finished": false
-            }
-          ]
-        },
-        {
-          "gameweek": 18,
-          "matches": [
-            {
-              "opponent_id": 3,
-              "opponent": "BOU",
-              "venue": "H",
-              "difficulty": 3,
-              "kickoff_time": "2026-12-30T19:30:00Z",
-              "started": false,
-              "finished": false
-            }
-          ]
-        },
-        {
-          "gameweek": 19,
-          "matches": [
-            {
-              "opponent_id": 4,
-              "opponent": "BRE",
-              "venue": "A",
-              "difficulty": 4,
-              "kickoff_time": "2027-01-02T15:00:00Z",
-              "started": false,
-              "finished": false
-            }
-          ]
-        }
-      ],
-      "intelligence": {
-        "model": "v0.6.1",
-        "baseline_score": 18.4,
-        "fixture_score": 51.0,
-        "future_fixture_score": 46.6,
-        "availability_score": 75.0,
-        "post_return_fixture_score": null,
-        "stash_fixture_score": 30.3,
-        "start_probability": 55.0,
-        "expected_minutes": 43.9,
-        "usage_score": 52.2,
-        "sample_confidence": 7.3,
-        "role_evidence": "LOW",
-        "floor_score": 40.7,
-        "upside_score": 36.4,
-        "points_per_90": 2.53,
-        "attack_returns_per_90": 0.02,
-        "historical_prior_active": true,
-        "recent_match_evidence": {
-          "version": "v1",
-          "status": "available",
-          "score": 53.5,
-          "grade": "C",
-          "adjustment": 0.3,
-          "confidence": 85.6,
-          "completed_gameweeks": 4,
-          "appearances": 3,
-          "minutes": 231,
-          "starts": 3,
-          "gameweeks": [
-            {
-              "gameweek": 15,
-              "minutes": 71,
-              "starts": 1,
-              "points": 6,
-              "bonus": 0,
-              "bps": 21,
-              "xg": 0.07,
-              "xa": 0.01,
-              "xgi": 0.08,
-              "defensive_contribution": 3,
-              "played": true,
-              "grade_score": 70.3,
-              "grade": "B"
-            },
-            {
-              "gameweek": 14,
-              "minutes": 90,
-              "starts": 1,
-              "points": 1,
-              "bonus": 0,
-              "bps": 0,
-              "xg": 0.0,
-              "xa": 0.0,
-              "xgi": 0.0,
-              "defensive_contribution": 9,
-              "played": true,
-              "grade_score": 27.9,
-              "grade": "D"
-            },
-            {
-              "gameweek": 13,
-              "minutes": 0,
-              "starts": 0,
-              "points": 0,
-              "bonus": 0,
-              "bps": 0,
-              "xg": 0.0,
-              "xa": 0.0,
-              "xgi": 0.0,
-              "defensive_contribution": 0,
-              "played": false,
-              "grade_score": null,
-              "grade": null
-            },
-            {
-              "gameweek": 12,
-              "minutes": 70,
-              "starts": 1,
-              "points": 1,
-              "bonus": 0,
-              "bps": 12,
-              "xg": 0.0,
-              "xa": 0.02,
-              "xgi": 0.02,
-              "defensive_contribution": 9,
-              "played": true,
-              "grade_score": 49.6,
-              "grade": "C"
-            }
-          ]
-        },
-        "injury_return_signal": "near-return",
-        "expected_return": null,
-        "expected_return_gameweek": null,
-        "health_trend": "stable",
-        "roster_score": 44.3,
-        "stash_score": 34.1,
-        "recommendation": "PASS",
-        "recommendation_reason": "Current value does not justify using a roster spot.",
-        "external_ratings": []
-      }
-    },
-    {
       "player_id": 204,
       "player": "Mitchell",
       "club": "CRY",
@@ -127696,7 +127511,7 @@
       "monitor": 4,
       "dated_returns": 4,
       "decision_count": 6,
-      "active_watch_count": 93,
+      "active_watch_count": 92,
       "transfer_alerts": 0,
       "early_pickups": 0
     },
@@ -152724,7 +152539,7 @@
       "16": {
         "baseline": {
           "model": "v0.3",
-          "captured_at": "2026-12-16T09:12:47.424992+00:00",
+          "captured_at": "2026-12-16T21:08:21.200909+00:00",
           "captured_phase": "SCHEDULED",
           "calibration_eligible": true,
           "exclusion_reason": null,
@@ -152833,7 +152648,7 @@
         },
         "challenger": {
           "model": "v0.3",
-          "captured_at": "2026-12-16T09:12:47.424992+00:00",
+          "captured_at": "2026-12-16T21:08:21.200909+00:00",
           "captured_phase": "SCHEDULED",
           "calibration_eligible": true,
           "exclusion_reason": null,
@@ -154052,25 +153867,6 @@
       {
         "kind": "availability",
         "priority": "important",
-        "title": "Mingueza: availability fell",
-        "detail": "Availability Score 100 → 75 (-25).",
-        "badge": "↓ FIT",
-        "player_id": 207,
-        "player": "Mingueza",
-        "club": "CRY",
-        "team_code": 31,
-        "position": "DEF",
-        "event_id": "c252a6a66ed40ce9",
-        "stream": "availability:player:207",
-        "decision_gameweek": 16,
-        "first_seen": "2026-12-14T03:48:26.834645+00:00",
-        "last_seen": "2026-12-14T03:48:26.834645+00:00",
-        "occurrences": 1,
-        "status": "active"
-      },
-      {
-        "kind": "availability",
-        "priority": "important",
         "title": "Caicedo: availability fell",
         "detail": "Availability Score 100 → 75 (-25).",
         "badge": "↓ FIT",
@@ -154236,6 +154032,44 @@
         "decision_gameweek": 16,
         "first_seen": "2026-12-13T08:39:02.190297+00:00",
         "last_seen": "2026-12-13T08:39:02.190297+00:00",
+        "occurrences": 1,
+        "status": "active"
+      },
+      {
+        "kind": "availability",
+        "priority": "watch",
+        "title": "Mingueza: availability improved",
+        "detail": "Availability Score 75 → 100 (+25).",
+        "badge": "↑ FIT",
+        "player_id": 207,
+        "player": "Mingueza",
+        "club": "CRY",
+        "team_code": 31,
+        "position": "DEF",
+        "event_id": "58d71b7a0e2eeaa2",
+        "stream": "availability:player:207",
+        "decision_gameweek": 16,
+        "first_seen": "2026-12-16T21:08:21.200909+00:00",
+        "last_seen": "2026-12-16T21:08:21.200909+00:00",
+        "occurrences": 1,
+        "status": "active"
+      },
+      {
+        "kind": "minutes_change",
+        "priority": "watch",
+        "title": "Mingueza: expected minutes rose",
+        "detail": "Expected-minutes heuristic 44 → 58.",
+        "badge": "↑ MIN",
+        "player_id": 207,
+        "player": "Mingueza",
+        "club": "CRY",
+        "team_code": 31,
+        "position": "DEF",
+        "event_id": "77e3f425298c9196",
+        "stream": "role:player:207",
+        "decision_gameweek": 16,
+        "first_seen": "2026-12-16T21:08:21.200909+00:00",
+        "last_seen": "2026-12-16T21:08:21.200909+00:00",
         "occurrences": 1,
         "status": "active"
       },
@@ -154542,6 +154376,26 @@
         "last_seen": "2026-12-12T19:43:47.432806+00:00",
         "occurrences": 1,
         "status": "active"
+      },
+      {
+        "kind": "availability",
+        "priority": "important",
+        "title": "Mingueza: availability fell",
+        "detail": "Availability Score 100 → 75 (-25).",
+        "badge": "↓ FIT",
+        "player_id": 207,
+        "player": "Mingueza",
+        "club": "CRY",
+        "team_code": 31,
+        "position": "DEF",
+        "event_id": "c252a6a66ed40ce9",
+        "stream": "availability:player:207",
+        "decision_gameweek": 16,
+        "first_seen": "2026-12-14T03:48:26.834645+00:00",
+        "last_seen": "2026-12-14T03:48:26.834645+00:00",
+        "occurrences": 1,
+        "status": "resolved",
+        "resolved_at": "2026-12-16T21:08:21.200909+00:00"
       },
       {
         "kind": "gameweek_result",
@@ -156912,7 +156766,10 @@
         ]
       }
     ],
-    "new_item_ids": [],
+    "new_item_ids": [
+      "58d71b7a0e2eeaa2",
+      "77e3f425298c9196"
+    ],
     "changed_player_ids": [
       37,
       126,
@@ -156950,13 +156807,13 @@
     "summary": {
       "critical": 0,
       "important": 16,
-      "watch": 16,
+      "watch": 18,
       "info": 3
     },
     "active_summary": {
       "critical": 0,
-      "important": 16,
-      "watch": 16,
+      "important": 15,
+      "watch": 18,
       "info": 0
     },
     "note": "Updates persist for the current decision Gameweek; small score noise remains intentionally suppressed."
