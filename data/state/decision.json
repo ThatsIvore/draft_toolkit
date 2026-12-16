@@ -1,6 +1,6 @@
 {
   "schema_version": 4,
-  "captured_at": "2026-12-15T19:35:46.805083+00:00",
+  "captured_at": "2026-12-16T09:12:47.424992+00:00",
   "gameweek": 16,
   "scoring_gameweek": 15,
   "scoring_phase": "FINAL",
@@ -1445,7 +1445,7 @@
       "availability_score": 75.0,
       "expected_minutes": 26.6,
       "role_evidence": "MEDIUM",
-      "health_trend": "worsening",
+      "health_trend": "stable",
       "recommendation": "PASS",
       "roster_score": 48.9,
       "stash_score": 41.4,
@@ -2117,7 +2117,7 @@
       "availability_score": 0.0,
       "expected_minutes": 0.0,
       "role_evidence": "LOW",
-      "health_trend": "worsening",
+      "health_trend": "stable",
       "recommendation": "PASS",
       "roster_score": 35.8,
       "stash_score": 24.4,
@@ -4469,7 +4469,7 @@
       "availability_score": 0.0,
       "expected_minutes": 0.0,
       "role_evidence": "HIGH",
-      "health_trend": "news-changed",
+      "health_trend": "stable",
       "recommendation": "PASS",
       "roster_score": 41.6,
       "stash_score": 49.7,
@@ -6961,7 +6961,7 @@
       "availability_score": 0.0,
       "expected_minutes": 0.0,
       "role_evidence": "LOW",
-      "health_trend": "news-changed",
+      "health_trend": "stable",
       "recommendation": "PASS",
       "roster_score": 26.3,
       "stash_score": 33.1,
@@ -11497,7 +11497,7 @@
       "availability_score": 0.0,
       "expected_minutes": 0.0,
       "role_evidence": "LOW",
-      "health_trend": "news-changed",
+      "health_trend": "stable",
       "recommendation": "PASS",
       "roster_score": 17.8,
       "stash_score": 27.7,
@@ -13905,7 +13905,7 @@
       "availability_score": 0.0,
       "expected_minutes": 0.0,
       "role_evidence": "LOW",
-      "health_trend": "news-changed",
+      "health_trend": "stable",
       "recommendation": "PASS",
       "roster_score": 18.3,
       "stash_score": 16.5,
@@ -20920,7 +20920,7 @@
       "16": {
         "baseline": {
           "model": "v0.3",
-          "captured_at": "2026-12-15T19:35:46.805083+00:00",
+          "captured_at": "2026-12-16T09:12:47.424992+00:00",
           "captured_phase": "SCHEDULED",
           "calibration_eligible": true,
           "exclusion_reason": null,
@@ -21029,7 +21029,7 @@
         },
         "challenger": {
           "model": "v0.3",
-          "captured_at": "2026-12-15T19:35:46.805083+00:00",
+          "captured_at": "2026-12-16T09:12:47.424992+00:00",
           "captured_phase": "SCHEDULED",
           "calibration_eligible": true,
           "exclusion_reason": null,
@@ -24423,15 +24423,7 @@
         ]
       }
     ],
-    "new_item_ids": [
-      "adecdd9cebb00704",
-      "4f8d1d102f35b765",
-      "d0767c35935a293d",
-      "6c19e4bdf8c951aa",
-      "a8626372aad8006a",
-      "0ad876784ea4e6ce",
-      "0480643dc75b2417"
-    ],
+    "new_item_ids": [],
     "changed_player_ids": [
       37,
       126,
