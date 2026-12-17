@@ -1659,8 +1659,8 @@
     "status": "a",
     "owner_raw": null,
     "owner_entry_id": null,
-    "chance_next_round": 0,
-    "news": "Hip injury - Unknown return date",
+    "chance_next_round": 75,
+    "news": "Hip injury - 75% chance of playing",
     "news_added": "2026-11-20T11:30:05.541395Z"
   },
   {
@@ -4155,8 +4155,8 @@
     "status": "a",
     "owner_raw": null,
     "owner_entry_id": null,
-    "chance_next_round": 75,
-    "news": "Back injury - 75% chance of playing",
+    "chance_next_round": 100,
+    "news": "",
     "news_added": "2026-12-13T14:00:06.087368Z"
   },
   {
@@ -4727,8 +4727,8 @@
     "status": "a",
     "owner_raw": null,
     "owner_entry_id": null,
-    "chance_next_round": 50,
-    "news": "Hamstring injury - 50% chance of playing",
+    "chance_next_round": 0,
+    "news": "Hamstring injury - Unknown return date",
     "news_added": "2026-12-12T18:00:05.679898Z"
   },
   {
@@ -5377,8 +5377,8 @@
     "status": "a",
     "owner_raw": null,
     "owner_entry_id": null,
-    "chance_next_round": 75,
-    "news": "Hamstring injury - 75% chance of playing",
+    "chance_next_round": 0,
+    "news": "Hamstring injury - Expected back 16 Jan",
     "news_added": "2026-12-13T15:00:06.260755Z"
   },
   {
@@ -5546,9 +5546,9 @@
     "status": "a",
     "owner_raw": null,
     "owner_entry_id": null,
-    "chance_next_round": null,
-    "news": "",
-    "news_added": null
+    "chance_next_round": 75,
+    "news": "Unspecified injury - 75% chance of playing",
+    "news_added": "2026-12-17T06:00:06.941588Z"
   },
   {
     "player_id": 444,
@@ -7119,8 +7119,8 @@
     "status": "a",
     "owner_raw": null,
     "owner_entry_id": null,
-    "chance_next_round": 0,
-    "news": "Muscular injury - Expected back 26 Dec",
+    "chance_next_round": 75,
+    "news": "Muscular injury - 75% chance of playing",
     "news_added": "2026-12-06T15:00:05.894880Z"
   },
   {
@@ -7834,8 +7834,8 @@
     "status": "o",
     "owner_raw": 338553,
     "owner_entry_id": 338553,
-    "chance_next_round": 75,
-    "news": "Thigh injury - 75% chance of playing",
+    "chance_next_round": 0,
+    "news": "Thigh injury - Unknown return date",
     "news_added": "2026-12-14T21:30:06.231567Z"
   },
   {
@@ -8536,8 +8536,8 @@
     "status": "o",
     "owner_raw": 338272,
     "owner_entry_id": 338272,
-    "chance_next_round": 0,
-    "news": "Thigh injury - Unknown return date",
+    "chance_next_round": 75,
+    "news": "Thigh injury - 75% chance of playing",
     "news_added": "2026-10-24T16:30:09.687729Z"
   },
   {
