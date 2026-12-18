@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T15:03:38.463484+00:00",
+  "updated_at": "2026-12-18T20:34:03.376306+00:00",
   "managers": {
     "307364": {
       "transactions": [
@@ -3780,7 +3780,8 @@
             "incoming_started_points": 41.0,
             "incoming_starts": 7,
             "excess_points_per_player_week": 2.89
-          }
+          },
+          "ended_gameweek": 16
         },
         {
           "evaluation_version": 1,
@@ -3842,6 +3843,58 @@
             "incoming_started_points": 13.0,
             "incoming_starts": 3,
             "excess_points_per_player_week": -0.7
+          }
+        },
+        {
+          "evaluation_version": 1,
+          "eligible": true,
+          "expected_gains": {
+            "16": 1.4,
+            "17": 0.9,
+            "18": 1.4,
+            "19": 1.2
+          },
+          "observations": {},
+          "fingerprint": "2026-12-18T20:34:03.376306+00:00:16:566,88:412,87",
+          "captured_at": "2026-12-18T20:34:03.376306+00:00",
+          "gameweek": 16,
+          "adds": [
+            {
+              "player_id": 88,
+              "player": "Kayode",
+              "position": "DEF",
+              "roster_score": 83.5
+            },
+            {
+              "player_id": 566,
+              "player": "Horníček",
+              "position": "GKP",
+              "roster_score": 71.7
+            }
+          ],
+          "drops": [
+            {
+              "player_id": 87,
+              "player": "Ajer",
+              "position": "DEF",
+              "roster_score": 80.8
+            },
+            {
+              "player_id": 412,
+              "player": "Lammens",
+              "position": "GKP",
+              "roster_score": 75.3
+            }
+          ],
+          "value_delta": -0.9,
+          "outcome": {
+            "status": "pending",
+            "observed_gameweeks": 0,
+            "target_gameweeks": 4,
+            "points_gain": null,
+            "incoming_started_points": null,
+            "incoming_starts": 0,
+            "excess_points_per_player_week": null
           }
         }
       ],
@@ -9945,6 +9998,50 @@
       "from_team": "Free pool",
       "to_team": "Free pool",
       "captured_at": "2026-12-12T19:43:47.432806+00:00",
+      "gameweek": 16,
+      "source": "ownership snapshot"
+    },
+    {
+      "type": "drop",
+      "player_id": 87,
+      "player": "Ajer",
+      "club": "BRE",
+      "from_team": "No Salad",
+      "to_team": "Free pool",
+      "captured_at": "2026-12-18T20:34:03.376306+00:00",
+      "gameweek": 16,
+      "source": "ownership snapshot"
+    },
+    {
+      "type": "add",
+      "player_id": 88,
+      "player": "Kayode",
+      "club": "BRE",
+      "from_team": "Free pool",
+      "to_team": "No Salad",
+      "captured_at": "2026-12-18T20:34:03.376306+00:00",
+      "gameweek": 16,
+      "source": "ownership snapshot"
+    },
+    {
+      "type": "drop",
+      "player_id": 412,
+      "player": "Lammens",
+      "club": "MUN",
+      "from_team": "No Salad",
+      "to_team": "Free pool",
+      "captured_at": "2026-12-18T20:34:03.376306+00:00",
+      "gameweek": 16,
+      "source": "ownership snapshot"
+    },
+    {
+      "type": "add",
+      "player_id": 566,
+      "player": "Horníček",
+      "club": "NEW",
+      "from_team": "Free pool",
+      "to_team": "No Salad",
+      "captured_at": "2026-12-18T20:34:03.376306+00:00",
       "gameweek": 16,
       "source": "ownership snapshot"
     }
