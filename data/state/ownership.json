@@ -2348,9 +2348,9 @@
     "status": "a",
     "owner_raw": null,
     "owner_entry_id": null,
-    "chance_next_round": 100,
-    "news": "",
-    "news_added": "2026-12-03T20:00:06.178533Z"
+    "chance_next_round": 0,
+    "news": "Calf injury - Expected back 26 Dec",
+    "news_added": "2026-12-17T22:00:06.258956Z"
   },
   {
     "player_id": 14,
