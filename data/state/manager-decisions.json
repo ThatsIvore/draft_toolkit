@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T05:20:07.294992+00:00",
+  "updated_at": "2026-12-19T14:15:32.021701+00:00",
   "managers": {
     "307364": {
       "transactions": [
@@ -10043,6 +10043,28 @@
       "to_team": "No Salad",
       "captured_at": "2026-12-18T20:34:03.376306+00:00",
       "gameweek": 16,
+      "source": "ownership snapshot"
+    },
+    {
+      "type": "status_change",
+      "player_id": 87,
+      "player": "Ajer",
+      "club": "BRE",
+      "from_team": "Free pool",
+      "to_team": "Free pool",
+      "captured_at": "2026-12-19T14:15:32.021701+00:00",
+      "gameweek": 17,
+      "source": "ownership snapshot"
+    },
+    {
+      "type": "status_change",
+      "player_id": 412,
+      "player": "Lammens",
+      "club": "MUN",
+      "from_team": "Free pool",
+      "to_team": "Free pool",
+      "captured_at": "2026-12-19T14:15:32.021701+00:00",
+      "gameweek": 17,
       "source": "ownership snapshot"
     }
   ]

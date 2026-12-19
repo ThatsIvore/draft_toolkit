@@ -165,7 +165,7 @@
     "owner_raw": null,
     "owner_entry_id": null,
     "chance_next_round": 0,
-    "news": "Ankle injury - Expected back 19 Dec",
+    "news": "Hamstring injury - Unknown return date",
     "news_added": "2026-11-28T16:30:05.448452Z"
   },
   {
@@ -190,9 +190,9 @@
     "status": "a",
     "owner_raw": null,
     "owner_entry_id": null,
-    "chance_next_round": 100,
-    "news": "",
-    "news_added": "2026-08-23T18:00:08.367241Z"
+    "chance_next_round": 75,
+    "news": "Ankle injury - 75% chance of playing",
+    "news_added": "2026-12-19T14:00:06.777294Z"
   },
   {
     "player_id": 178,
@@ -1287,6 +1287,19 @@
     "news_added": "2026-12-13T18:00:05.153898Z"
   },
   {
+    "player_id": 87,
+    "player": "Ajer",
+    "club": "BRE",
+    "team_id": 4,
+    "position": "DEF",
+    "status": "a",
+    "owner_raw": null,
+    "owner_entry_id": null,
+    "chance_next_round": 100,
+    "news": "",
+    "news_added": "2026-12-12T14:30:05.953302Z"
+  },
+  {
     "player_id": 280,
     "player": "Coyle",
     "club": "HUL",
@@ -1373,8 +1386,8 @@
     "status": "a",
     "owner_raw": null,
     "owner_entry_id": null,
-    "chance_next_round": 75,
-    "news": "Illness - 75% chance of playing",
+    "chance_next_round": 100,
+    "news": "",
     "news_added": "2026-12-12T21:00:05.788155Z"
   },
   {
@@ -2608,8 +2621,8 @@
     "status": "a",
     "owner_raw": null,
     "owner_entry_id": null,
-    "chance_next_round": 75,
-    "news": "Knock - 75% chance of playing",
+    "chance_next_round": 100,
+    "news": "",
     "news_added": "2026-12-17T15:30:05.729988Z"
   },
   {
@@ -3388,8 +3401,8 @@
     "status": "a",
     "owner_raw": null,
     "owner_entry_id": null,
-    "chance_next_round": 75,
-    "news": "Illness - 75% chance of playing",
+    "chance_next_round": 100,
+    "news": "",
     "news_added": "2026-12-12T21:00:05.776843Z"
   },
   {
@@ -3679,6 +3692,19 @@
     "news_added": null
   },
   {
+    "player_id": 412,
+    "player": "Lammens",
+    "club": "MUN",
+    "team_id": 16,
+    "position": "GKP",
+    "status": "a",
+    "owner_raw": null,
+    "owner_entry_id": null,
+    "chance_next_round": null,
+    "news": "",
+    "news_added": null
+  },
+  {
     "player_id": 389,
     "player": "Matheus N.",
     "club": "MCI",
@@ -3883,7 +3909,7 @@
     "owner_raw": null,
     "owner_entry_id": null,
     "chance_next_round": 0,
-    "news": "Hamstring injury - Expected back 19 Dec",
+    "news": "Hamstring injury - Unknown return date",
     "news_added": "2026-11-17T11:00:05.107723Z"
   },
   {
@@ -4858,7 +4884,7 @@
     "owner_raw": null,
     "owner_entry_id": null,
     "chance_next_round": 0,
-    "news": "Knock - Unknown return date",
+    "news": "Ankle injury - Unknown return date",
     "news_added": "2026-12-11T15:00:06.153300Z"
   },
   {
@@ -7683,32 +7709,6 @@
     "news_added": null
   },
   {
-    "player_id": 87,
-    "player": "Ajer",
-    "club": "BRE",
-    "team_id": 4,
-    "position": "DEF",
-    "status": "l",
-    "owner_raw": null,
-    "owner_entry_id": null,
-    "chance_next_round": 100,
-    "news": "",
-    "news_added": "2026-12-12T14:30:05.953302Z"
-  },
-  {
-    "player_id": 412,
-    "player": "Lammens",
-    "club": "MUN",
-    "team_id": 16,
-    "position": "GKP",
-    "status": "l",
-    "owner_raw": null,
-    "owner_entry_id": null,
-    "chance_next_round": null,
-    "news": "",
-    "news_added": null
-  },
-  {
     "player_id": 124,
     "player": "Groß",
     "club": "BHA",
@@ -7860,8 +7860,8 @@
     "status": "o",
     "owner_raw": 307364,
     "owner_entry_id": 307364,
-    "chance_next_round": 75,
-    "news": "Knock - 75% chance of playing",
+    "chance_next_round": 100,
+    "news": "",
     "news_added": "2026-12-17T15:30:05.764040Z"
   },
   {
@@ -7925,9 +7925,9 @@
     "status": "o",
     "owner_raw": 336654,
     "owner_entry_id": 336654,
-    "chance_next_round": null,
-    "news": "",
-    "news_added": null
+    "chance_next_round": 0,
+    "news": "Suspended until 30 Dec",
+    "news_added": "2026-12-19T13:30:06.583768Z"
   },
   {
     "player_id": 533,
@@ -8068,8 +8068,8 @@
     "status": "o",
     "owner_raw": 338272,
     "owner_entry_id": 338272,
-    "chance_next_round": 75,
-    "news": "Knock - 75% chance of playing",
+    "chance_next_round": 100,
+    "news": "",
     "news_added": "2026-12-17T15:30:05.741703Z"
   },
   {
