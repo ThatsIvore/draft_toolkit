@@ -2478,9 +2478,9 @@
     "status": "a",
     "owner_raw": null,
     "owner_entry_id": null,
-    "chance_next_round": 100,
-    "news": "",
-    "news_added": "2026-09-06T18:00:08.301702Z"
+    "chance_next_round": 0,
+    "news": "Suspended until 29 Dec",
+    "news_added": "2026-12-20T15:00:06.435238Z"
   },
   {
     "player_id": 348,
@@ -3505,9 +3505,9 @@
     "status": "a",
     "owner_raw": null,
     "owner_entry_id": null,
-    "chance_next_round": 100,
-    "news": "",
-    "news_added": "2026-11-21T17:00:05.582448Z"
+    "chance_next_round": 75,
+    "news": "Unspecified injury - 75% chance of playing",
+    "news_added": "2026-12-20T15:00:06.505920Z"
   },
   {
     "player_id": 483,
@@ -4025,8 +4025,8 @@
     "status": "a",
     "owner_raw": null,
     "owner_entry_id": null,
-    "chance_next_round": 75,
-    "news": "Hamstring injury - 75% chance of playing",
+    "chance_next_round": 100,
+    "news": "",
     "news_added": "2026-11-16T19:00:05.154377Z"
   },
   {
@@ -5793,8 +5793,8 @@
     "status": "a",
     "owner_raw": null,
     "owner_entry_id": null,
-    "chance_next_round": 0,
-    "news": "Suspended until 27 Dec",
+    "chance_next_round": 100,
+    "news": "",
     "news_added": "2026-12-13T16:00:05.631403Z"
   },
   {
@@ -6417,9 +6417,9 @@
     "status": "a",
     "owner_raw": null,
     "owner_entry_id": null,
-    "chance_next_round": null,
-    "news": "",
-    "news_added": null
+    "chance_next_round": 75,
+    "news": "Illness - 75% chance of playing",
+    "news_added": "2026-12-20T20:00:06.296055Z"
   },
   {
     "player_id": 52,
@@ -7067,9 +7067,9 @@
     "status": "a",
     "owner_raw": null,
     "owner_entry_id": null,
-    "chance_next_round": 100,
-    "news": "",
-    "news_added": "2026-12-10T18:30:06.374420Z"
+    "chance_next_round": 75,
+    "news": "Leg injury - 75% chance of playing",
+    "news_added": "2026-12-20T16:00:07.509779Z"
   },
   {
     "player_id": 635,
@@ -7709,6 +7709,45 @@
     "news_added": null
   },
   {
+    "player_id": 684,
+    "player": "Benetton",
+    "club": "CRY",
+    "team_id": 8,
+    "position": "GKP",
+    "status": "a",
+    "owner_raw": null,
+    "owner_entry_id": null,
+    "chance_next_round": null,
+    "news": "",
+    "news_added": null
+  },
+  {
+    "player_id": 685,
+    "player": "Munro",
+    "club": "MUN",
+    "team_id": 16,
+    "position": "DEF",
+    "status": "a",
+    "owner_raw": null,
+    "owner_entry_id": null,
+    "chance_next_round": null,
+    "news": "",
+    "news_added": null
+  },
+  {
+    "player_id": 686,
+    "player": "Whittaker",
+    "club": "SUN",
+    "team_id": 20,
+    "position": "MID",
+    "status": "a",
+    "owner_raw": null,
+    "owner_entry_id": null,
+    "chance_next_round": null,
+    "news": "",
+    "news_added": null
+  },
+  {
     "player_id": 124,
     "player": "Groß",
     "club": "BHA",
@@ -8172,9 +8211,9 @@
     "status": "o",
     "owner_raw": 307364,
     "owner_entry_id": 307364,
-    "chance_next_round": 100,
-    "news": "",
-    "news_added": "2026-10-31T18:00:09.547671Z"
+    "chance_next_round": 75,
+    "news": "Thigh injury - 75% chance of playing",
+    "news_added": "2026-12-20T16:00:07.049290Z"
   },
   {
     "player_id": 367,
@@ -8276,8 +8315,8 @@
     "status": "o",
     "owner_raw": 334397,
     "owner_entry_id": 334397,
-    "chance_next_round": 75,
-    "news": "Unspecified injury - 75% chance of playing",
+    "chance_next_round": 100,
+    "news": "",
     "news_added": "2026-12-13T19:00:06.308632Z"
   },
   {
