@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T05:47:22.477327+00:00",
+  "generated_at": "2026-12-21T17:57:17.214727+00:00",
   "league_id": "58312",
   "league_name": "SD13 Þeir síðustu urðu fyrstir",
   "current_gameweek": 16,
@@ -9,7 +9,7 @@
     "available_count": 494,
     "tracked_players": 686,
     "ownership_changes": 0,
-    "injured_or_doubtful_count": 110
+    "injured_or_doubtful_count": 111
   },
   "my_squad": [
     {
@@ -400,7 +400,7 @@
       "clean_sheets": 4,
       "bonus": 2,
       "expected_goal_involvements": "4.76",
-      "form": "2.5",
+      "form": "1.6",
       "points_per_game": "2.5",
       "expected_points_next": null,
       "fixtures": [
@@ -768,7 +768,7 @@
       "clean_sheets": 4,
       "bonus": 3,
       "expected_goal_involvements": "2.26",
-      "form": "5.2",
+      "form": "4.6",
       "points_per_game": "4.3",
       "expected_points_next": null,
       "fixtures": [
@@ -952,7 +952,7 @@
       "clean_sheets": 4,
       "bonus": 11,
       "expected_goal_involvements": "7.15",
-      "form": "9.0",
+      "form": "9.4",
       "points_per_game": "6.1",
       "expected_points_next": null,
       "fixtures": [
@@ -1320,7 +1320,7 @@
       "clean_sheets": 7,
       "bonus": 7,
       "expected_goal_involvements": "2.44",
-      "form": "3.2",
+      "form": "3.6",
       "points_per_game": "5.3",
       "expected_points_next": null,
       "fixtures": [
@@ -1504,7 +1504,7 @@
       "clean_sheets": 3,
       "bonus": 6,
       "expected_goal_involvements": "6.08",
-      "form": "3.7",
+      "form": "3.4",
       "points_per_game": "4.9",
       "expected_points_next": null,
       "fixtures": [
@@ -1872,7 +1872,7 @@
       "clean_sheets": 4,
       "bonus": 9,
       "expected_goal_involvements": "2.28",
-      "form": "5.3",
+      "form": "6.2",
       "points_per_game": "4.9",
       "expected_points_next": null,
       "fixtures": [
@@ -2056,7 +2056,7 @@
       "clean_sheets": 5,
       "bonus": 9,
       "expected_goal_involvements": "0.06",
-      "form": "4.2",
+      "form": "2.8",
       "points_per_game": "3.6",
       "expected_points_next": null,
       "fixtures": [
@@ -2240,7 +2240,7 @@
       "clean_sheets": 4,
       "bonus": 15,
       "expected_goal_involvements": "7.68",
-      "form": "4.5",
+      "form": "5.0",
       "points_per_game": "5.8",
       "expected_points_next": null,
       "fixtures": [
@@ -4059,7 +4059,7 @@
       "clean_sheets": 6,
       "bonus": 0,
       "expected_goal_involvements": "1.26",
-      "form": "3.7",
+      "form": "3.2",
       "points_per_game": "2.8",
       "expected_points_next": null,
       "fixtures": [
@@ -4266,7 +4266,7 @@
       "clean_sheets": 1,
       "bonus": 3,
       "expected_goal_involvements": "1.13",
-      "form": "0.8",
+      "form": "0.6",
       "points_per_game": "3.6",
       "expected_points_next": null,
       "fixtures": [
@@ -5740,7 +5740,7 @@
       "clean_sheets": 3,
       "bonus": 0,
       "expected_goal_involvements": "0.74",
-      "form": "3.8",
+      "form": "4.2",
       "points_per_game": "3.3",
       "expected_points_next": null,
       "fixtures": [
@@ -6162,7 +6162,7 @@
       "clean_sheets": 3,
       "bonus": 4,
       "expected_goal_involvements": "0.00",
-      "form": "2.5",
+      "form": "2.6",
       "points_per_game": "3.4",
       "expected_points_next": null,
       "fixtures": [
@@ -7007,7 +7007,7 @@
       "clean_sheets": 2,
       "bonus": 0,
       "expected_goal_involvements": "0.07",
-      "form": "2.5",
+      "form": "2.6",
       "points_per_game": "2.4",
       "expected_points_next": null,
       "fixtures": [
@@ -7427,7 +7427,7 @@
       "clean_sheets": 1,
       "bonus": 0,
       "expected_goal_involvements": "0.89",
-      "form": "0.5",
+      "form": "0.4",
       "points_per_game": "1.4",
       "expected_points_next": null,
       "fixtures": [
@@ -7638,7 +7638,7 @@
       "clean_sheets": 0,
       "bonus": 1,
       "expected_goal_involvements": "0.50",
-      "form": "0.5",
+      "form": "0.6",
       "points_per_game": "1.7",
       "expected_points_next": null,
       "fixtures": [
@@ -7851,7 +7851,7 @@
       "clean_sheets": 3,
       "bonus": 0,
       "expected_goal_involvements": "1.17",
-      "form": "0.7",
+      "form": "-0.4",
       "points_per_game": "2.3",
       "expected_points_next": null,
       "fixtures": [
@@ -8479,7 +8479,7 @@
       "clean_sheets": 2,
       "bonus": 1,
       "expected_goal_involvements": "0.04",
-      "form": "2.0",
+      "form": "2.2",
       "points_per_game": "2.9",
       "expected_points_next": null,
       "fixtures": [
@@ -10157,7 +10157,7 @@
       "clean_sheets": 0,
       "bonus": 0,
       "expected_goal_involvements": "0.04",
-      "form": "1.7",
+      "form": "1.4",
       "points_per_game": "1.8",
       "expected_points_next": null,
       "fixtures": [
@@ -10578,7 +10578,7 @@
       "clean_sheets": 0,
       "bonus": 0,
       "expected_goal_involvements": "0.00",
-      "form": "0.2",
+      "form": "0.0",
       "points_per_game": "1.0",
       "expected_points_next": null,
       "fixtures": [
@@ -11000,7 +11000,7 @@
       "clean_sheets": 0,
       "bonus": 0,
       "expected_goal_involvements": "0.87",
-      "form": "0.8",
+      "form": "1.0",
       "points_per_game": "0.9",
       "expected_points_next": null,
       "fixtures": [
@@ -11422,7 +11422,7 @@
       "clean_sheets": 2,
       "bonus": 5,
       "expected_goal_involvements": "2.31",
-      "form": "3.3",
+      "form": "3.8",
       "points_per_game": "2.7",
       "expected_points_next": null,
       "fixtures": [
@@ -12683,7 +12683,7 @@
       "clean_sheets": 3,
       "bonus": 5,
       "expected_goal_involvements": "5.83",
-      "form": "2.0",
+      "form": "2.2",
       "points_per_game": "3.7",
       "expected_points_next": null,
       "fixtures": [
@@ -13103,7 +13103,7 @@
       "clean_sheets": 1,
       "bonus": 0,
       "expected_goal_involvements": "0.82",
-      "form": "3.3",
+      "form": "4.0",
       "points_per_game": "2.3",
       "expected_points_next": null,
       "fixtures": [
@@ -13524,7 +13524,7 @@
       "clean_sheets": 0,
       "bonus": 0,
       "expected_goal_involvements": "1.40",
-      "form": "0.3",
+      "form": "0.4",
       "points_per_game": "1.4",
       "expected_points_next": null,
       "fixtures": [
@@ -13735,7 +13735,7 @@
       "clean_sheets": 3,
       "bonus": 1,
       "expected_goal_involvements": "0.23",
-      "form": "1.0",
+      "form": "1.2",
       "points_per_game": "3.4",
       "expected_points_next": null,
       "fixtures": [
@@ -13945,7 +13945,7 @@
       "clean_sheets": 0,
       "bonus": 2,
       "expected_goal_involvements": "1.21",
-      "form": "2.8",
+      "form": "3.2",
       "points_per_game": "2.6",
       "expected_points_next": null,
       "fixtures": [
@@ -14155,7 +14155,7 @@
       "clean_sheets": 6,
       "bonus": 7,
       "expected_goal_involvements": "4.96",
-      "form": "1.8",
+      "form": "2.0",
       "points_per_game": "3.2",
       "expected_points_next": null,
       "fixtures": [
@@ -14576,7 +14576,7 @@
       "clean_sheets": 4,
       "bonus": 0,
       "expected_goal_involvements": "2.12",
-      "form": "2.5",
+      "form": "2.2",
       "points_per_game": "1.9",
       "expected_points_next": null,
       "fixtures": [
@@ -14784,7 +14784,7 @@
       "clean_sheets": 4,
       "bonus": 0,
       "expected_goal_involvements": "0.47",
-      "form": "0.3",
+      "form": "0.2",
       "points_per_game": "1.6",
       "expected_points_next": null,
       "fixtures": [
@@ -15205,7 +15205,7 @@
       "clean_sheets": 4,
       "bonus": 1,
       "expected_goal_involvements": "2.17",
-      "form": "1.0",
+      "form": "0.6",
       "points_per_game": "2.0",
       "expected_points_next": null,
       "fixtures": [
@@ -15629,7 +15629,7 @@
       "clean_sheets": 1,
       "bonus": 0,
       "expected_goal_involvements": "0.60",
-      "form": "0.2",
+      "form": "0.0",
       "points_per_game": "1.4",
       "expected_points_next": null,
       "fixtures": [
@@ -16050,7 +16050,7 @@
       "clean_sheets": 5,
       "bonus": 4,
       "expected_goal_involvements": "1.79",
-      "form": "0.8",
+      "form": "1.0",
       "points_per_game": "3.8",
       "expected_points_next": null,
       "fixtures": [
@@ -16467,7 +16467,7 @@
       "clean_sheets": 0,
       "bonus": 0,
       "expected_goal_involvements": "0.73",
-      "form": "3.5",
+      "form": "3.4",
       "points_per_game": "2.3",
       "expected_points_next": null,
       "fixtures": [
@@ -16674,7 +16674,7 @@
       "clean_sheets": 4,
       "bonus": 1,
       "expected_goal_involvements": "1.64",
-      "form": "4.8",
+      "form": "4.6",
       "points_per_game": "4.5",
       "expected_points_next": null,
       "fixtures": [
@@ -17519,7 +17519,7 @@
       "clean_sheets": 3,
       "bonus": 3,
       "expected_goal_involvements": "1.40",
-      "form": "1.3",
+      "form": "1.4",
       "points_per_game": "2.7",
       "expected_points_next": null,
       "fixtures": [
@@ -18574,7 +18574,7 @@
       "clean_sheets": 0,
       "bonus": 0,
       "expected_goal_involvements": "0.00",
-      "form": "2.3",
+      "form": "2.4",
       "points_per_game": "2.2",
       "expected_points_next": null,
       "fixtures": [
@@ -18782,7 +18782,7 @@
       "clean_sheets": 1,
       "bonus": 3,
       "expected_goal_involvements": "1.32",
-      "form": "0.3",
+      "form": "0.4",
       "points_per_game": "2.5",
       "expected_points_next": null,
       "fixtures": [
@@ -19204,7 +19204,7 @@
       "clean_sheets": 1,
       "bonus": 0,
       "expected_goal_involvements": "1.14",
-      "form": "1.3",
+      "form": "1.6",
       "points_per_game": "1.5",
       "expected_points_next": null,
       "fixtures": [
@@ -20049,7 +20049,7 @@
       "clean_sheets": 0,
       "bonus": 0,
       "expected_goal_involvements": "0.00",
-      "form": "0.2",
+      "form": "0.0",
       "points_per_game": "1.0",
       "expected_points_next": null,
       "fixtures": [
@@ -20262,7 +20262,7 @@
       "clean_sheets": 5,
       "bonus": 3,
       "expected_goal_involvements": "1.81",
-      "form": "4.7",
+      "form": "5.4",
       "points_per_game": "2.9",
       "expected_points_next": null,
       "fixtures": [
@@ -20470,7 +20470,7 @@
       "clean_sheets": 2,
       "bonus": 0,
       "expected_goal_involvements": "0.60",
-      "form": "2.0",
+      "form": "2.4",
       "points_per_game": "2.6",
       "expected_points_next": null,
       "fixtures": [
@@ -21313,7 +21313,7 @@
       "clean_sheets": 0,
       "bonus": 0,
       "expected_goal_involvements": "0.98",
-      "form": "0.8",
+      "form": "0.6",
       "points_per_game": "1.4",
       "expected_points_next": null,
       "fixtures": [
@@ -21524,7 +21524,7 @@
       "clean_sheets": 2,
       "bonus": 1,
       "expected_goal_involvements": "0.85",
-      "form": "1.0",
+      "form": "1.2",
       "points_per_game": "2.3",
       "expected_points_next": null,
       "fixtures": [
@@ -22367,7 +22367,7 @@
       "clean_sheets": 2,
       "bonus": 0,
       "expected_goal_involvements": "2.18",
-      "form": "1.5",
+      "form": "1.6",
       "points_per_game": "1.3",
       "expected_points_next": null,
       "fixtures": [
@@ -22576,7 +22576,7 @@
       "clean_sheets": 2,
       "bonus": 3,
       "expected_goal_involvements": "3.94",
-      "form": "2.2",
+      "form": "2.4",
       "points_per_game": "3.2",
       "expected_points_next": null,
       "fixtures": [
@@ -22785,7 +22785,7 @@
       "clean_sheets": 0,
       "bonus": 0,
       "expected_goal_involvements": "0.95",
-      "form": "2.0",
+      "form": "2.2",
       "points_per_game": "1.5",
       "expected_points_next": null,
       "fixtures": [
@@ -22996,7 +22996,7 @@
       "clean_sheets": 2,
       "bonus": 0,
       "expected_goal_involvements": "0.95",
-      "form": "1.0",
+      "form": "1.2",
       "points_per_game": "2.0",
       "expected_points_next": null,
       "fixtures": [
@@ -23206,7 +23206,7 @@
       "clean_sheets": 4,
       "bonus": 3,
       "expected_goal_involvements": "3.28",
-      "form": "2.8",
+      "form": "2.4",
       "points_per_game": "3.1",
       "expected_points_next": null,
       "fixtures": [
@@ -23415,7 +23415,7 @@
       "clean_sheets": 0,
       "bonus": 2,
       "expected_goal_involvements": "1.59",
-      "form": "2.0",
+      "form": "2.4",
       "points_per_game": "2.8",
       "expected_points_next": null,
       "fixtures": [
@@ -23839,7 +23839,7 @@
       "clean_sheets": 5,
       "bonus": 2,
       "expected_goal_involvements": "0.87",
-      "form": "3.5",
+      "form": "3.6",
       "points_per_game": "2.9",
       "expected_points_next": null,
       "fixtures": [
@@ -24257,7 +24257,7 @@
       "clean_sheets": 3,
       "bonus": 0,
       "expected_goal_involvements": "0.85",
-      "form": "1.2",
+      "form": "1.4",
       "points_per_game": "2.1",
       "expected_points_next": null,
       "fixtures": [
@@ -24675,7 +24675,7 @@
       "clean_sheets": 2,
       "bonus": 0,
       "expected_goal_involvements": "1.69",
-      "form": "3.5",
+      "form": "4.0",
       "points_per_game": "3.2",
       "expected_points_next": null,
       "fixtures": [
@@ -25516,7 +25516,7 @@
       "clean_sheets": 0,
       "bonus": 3,
       "expected_goal_involvements": "0.70",
-      "form": "2.7",
+      "form": "3.0",
       "points_per_game": "2.4",
       "expected_points_next": null,
       "fixtures": [
@@ -25726,7 +25726,7 @@
       "clean_sheets": 0,
       "bonus": 0,
       "expected_goal_involvements": "2.78",
-      "form": "0.5",
+      "form": "0.4",
       "points_per_game": "1.7",
       "expected_points_next": null,
       "fixtures": [
@@ -25938,7 +25938,7 @@
       "clean_sheets": 3,
       "bonus": 0,
       "expected_goal_involvements": "2.25",
-      "form": "2.3",
+      "form": "2.0",
       "points_per_game": "2.4",
       "expected_points_next": null,
       "fixtures": [
@@ -26568,7 +26568,7 @@
       "clean_sheets": 4,
       "bonus": 6,
       "expected_goal_involvements": "2.54",
-      "form": "3.3",
+      "form": "3.6",
       "points_per_game": "3.4",
       "expected_points_next": null,
       "fixtures": [
@@ -26775,7 +26775,7 @@
       "clean_sheets": 0,
       "bonus": 0,
       "expected_goal_involvements": "0.31",
-      "form": "0.3",
+      "form": "0.4",
       "points_per_game": "0.9",
       "expected_points_next": null,
       "fixtures": [
@@ -26984,7 +26984,7 @@
       "clean_sheets": 0,
       "bonus": 3,
       "expected_goal_involvements": "4.34",
-      "form": "0.8",
+      "form": "0.6",
       "points_per_game": "2.2",
       "expected_points_next": null,
       "fixtures": [
@@ -27617,7 +27617,7 @@
       "clean_sheets": 1,
       "bonus": 1,
       "expected_goal_involvements": "2.47",
-      "form": "2.7",
+      "form": "2.8",
       "points_per_game": "3.2",
       "expected_points_next": null,
       "fixtures": [
@@ -27825,7 +27825,7 @@
       "clean_sheets": 0,
       "bonus": 3,
       "expected_goal_involvements": "2.95",
-      "form": "0.8",
+      "form": "0.0",
       "points_per_game": "2.3",
       "expected_points_next": null,
       "fixtures": [
@@ -28038,7 +28038,7 @@
       "clean_sheets": 0,
       "bonus": 2,
       "expected_goal_involvements": "0.32",
-      "form": "1.8",
+      "form": "2.2",
       "points_per_game": "1.6",
       "expected_points_next": null,
       "fixtures": [
@@ -28247,7 +28247,7 @@
       "clean_sheets": 0,
       "bonus": 0,
       "expected_goal_involvements": "0.54",
-      "form": "1.8",
+      "form": "1.4",
       "points_per_game": "2.4",
       "expected_points_next": null,
       "fixtures": [
@@ -28669,7 +28669,7 @@
       "clean_sheets": 1,
       "bonus": 0,
       "expected_goal_involvements": "0.16",
-      "form": "0.3",
+      "form": "0.2",
       "points_per_game": "2.0",
       "expected_points_next": null,
       "fixtures": [
@@ -29301,7 +29301,7 @@
       "clean_sheets": 2,
       "bonus": 1,
       "expected_goal_involvements": "2.47",
-      "form": "2.0",
+      "form": "2.2",
       "points_per_game": "2.9",
       "expected_points_next": null,
       "fixtures": [
@@ -29715,7 +29715,7 @@
       "clean_sheets": 0,
       "bonus": 3,
       "expected_goal_involvements": "0.76",
-      "form": "3.0",
+      "form": "3.4",
       "points_per_game": "2.9",
       "expected_points_next": null,
       "fixtures": [
@@ -30135,7 +30135,7 @@
       "clean_sheets": 0,
       "bonus": 3,
       "expected_goal_involvements": "0.97",
-      "form": "2.2",
+      "form": "2.0",
       "points_per_game": "2.6",
       "expected_points_next": null,
       "fixtures": [
@@ -30344,7 +30344,7 @@
       "clean_sheets": 2,
       "bonus": 2,
       "expected_goal_involvements": "3.70",
-      "form": "0.5",
+      "form": "0.4",
       "points_per_game": "1.7",
       "expected_points_next": null,
       "fixtures": [
@@ -30978,7 +30978,7 @@
       "clean_sheets": 0,
       "bonus": 0,
       "expected_goal_involvements": "0.76",
-      "form": "1.0",
+      "form": "1.2",
       "points_per_game": "1.7",
       "expected_points_next": null,
       "fixtures": [
@@ -31186,7 +31186,7 @@
       "clean_sheets": 1,
       "bonus": 0,
       "expected_goal_involvements": "0.46",
-      "form": "0.5",
+      "form": "0.4",
       "points_per_game": "2.9",
       "expected_points_next": null,
       "fixtures": [
@@ -31397,7 +31397,7 @@
       "clean_sheets": 0,
       "bonus": 0,
       "expected_goal_involvements": "0.90",
-      "form": "2.5",
+      "form": "2.8",
       "points_per_game": "2.3",
       "expected_points_next": null,
       "fixtures": [
@@ -32029,7 +32029,7 @@
       "clean_sheets": 1,
       "bonus": 0,
       "expected_goal_involvements": "0.18",
-      "form": "1.5",
+      "form": "0.2",
       "points_per_game": "2.8",
       "expected_points_next": null,
       "fixtures": [
@@ -32450,7 +32450,7 @@
       "clean_sheets": 6,
       "bonus": 2,
       "expected_goal_involvements": "4.97",
-      "form": "3.5",
+      "form": "2.4",
       "points_per_game": "4.0",
       "expected_points_next": null,
       "fixtures": [
@@ -33500,7 +33500,7 @@
       "clean_sheets": 2,
       "bonus": 0,
       "expected_goal_involvements": "3.16",
-      "form": "0.8",
+      "form": "1.0",
       "points_per_game": "1.3",
       "expected_points_next": null,
       "fixtures": [
@@ -33922,7 +33922,7 @@
       "clean_sheets": 5,
       "bonus": 0,
       "expected_goal_involvements": "0.94",
-      "form": "2.0",
+      "form": "1.8",
       "points_per_game": "3.3",
       "expected_points_next": null,
       "fixtures": [
@@ -34131,7 +34131,7 @@
       "clean_sheets": 1,
       "bonus": 3,
       "expected_goal_involvements": "1.52",
-      "form": "3.5",
+      "form": "3.8",
       "points_per_game": "2.8",
       "expected_points_next": null,
       "fixtures": [
@@ -34974,7 +34974,7 @@
       "clean_sheets": 2,
       "bonus": 0,
       "expected_goal_involvements": "0.81",
-      "form": "2.5",
+      "form": "2.4",
       "points_per_game": "2.9",
       "expected_points_next": null,
       "fixtures": [
@@ -36240,7 +36240,7 @@
       "clean_sheets": 1,
       "bonus": 4,
       "expected_goal_involvements": "2.30",
-      "form": "4.3",
+      "form": "3.2",
       "points_per_game": "2.7",
       "expected_points_next": null,
       "fixtures": [
@@ -36660,7 +36660,7 @@
       "clean_sheets": 3,
       "bonus": 2,
       "expected_goal_involvements": "0.88",
-      "form": "3.0",
+      "form": "3.4",
       "points_per_game": "2.2",
       "expected_points_next": null,
       "fixtures": [
@@ -36868,7 +36868,7 @@
       "clean_sheets": 2,
       "bonus": 0,
       "expected_goal_involvements": "1.76",
-      "form": "0.8",
+      "form": "0.4",
       "points_per_game": "1.8",
       "expected_points_next": null,
       "fixtures": [
@@ -37079,7 +37079,7 @@
       "clean_sheets": 3,
       "bonus": 1,
       "expected_goal_involvements": "0.64",
-      "form": "1.5",
+      "form": "1.6",
       "points_per_game": "3.0",
       "expected_points_next": null,
       "fixtures": [
@@ -37711,7 +37711,7 @@
       "clean_sheets": 0,
       "bonus": 0,
       "expected_goal_involvements": "0.05",
-      "form": "0.8",
+      "form": "1.0",
       "points_per_game": "1.6",
       "expected_points_next": null,
       "fixtures": [
@@ -37922,7 +37922,7 @@
       "clean_sheets": 1,
       "bonus": 0,
       "expected_goal_involvements": "1.01",
-      "form": "0.5",
+      "form": "0.6",
       "points_per_game": "1.3",
       "expected_points_next": null,
       "fixtures": [
@@ -38134,7 +38134,7 @@
       "clean_sheets": 1,
       "bonus": 0,
       "expected_goal_involvements": "0.22",
-      "form": "1.8",
+      "form": "2.2",
       "points_per_game": "1.8",
       "expected_points_next": null,
       "fixtures": [
@@ -38346,7 +38346,7 @@
       "clean_sheets": 0,
       "bonus": 0,
       "expected_goal_involvements": "0.01",
-      "form": "0.5",
+      "form": "0.4",
       "points_per_game": "1.0",
       "expected_points_next": null,
       "fixtures": [
@@ -39188,7 +39188,7 @@
       "clean_sheets": 6,
       "bonus": 4,
       "expected_goal_involvements": "0.97",
-      "form": "4.7",
+      "form": "5.4",
       "points_per_game": "4.3",
       "expected_points_next": null,
       "fixtures": [
@@ -39396,7 +39396,7 @@
       "clean_sheets": 1,
       "bonus": 3,
       "expected_goal_involvements": "1.87",
-      "form": "0.5",
+      "form": "0.4",
       "points_per_game": "2.8",
       "expected_points_next": null,
       "fixtures": [
@@ -40029,7 +40029,7 @@
       "clean_sheets": 1,
       "bonus": 1,
       "expected_goal_involvements": "1.79",
-      "form": "2.3",
+      "form": "1.4",
       "points_per_game": "2.0",
       "expected_points_next": null,
       "fixtures": [
@@ -40448,7 +40448,7 @@
       "clean_sheets": 1,
       "bonus": 2,
       "expected_goal_involvements": "2.22",
-      "form": "3.2",
+      "form": "3.8",
       "points_per_game": "2.4",
       "expected_points_next": null,
       "fixtures": [
@@ -40655,7 +40655,7 @@
       "clean_sheets": 1,
       "bonus": 3,
       "expected_goal_involvements": "3.17",
-      "form": "2.8",
+      "form": "1.4",
       "points_per_game": "3.3",
       "expected_points_next": null,
       "fixtures": [
@@ -40866,7 +40866,7 @@
       "clean_sheets": 7,
       "bonus": 0,
       "expected_goal_involvements": "2.38",
-      "form": "2.3",
+      "form": "2.4",
       "points_per_game": "2.7",
       "expected_points_next": null,
       "fixtures": [
@@ -41074,7 +41074,7 @@
       "clean_sheets": 4,
       "bonus": 4,
       "expected_goal_involvements": "4.22",
-      "form": "3.2",
+      "form": "2.2",
       "points_per_game": "3.2",
       "expected_points_next": null,
       "fixtures": [
@@ -41282,7 +41282,7 @@
       "clean_sheets": 1,
       "bonus": 5,
       "expected_goal_involvements": "3.92",
-      "form": "3.2",
+      "form": "3.4",
       "points_per_game": "3.7",
       "expected_points_next": null,
       "fixtures": [
@@ -41702,7 +41702,7 @@
       "clean_sheets": 1,
       "bonus": 0,
       "expected_goal_involvements": "0.40",
-      "form": "2.3",
+      "form": "2.2",
       "points_per_game": "2.6",
       "expected_points_next": null,
       "fixtures": [
@@ -41909,7 +41909,7 @@
       "clean_sheets": 2,
       "bonus": 1,
       "expected_goal_involvements": "0.29",
-      "form": "1.7",
+      "form": "0.6",
       "points_per_game": "1.8",
       "expected_points_next": null,
       "fixtures": [
@@ -42545,7 +42545,7 @@
       "clean_sheets": 5,
       "bonus": 2,
       "expected_goal_involvements": "3.41",
-      "form": "1.7",
+      "form": "2.0",
       "points_per_game": "3.1",
       "expected_points_next": null,
       "fixtures": [
@@ -42754,7 +42754,7 @@
       "clean_sheets": 2,
       "bonus": 1,
       "expected_goal_involvements": "3.22",
-      "form": "1.3",
+      "form": "0.8",
       "points_per_game": "2.9",
       "expected_points_next": null,
       "fixtures": [
@@ -43391,7 +43391,7 @@
       "clean_sheets": 1,
       "bonus": 0,
       "expected_goal_involvements": "1.27",
-      "form": "1.3",
+      "form": "1.6",
       "points_per_game": "1.4",
       "expected_points_next": null,
       "fixtures": [
@@ -43602,7 +43602,7 @@
       "clean_sheets": 5,
       "bonus": 0,
       "expected_goal_involvements": "0.68",
-      "form": "3.3",
+      "form": "2.8",
       "points_per_game": "2.8",
       "expected_points_next": null,
       "fixtures": [
@@ -44016,7 +44016,7 @@
       "clean_sheets": 4,
       "bonus": 4,
       "expected_goal_involvements": "2.11",
-      "form": "3.5",
+      "form": "1.2",
       "points_per_game": "3.8",
       "expected_points_next": null,
       "fixtures": [
@@ -44863,7 +44863,7 @@
       "clean_sheets": 6,
       "bonus": 3,
       "expected_goal_involvements": "1.73",
-      "form": "1.8",
+      "form": "2.0",
       "points_per_game": "2.3",
       "expected_points_next": null,
       "fixtures": [
@@ -45286,7 +45286,7 @@
       "clean_sheets": 4,
       "bonus": 2,
       "expected_goal_involvements": "2.84",
-      "form": "3.0",
+      "form": "3.4",
       "points_per_game": "3.3",
       "expected_points_next": null,
       "fixtures": [
@@ -45917,7 +45917,7 @@
       "clean_sheets": 3,
       "bonus": 3,
       "expected_goal_involvements": "2.48",
-      "form": "2.5",
+      "form": "0.8",
       "points_per_game": "2.8",
       "expected_points_next": null,
       "fixtures": [
@@ -46124,7 +46124,7 @@
       "clean_sheets": 1,
       "bonus": 1,
       "expected_goal_involvements": "0.03",
-      "form": "1.7",
+      "form": "1.8",
       "points_per_game": "2.3",
       "expected_points_next": null,
       "fixtures": [
@@ -46762,7 +46762,7 @@
       "clean_sheets": 0,
       "bonus": 0,
       "expected_goal_involvements": "1.90",
-      "form": "0.7",
+      "form": "0.6",
       "points_per_game": "1.9",
       "expected_points_next": null,
       "fixtures": [
@@ -46974,7 +46974,7 @@
       "clean_sheets": 0,
       "bonus": 3,
       "expected_goal_involvements": "2.10",
-      "form": "1.5",
+      "form": "1.6",
       "points_per_game": "2.3",
       "expected_points_next": null,
       "fixtures": [
@@ -47393,7 +47393,7 @@
       "clean_sheets": 1,
       "bonus": 2,
       "expected_goal_involvements": "0.32",
-      "form": "0.2",
+      "form": "-0.2",
       "points_per_game": "2.6",
       "expected_points_next": null,
       "fixtures": [
@@ -48023,7 +48023,7 @@
       "clean_sheets": 0,
       "bonus": 0,
       "expected_goal_involvements": "0.14",
-      "form": "0.8",
+      "form": "1.0",
       "points_per_game": "1.0",
       "expected_points_next": null,
       "fixtures": [
@@ -48235,7 +48235,7 @@
       "clean_sheets": 6,
       "bonus": 3,
       "expected_goal_involvements": "4.88",
-      "form": "5.2",
+      "form": "6.0",
       "points_per_game": "3.6",
       "expected_points_next": null,
       "fixtures": [
@@ -48445,7 +48445,7 @@
       "clean_sheets": 2,
       "bonus": 6,
       "expected_goal_involvements": "1.15",
-      "form": "4.5",
+      "form": "5.4",
       "points_per_game": "3.6",
       "expected_points_next": null,
       "fixtures": [
@@ -48653,7 +48653,7 @@
       "clean_sheets": 0,
       "bonus": 0,
       "expected_goal_involvements": "0.42",
-      "form": "2.0",
+      "form": "2.4",
       "points_per_game": "1.7",
       "expected_points_next": null,
       "fixtures": [
@@ -49279,7 +49279,7 @@
       "clean_sheets": 0,
       "bonus": 0,
       "expected_goal_involvements": "0.21",
-      "form": "0.7",
+      "form": "0.6",
       "points_per_game": "0.9",
       "expected_points_next": null,
       "fixtures": [
@@ -49491,7 +49491,7 @@
       "clean_sheets": 2,
       "bonus": 4,
       "expected_goal_involvements": "2.08",
-      "form": "2.2",
+      "form": "2.4",
       "points_per_game": "3.2",
       "expected_points_next": null,
       "fixtures": [
@@ -49912,7 +49912,7 @@
       "clean_sheets": 1,
       "bonus": 0,
       "expected_goal_involvements": "0.67",
-      "form": "1.8",
+      "form": "2.0",
       "points_per_game": "2.1",
       "expected_points_next": null,
       "fixtures": [
@@ -50742,7 +50742,7 @@
       "position": "DEF",
       "status": "a",
       "chance_next_round": 75,
-      "news": "Unspecified injury - 75% chance of playing",
+      "news": "Illness - 75% chance of playing",
       "news_added": "2026-12-20T15:00:06.505920Z",
       "event_points": 1,
       "total_points": 42,
@@ -50753,7 +50753,7 @@
       "clean_sheets": 0,
       "bonus": 1,
       "expected_goal_involvements": "2.84",
-      "form": "2.3",
+      "form": "2.6",
       "points_per_game": "2.6",
       "expected_points_next": null,
       "fixtures": [
@@ -50909,7 +50909,7 @@
         "injury_return_signal": "near-return",
         "expected_return": null,
         "expected_return_gameweek": null,
-        "health_trend": "stable",
+        "health_trend": "news-changed",
         "roster_score": 51.8,
         "stash_score": 43.4,
         "recommendation": "PASS",
@@ -50966,7 +50966,7 @@
       "clean_sheets": 2,
       "bonus": 5,
       "expected_goal_involvements": "5.64",
-      "form": "3.8",
+      "form": "4.4",
       "points_per_game": "3.5",
       "expected_points_next": null,
       "fixtures": [
@@ -51385,7 +51385,7 @@
       "clean_sheets": 3,
       "bonus": 0,
       "expected_goal_involvements": "2.00",
-      "form": "3.0",
+      "form": "3.6",
       "points_per_game": "2.7",
       "expected_points_next": null,
       "fixtures": [
@@ -51593,7 +51593,7 @@
       "clean_sheets": 5,
       "bonus": 5,
       "expected_goal_involvements": "3.19",
-      "form": "3.7",
+      "form": "4.0",
       "points_per_game": "3.3",
       "expected_points_next": null,
       "fixtures": [
@@ -52645,7 +52645,7 @@
       "clean_sheets": 2,
       "bonus": 8,
       "expected_goal_involvements": "5.77",
-      "form": "4.2",
+      "form": "4.8",
       "points_per_game": "3.9",
       "expected_points_next": null,
       "fixtures": [
@@ -53906,7 +53906,7 @@
       "clean_sheets": 3,
       "bonus": 2,
       "expected_goal_involvements": "0.81",
-      "form": "2.2",
+      "form": "2.6",
       "points_per_game": "3.2",
       "expected_points_next": null,
       "fixtures": [
@@ -54538,7 +54538,7 @@
       "clean_sheets": 3,
       "bonus": 0,
       "expected_goal_involvements": "1.72",
-      "form": "5.3",
+      "form": "5.0",
       "points_per_game": "3.3",
       "expected_points_next": null,
       "fixtures": [
@@ -54961,7 +54961,7 @@
       "clean_sheets": 4,
       "bonus": 2,
       "expected_goal_involvements": "0.91",
-      "form": "1.3",
+      "form": "1.6",
       "points_per_game": "2.7",
       "expected_points_next": null,
       "fixtures": [
@@ -56438,7 +56438,7 @@
       "clean_sheets": 0,
       "bonus": 0,
       "expected_goal_involvements": "0.21",
-      "form": "0.7",
+      "form": "0.6",
       "points_per_game": "1.0",
       "expected_points_next": null,
       "fixtures": [
@@ -56862,7 +56862,7 @@
       "clean_sheets": 2,
       "bonus": 2,
       "expected_goal_involvements": "0.03",
-      "form": "2.7",
+      "form": "2.8",
       "points_per_game": "2.6",
       "expected_points_next": null,
       "fixtures": [
@@ -57070,7 +57070,7 @@
       "clean_sheets": 2,
       "bonus": 2,
       "expected_goal_involvements": "2.26",
-      "form": "2.7",
+      "form": "2.8",
       "points_per_game": "2.4",
       "expected_points_next": null,
       "fixtures": [
@@ -57277,7 +57277,7 @@
       "clean_sheets": 0,
       "bonus": 6,
       "expected_goal_involvements": "5.94",
-      "form": "2.5",
+      "form": "2.6",
       "points_per_game": "3.3",
       "expected_points_next": null,
       "fixtures": [
@@ -57697,7 +57697,7 @@
       "clean_sheets": 7,
       "bonus": 4,
       "expected_goal_involvements": "3.89",
-      "form": "1.0",
+      "form": "0.0",
       "points_per_game": "3.7",
       "expected_points_next": null,
       "fixtures": [
@@ -57898,9 +57898,9 @@
       "team_code": 40,
       "position": "MID",
       "status": "a",
-      "chance_next_round": 100,
-      "news": "",
-      "news_added": "2026-08-25T11:30:07.532993Z",
+      "chance_next_round": 75,
+      "news": "Illness - 75% chance of playing",
+      "news_added": "2026-12-21T10:30:07.302825Z",
       "event_points": 0,
       "total_points": 11,
       "minutes": 368,
@@ -57910,7 +57910,7 @@
       "clean_sheets": 0,
       "bonus": 0,
       "expected_goal_involvements": "0.37",
-      "form": "0.3",
+      "form": "0.4",
       "points_per_game": "1.4",
       "expected_points_next": null,
       "fixtures": [
@@ -57976,16 +57976,16 @@
         "baseline_score": 15.9,
         "fixture_score": 54.8,
         "future_fixture_score": 52.2,
-        "availability_score": 100.0,
+        "availability_score": 75.0,
         "post_return_fixture_score": null,
-        "stash_fixture_score": 52.2,
-        "start_probability": 40.0,
-        "expected_minutes": 32.2,
-        "usage_score": 38.1,
+        "stash_fixture_score": 33.9,
+        "start_probability": 30.0,
+        "expected_minutes": 24.1,
+        "usage_score": 28.6,
         "sample_confidence": 6.8,
         "role_evidence": "LOW",
-        "floor_score": 40.7,
-        "upside_score": 43.7,
+        "floor_score": 33.4,
+        "upside_score": 34.5,
         "points_per_90": 2.69,
         "attack_returns_per_90": 0.03,
         "historical_prior_active": true,
@@ -58063,12 +58063,12 @@
             }
           ]
         },
-        "injury_return_signal": "fit",
+        "injury_return_signal": "near-return",
         "expected_return": null,
         "expected_return_gameweek": null,
-        "health_trend": "stable",
-        "roster_score": 46.2,
-        "stash_score": 41.8,
+        "health_trend": "worsening",
+        "roster_score": 39.5,
+        "stash_score": 31.3,
         "recommendation": "PASS",
         "recommendation_reason": "Current value does not justify using a roster spot.",
         "external_ratings": []
@@ -58079,25 +58079,26 @@
         "drop_player": "Saka",
         "drop_club": "ARS",
         "position": "MID",
-        "roster_delta": -3.2,
-        "immediate_delta": 21.0,
-        "future_delta": -20.5,
-        "floor_delta": -7.9,
-        "upside_delta": -28.5,
-        "combined_delta": -3.5,
+        "roster_delta": -9.9,
+        "immediate_delta": 12.1,
+        "future_delta": -31.0,
+        "floor_delta": -15.2,
+        "upside_delta": -37.7,
+        "combined_delta": -11.8,
         "confidence": "LOW",
         "preseason_guardrail": false,
-        "true_stash_candidate": false,
+        "true_stash_candidate": true,
         "action": "HOLD / WATCH",
         "comparison_action": "KEEP ROSTER",
         "policy_revision": "20260910.2",
-        "reason": "Overall improvement is below the priority threshold of 20 heuristic points. Comparison evidence is not HIGH. The move reduces the projected floor. The move reduces four-Gameweek roster value. Production baseline 15.9 versus 83.3: more than 5 points lower. Expected minutes are below 65.",
+        "reason": "Overall improvement is below the priority threshold of 20 heuristic points. Comparison evidence is not HIGH. The move reduces the projected floor. The move reduces four-Gameweek roster value. Production baseline 15.9 versus 83.3: more than 5 points lower. Incoming player is not fully available. Expected minutes are below 65.",
         "priority_checks_failed": [
           "Overall improvement is below the priority threshold of 20 heuristic points.",
           "Comparison evidence is not HIGH.",
           "The move reduces the projected floor.",
           "The move reduces four-Gameweek roster value.",
           "Production baseline 15.9 versus 83.3: more than 5 points lower.",
+          "Incoming player is not fully available.",
           "Expected minutes are below 65."
         ]
       }
@@ -58539,7 +58540,7 @@
       "clean_sheets": 1,
       "bonus": 2,
       "expected_goal_involvements": "2.28",
-      "form": "2.0",
+      "form": "2.2",
       "points_per_game": "2.2",
       "expected_points_next": null,
       "fixtures": [
@@ -58962,7 +58963,7 @@
       "clean_sheets": 4,
       "bonus": 5,
       "expected_goal_involvements": "5.94",
-      "form": "0.7",
+      "form": "0.2",
       "points_per_game": "4.2",
       "expected_points_next": null,
       "fixtures": [
@@ -59809,7 +59810,7 @@
       "clean_sheets": 3,
       "bonus": 3,
       "expected_goal_involvements": "0.85",
-      "form": "4.2",
+      "form": "4.8",
       "points_per_game": "3.5",
       "expected_points_next": null,
       "fixtures": [
@@ -60016,7 +60017,7 @@
       "clean_sheets": 2,
       "bonus": 0,
       "expected_goal_involvements": "0.86",
-      "form": "1.8",
+      "form": "1.0",
       "points_per_game": "2.1",
       "expected_points_next": null,
       "fixtures": [
@@ -60441,7 +60442,7 @@
       "clean_sheets": 5,
       "bonus": 4,
       "expected_goal_involvements": "3.61",
-      "form": "5.8",
+      "form": "6.0",
       "points_per_game": "4.1",
       "expected_points_next": null,
       "fixtures": [
@@ -60649,7 +60650,7 @@
       "clean_sheets": 3,
       "bonus": 8,
       "expected_goal_involvements": "4.92",
-      "form": "5.8",
+      "form": "4.6",
       "points_per_game": "4.2",
       "expected_points_next": null,
       "fixtures": [
@@ -60857,7 +60858,7 @@
       "clean_sheets": 2,
       "bonus": 2,
       "expected_goal_involvements": "1.45",
-      "form": "1.3",
+      "form": "1.6",
       "points_per_game": "2.4",
       "expected_points_next": null,
       "fixtures": [
@@ -61279,7 +61280,7 @@
       "clean_sheets": 5,
       "bonus": 3,
       "expected_goal_involvements": "1.10",
-      "form": "2.2",
+      "form": "2.6",
       "points_per_game": "3.1",
       "expected_points_next": null,
       "fixtures": [
@@ -62759,7 +62760,7 @@
       "clean_sheets": 0,
       "bonus": 0,
       "expected_goal_involvements": "0.42",
-      "form": "0.5",
+      "form": "0.4",
       "points_per_game": "1.0",
       "expected_points_next": null,
       "fixtures": [
@@ -62969,7 +62970,7 @@
       "clean_sheets": 1,
       "bonus": 3,
       "expected_goal_involvements": "2.24",
-      "form": "3.3",
+      "form": "3.8",
       "points_per_game": "3.1",
       "expected_points_next": null,
       "fixtures": [
@@ -63387,7 +63388,7 @@
       "clean_sheets": 1,
       "bonus": 0,
       "expected_goal_involvements": "0.72",
-      "form": "1.7",
+      "form": "1.8",
       "points_per_game": "1.8",
       "expected_points_next": null,
       "fixtures": [
@@ -63807,7 +63808,7 @@
       "clean_sheets": 5,
       "bonus": 0,
       "expected_goal_involvements": "4.87",
-      "form": "2.2",
+      "form": "2.0",
       "points_per_game": "2.7",
       "expected_points_next": null,
       "fixtures": [
@@ -65074,7 +65075,7 @@
       "clean_sheets": 0,
       "bonus": 0,
       "expected_goal_involvements": "0.12",
-      "form": "0.3",
+      "form": "0.4",
       "points_per_game": "2.0",
       "expected_points_next": null,
       "fixtures": [
@@ -65285,7 +65286,7 @@
       "clean_sheets": 1,
       "bonus": 2,
       "expected_goal_involvements": "1.79",
-      "form": "4.0",
+      "form": "3.4",
       "points_per_game": "3.2",
       "expected_points_next": null,
       "fixtures": [
@@ -65918,7 +65919,7 @@
       "clean_sheets": 0,
       "bonus": 5,
       "expected_goal_involvements": "3.14",
-      "form": "4.5",
+      "form": "3.8",
       "points_per_game": "4.7",
       "expected_points_next": null,
       "fixtures": [
@@ -66131,7 +66132,7 @@
       "clean_sheets": 2,
       "bonus": 5,
       "expected_goal_involvements": "2.75",
-      "form": "1.8",
+      "form": "2.2",
       "points_per_game": "3.7",
       "expected_points_next": null,
       "fixtures": [
@@ -66974,7 +66975,7 @@
       "clean_sheets": 2,
       "bonus": 0,
       "expected_goal_involvements": "1.54",
-      "form": "0.2",
+      "form": "0.0",
       "points_per_game": "2.2",
       "expected_points_next": null,
       "fixtures": [
@@ -67187,7 +67188,7 @@
       "clean_sheets": 3,
       "bonus": 3,
       "expected_goal_involvements": "1.34",
-      "form": "0.3",
+      "form": "0.4",
       "points_per_game": "2.6",
       "expected_points_next": null,
       "fixtures": [
@@ -68445,7 +68446,7 @@
       "clean_sheets": 2,
       "bonus": 0,
       "expected_goal_involvements": "1.22",
-      "form": "2.3",
+      "form": "2.6",
       "points_per_game": "2.8",
       "expected_points_next": null,
       "fixtures": [
@@ -70132,7 +70133,7 @@
       "clean_sheets": 0,
       "bonus": 0,
       "expected_goal_involvements": "3.11",
-      "form": "1.7",
+      "form": "1.8",
       "points_per_game": "1.8",
       "expected_points_next": null,
       "fixtures": [
@@ -70973,7 +70974,7 @@
       "clean_sheets": 2,
       "bonus": 0,
       "expected_goal_involvements": "1.18",
-      "form": "1.0",
+      "form": "1.2",
       "points_per_game": "1.9",
       "expected_points_next": null,
       "fixtures": [
@@ -71184,7 +71185,7 @@
       "clean_sheets": 3,
       "bonus": 3,
       "expected_goal_involvements": "1.26",
-      "form": "1.8",
+      "form": "1.2",
       "points_per_game": "2.6",
       "expected_points_next": null,
       "fixtures": [
@@ -71393,7 +71394,7 @@
       "clean_sheets": 0,
       "bonus": 0,
       "expected_goal_involvements": "0.41",
-      "form": "0.3",
+      "form": "0.4",
       "points_per_game": "1.2",
       "expected_points_next": null,
       "fixtures": [
@@ -71605,7 +71606,7 @@
       "clean_sheets": 0,
       "bonus": 0,
       "expected_goal_involvements": "0.81",
-      "form": "0.8",
+      "form": "1.0",
       "points_per_game": "1.5",
       "expected_points_next": null,
       "fixtures": [
@@ -72027,7 +72028,7 @@
       "clean_sheets": 0,
       "bonus": 0,
       "expected_goal_involvements": "0.87",
-      "form": "0.5",
+      "form": "0.6",
       "points_per_game": "1.7",
       "expected_points_next": null,
       "fixtures": [
@@ -72450,7 +72451,7 @@
       "clean_sheets": 3,
       "bonus": 0,
       "expected_goal_involvements": "1.41",
-      "form": "2.2",
+      "form": "2.4",
       "points_per_game": "2.6",
       "expected_points_next": null,
       "fixtures": [
@@ -72660,7 +72661,7 @@
       "clean_sheets": 3,
       "bonus": 0,
       "expected_goal_involvements": "1.15",
-      "form": "2.7",
+      "form": "2.8",
       "points_per_game": "2.3",
       "expected_points_next": null,
       "fixtures": [
@@ -72870,7 +72871,7 @@
       "clean_sheets": 3,
       "bonus": 0,
       "expected_goal_involvements": "1.03",
-      "form": "1.8",
+      "form": "1.6",
       "points_per_game": "1.9",
       "expected_points_next": null,
       "fixtures": [
@@ -74352,7 +74353,7 @@
       "clean_sheets": 5,
       "bonus": 0,
       "expected_goal_involvements": "1.47",
-      "form": "1.7",
+      "form": "1.2",
       "points_per_game": "2.4",
       "expected_points_next": null,
       "fixtures": [
@@ -75409,7 +75410,7 @@
       "clean_sheets": 2,
       "bonus": 0,
       "expected_goal_involvements": "0.66",
-      "form": "1.7",
+      "form": "2.0",
       "points_per_game": "1.8",
       "expected_points_next": null,
       "fixtures": [
@@ -76466,7 +76467,7 @@
       "clean_sheets": 0,
       "bonus": 0,
       "expected_goal_involvements": "0.75",
-      "form": "0.8",
+      "form": "1.0",
       "points_per_game": "1.2",
       "expected_points_next": null,
       "fixtures": [
@@ -76677,7 +76678,7 @@
       "clean_sheets": 0,
       "bonus": 0,
       "expected_goal_involvements": "0.69",
-      "form": "0.3",
+      "form": "0.4",
       "points_per_game": "1.0",
       "expected_points_next": null,
       "fixtures": [
@@ -77317,7 +77318,7 @@
       "clean_sheets": 1,
       "bonus": 0,
       "expected_goal_involvements": "0.91",
-      "form": "2.3",
+      "form": "2.8",
       "points_per_game": "2.7",
       "expected_points_next": null,
       "fixtures": [
@@ -77738,7 +77739,7 @@
       "clean_sheets": 1,
       "bonus": 1,
       "expected_goal_involvements": "0.49",
-      "form": "1.7",
+      "form": "1.8",
       "points_per_game": "2.0",
       "expected_points_next": null,
       "fixtures": [
@@ -77949,7 +77950,7 @@
       "clean_sheets": 1,
       "bonus": 0,
       "expected_goal_involvements": "2.32",
-      "form": "0.5",
+      "form": "0.4",
       "points_per_game": "1.6",
       "expected_points_next": null,
       "fixtures": [
@@ -78372,7 +78373,7 @@
       "clean_sheets": 0,
       "bonus": 2,
       "expected_goal_involvements": "0.88",
-      "form": "1.0",
+      "form": "1.2",
       "points_per_game": "2.2",
       "expected_points_next": null,
       "fixtures": [
@@ -78581,7 +78582,7 @@
       "clean_sheets": 2,
       "bonus": 1,
       "expected_goal_involvements": "0.98",
-      "form": "2.5",
+      "form": "2.8",
       "points_per_game": "2.9",
       "expected_points_next": null,
       "fixtures": [
@@ -78789,7 +78790,7 @@
       "clean_sheets": 2,
       "bonus": 3,
       "expected_goal_involvements": "2.15",
-      "form": "3.0",
+      "form": "3.6",
       "points_per_game": "3.5",
       "expected_points_next": null,
       "fixtures": [
@@ -79632,7 +79633,7 @@
       "clean_sheets": 3,
       "bonus": 3,
       "expected_goal_involvements": "0.33",
-      "form": "2.5",
+      "form": "2.8",
       "points_per_game": "3.0",
       "expected_points_next": null,
       "fixtures": [
@@ -80052,7 +80053,7 @@
       "clean_sheets": 5,
       "bonus": 1,
       "expected_goal_involvements": "1.19",
-      "form": "2.3",
+      "form": "2.2",
       "points_per_game": "2.6",
       "expected_points_next": null,
       "fixtures": [
@@ -80686,7 +80687,7 @@
       "clean_sheets": 2,
       "bonus": 0,
       "expected_goal_involvements": "0.57",
-      "form": "2.7",
+      "form": "2.8",
       "points_per_game": "2.8",
       "expected_points_next": null,
       "fixtures": [
@@ -81314,7 +81315,7 @@
       "clean_sheets": 1,
       "bonus": 0,
       "expected_goal_involvements": "0.16",
-      "form": "0.3",
+      "form": "0.2",
       "points_per_game": "1.2",
       "expected_points_next": null,
       "fixtures": [
@@ -83640,7 +83641,7 @@
       "clean_sheets": 0,
       "bonus": 0,
       "expected_goal_involvements": "0.13",
-      "form": "0.5",
+      "form": "0.6",
       "points_per_game": "1.0",
       "expected_points_next": null,
       "fixtures": [
@@ -84062,7 +84063,7 @@
       "clean_sheets": 2,
       "bonus": 0,
       "expected_goal_involvements": "0.30",
-      "form": "1.3",
+      "form": "1.6",
       "points_per_game": "2.2",
       "expected_points_next": null,
       "fixtures": [
@@ -84695,7 +84696,7 @@
       "clean_sheets": 1,
       "bonus": 5,
       "expected_goal_involvements": "1.51",
-      "form": "3.3",
+      "form": "3.6",
       "points_per_game": "2.5",
       "expected_points_next": null,
       "fixtures": [
@@ -85117,7 +85118,7 @@
       "clean_sheets": 0,
       "bonus": 0,
       "expected_goal_involvements": "0.10",
-      "form": "0.7",
+      "form": "0.8",
       "points_per_game": "1.0",
       "expected_points_next": null,
       "fixtures": [
@@ -85329,7 +85330,7 @@
       "clean_sheets": 2,
       "bonus": 0,
       "expected_goal_involvements": "0.18",
-      "form": "0.2",
+      "form": "0.0",
       "points_per_game": "1.6",
       "expected_points_next": null,
       "fixtures": [
@@ -86178,7 +86179,7 @@
       "clean_sheets": 1,
       "bonus": 0,
       "expected_goal_involvements": "0.22",
-      "form": "1.3",
+      "form": "1.4",
       "points_per_game": "1.9",
       "expected_points_next": null,
       "fixtures": [
@@ -86390,7 +86391,7 @@
       "clean_sheets": 1,
       "bonus": 6,
       "expected_goal_involvements": "1.90",
-      "form": "5.0",
+      "form": "5.4",
       "points_per_game": "4.1",
       "expected_points_next": null,
       "fixtures": [
@@ -87662,7 +87663,7 @@
       "clean_sheets": 0,
       "bonus": 2,
       "expected_goal_involvements": "1.16",
-      "form": "2.3",
+      "form": "2.6",
       "points_per_game": "2.5",
       "expected_points_next": null,
       "fixtures": [
@@ -87875,7 +87876,7 @@
       "clean_sheets": 0,
       "bonus": 0,
       "expected_goal_involvements": "0.03",
-      "form": "0.3",
+      "form": "0.4",
       "points_per_game": "1.0",
       "expected_points_next": null,
       "fixtures": [
@@ -89150,7 +89151,7 @@
       "clean_sheets": 4,
       "bonus": 5,
       "expected_goal_involvements": "0.01",
-      "form": "2.8",
+      "form": "2.2",
       "points_per_game": "3.4",
       "expected_points_next": null,
       "fixtures": [
@@ -89569,7 +89570,7 @@
       "clean_sheets": 5,
       "bonus": 1,
       "expected_goal_involvements": "1.72",
-      "form": "5.3",
+      "form": "5.6",
       "points_per_game": "4.1",
       "expected_points_next": null,
       "fixtures": [
@@ -90413,7 +90414,7 @@
       "clean_sheets": 1,
       "bonus": 3,
       "expected_goal_involvements": "1.85",
-      "form": "3.3",
+      "form": "1.4",
       "points_per_game": "3.1",
       "expected_points_next": null,
       "fixtures": [
@@ -91264,7 +91265,7 @@
       "clean_sheets": 2,
       "bonus": 2,
       "expected_goal_involvements": "0.14",
-      "form": "1.3",
+      "form": "0.0",
       "points_per_game": "3.0",
       "expected_points_next": null,
       "fixtures": [
@@ -91897,7 +91898,7 @@
       "clean_sheets": 3,
       "bonus": 0,
       "expected_goal_involvements": "0.95",
-      "form": "3.8",
+      "form": "3.6",
       "points_per_game": "3.5",
       "expected_points_next": null,
       "fixtures": [
@@ -92319,7 +92320,7 @@
       "clean_sheets": 1,
       "bonus": 1,
       "expected_goal_involvements": "0.67",
-      "form": "2.5",
+      "form": "2.6",
       "points_per_game": "1.8",
       "expected_points_next": null,
       "fixtures": [
@@ -92529,7 +92530,7 @@
       "clean_sheets": 1,
       "bonus": 0,
       "expected_goal_involvements": "1.10",
-      "form": "1.0",
+      "form": "0.8",
       "points_per_game": "1.9",
       "expected_points_next": null,
       "fixtures": [
@@ -92953,7 +92954,7 @@
       "clean_sheets": 0,
       "bonus": 0,
       "expected_goal_involvements": "0.46",
-      "form": "1.2",
+      "form": "0.8",
       "points_per_game": "2.8",
       "expected_points_next": null,
       "fixtures": [
@@ -94012,7 +94013,7 @@
       "clean_sheets": 0,
       "bonus": 0,
       "expected_goal_involvements": "0.27",
-      "form": "0.3",
+      "form": "0.4",
       "points_per_game": "1.0",
       "expected_points_next": null,
       "fixtures": [
@@ -94648,7 +94649,7 @@
       "clean_sheets": 0,
       "bonus": 0,
       "expected_goal_involvements": "0.06",
-      "form": "0.3",
+      "form": "0.2",
       "points_per_game": "1.0",
       "expected_points_next": null,
       "fixtures": [
@@ -94860,7 +94861,7 @@
       "clean_sheets": 2,
       "bonus": 1,
       "expected_goal_involvements": "0.52",
-      "form": "2.7",
+      "form": "1.8",
       "points_per_game": "2.7",
       "expected_points_next": null,
       "fixtures": [
@@ -95069,7 +95070,7 @@
       "clean_sheets": 1,
       "bonus": 1,
       "expected_goal_involvements": "1.29",
-      "form": "2.7",
+      "form": "3.0",
       "points_per_game": "2.2",
       "expected_points_next": null,
       "fixtures": [
@@ -95702,7 +95703,7 @@
       "clean_sheets": 1,
       "bonus": 0,
       "expected_goal_involvements": "0.38",
-      "form": "1.3",
+      "form": "1.6",
       "points_per_game": "2.7",
       "expected_points_next": null,
       "fixtures": [
@@ -95913,7 +95914,7 @@
       "clean_sheets": 1,
       "bonus": 0,
       "expected_goal_involvements": "0.89",
-      "form": "1.3",
+      "form": "1.2",
       "points_per_game": "2.6",
       "expected_points_next": null,
       "fixtures": [
@@ -96126,7 +96127,7 @@
       "clean_sheets": 2,
       "bonus": 5,
       "expected_goal_involvements": "1.99",
-      "form": "5.7",
+      "form": "6.6",
       "points_per_game": "4.6",
       "expected_points_next": null,
       "fixtures": [
@@ -96546,7 +96547,7 @@
       "clean_sheets": 1,
       "bonus": 0,
       "expected_goal_involvements": "1.05",
-      "form": "1.5",
+      "form": "1.6",
       "points_per_game": "1.7",
       "expected_points_next": null,
       "fixtures": [
@@ -96758,7 +96759,7 @@
       "clean_sheets": 0,
       "bonus": 0,
       "expected_goal_involvements": "0.03",
-      "form": "0.3",
+      "form": "0.4",
       "points_per_game": "0.7",
       "expected_points_next": null,
       "fixtures": [
@@ -96970,7 +96971,7 @@
       "clean_sheets": 3,
       "bonus": 0,
       "expected_goal_involvements": "0.92",
-      "form": "2.0",
+      "form": "1.6",
       "points_per_game": "3.4",
       "expected_points_next": null,
       "fixtures": [
@@ -98234,7 +98235,7 @@
       "clean_sheets": 0,
       "bonus": 0,
       "expected_goal_involvements": "2.14",
-      "form": "1.3",
+      "form": "1.2",
       "points_per_game": "1.6",
       "expected_points_next": null,
       "fixtures": [
@@ -98868,7 +98869,7 @@
       "clean_sheets": 1,
       "bonus": 4,
       "expected_goal_involvements": "1.99",
-      "form": "3.5",
+      "form": "4.2",
       "points_per_game": "3.2",
       "expected_points_next": null,
       "fixtures": [
@@ -99079,7 +99080,7 @@
       "clean_sheets": 0,
       "bonus": 0,
       "expected_goal_involvements": "0.45",
-      "form": "0.3",
+      "form": "0.4",
       "points_per_game": "1.0",
       "expected_points_next": null,
       "fixtures": [
@@ -100140,7 +100141,7 @@
       "clean_sheets": 1,
       "bonus": 1,
       "expected_goal_involvements": "0.86",
-      "form": "1.5",
+      "form": "1.4",
       "points_per_game": "2.4",
       "expected_points_next": null,
       "fixtures": [
@@ -102892,7 +102893,7 @@
       "clean_sheets": 0,
       "bonus": 0,
       "expected_goal_involvements": "0.09",
-      "form": "0.5",
+      "form": "0.6",
       "points_per_game": "1.2",
       "expected_points_next": null,
       "fixtures": [
@@ -110006,7 +110007,7 @@
       "clean_sheets": 3,
       "bonus": 0,
       "expected_goal_involvements": "0.74",
-      "form": "3.8",
+      "form": "4.2",
       "points_per_game": "3.3",
       "expected_points_next": null,
       "fixtures": [
@@ -110742,7 +110743,7 @@
       "clean_sheets": 0,
       "bonus": 1,
       "expected_goal_involvements": "0.50",
-      "form": "0.5",
+      "form": "0.6",
       "points_per_game": "1.7",
       "expected_points_next": null,
       "fixtures": [
@@ -111662,7 +111663,7 @@
       "clean_sheets": 3,
       "bonus": 3,
       "expected_goal_involvements": "1.40",
-      "form": "1.3",
+      "form": "1.4",
       "points_per_game": "2.7",
       "expected_points_next": null,
       "fixtures": [
@@ -112030,7 +112031,7 @@
       "clean_sheets": 0,
       "bonus": 0,
       "expected_goal_involvements": "0.00",
-      "form": "0.2",
+      "form": "0.0",
       "points_per_game": "1.0",
       "expected_points_next": null,
       "fixtures": [
@@ -112214,7 +112215,7 @@
       "clean_sheets": 0,
       "bonus": 0,
       "expected_goal_involvements": "0.98",
-      "form": "0.8",
+      "form": "0.6",
       "points_per_game": "1.4",
       "expected_points_next": null,
       "fixtures": [
@@ -112398,7 +112399,7 @@
       "clean_sheets": 2,
       "bonus": 1,
       "expected_goal_involvements": "0.85",
-      "form": "1.0",
+      "form": "1.2",
       "points_per_game": "2.3",
       "expected_points_next": null,
       "fixtures": [
@@ -113502,7 +113503,7 @@
       "clean_sheets": 0,
       "bonus": 3,
       "expected_goal_involvements": "2.95",
-      "form": "0.8",
+      "form": "0.0",
       "points_per_game": "2.3",
       "expected_points_next": null,
       "fixtures": [
@@ -113870,7 +113871,7 @@
       "clean_sheets": 2,
       "bonus": 2,
       "expected_goal_involvements": "3.70",
-      "form": "0.5",
+      "form": "0.4",
       "points_per_game": "1.7",
       "expected_points_next": null,
       "fixtures": [
@@ -114054,7 +114055,7 @@
       "clean_sheets": 1,
       "bonus": 0,
       "expected_goal_involvements": "0.46",
-      "form": "0.5",
+      "form": "0.4",
       "points_per_game": "2.9",
       "expected_points_next": null,
       "fixtures": [
@@ -115710,7 +115711,7 @@
       "clean_sheets": 1,
       "bonus": 3,
       "expected_goal_involvements": "1.87",
-      "form": "0.5",
+      "form": "0.4",
       "points_per_game": "2.8",
       "expected_points_next": null,
       "fixtures": [
@@ -116078,7 +116079,7 @@
       "clean_sheets": 2,
       "bonus": 1,
       "expected_goal_involvements": "0.29",
-      "form": "1.7",
+      "form": "0.6",
       "points_per_game": "1.8",
       "expected_points_next": null,
       "fixtures": [
@@ -116262,7 +116263,7 @@
       "clean_sheets": 2,
       "bonus": 1,
       "expected_goal_involvements": "3.22",
-      "form": "1.3",
+      "form": "0.8",
       "points_per_game": "2.9",
       "expected_points_next": null,
       "fixtures": [
@@ -116814,7 +116815,7 @@
       "clean_sheets": 4,
       "bonus": 4,
       "expected_goal_involvements": "2.11",
-      "form": "3.5",
+      "form": "1.2",
       "points_per_game": "3.8",
       "expected_points_next": null,
       "fixtures": [
@@ -117550,7 +117551,7 @@
       "clean_sheets": 1,
       "bonus": 1,
       "expected_goal_involvements": "0.03",
-      "form": "1.7",
+      "form": "1.8",
       "points_per_game": "2.3",
       "expected_points_next": null,
       "fixtures": [
@@ -118643,7 +118644,7 @@
       "position": "DEF",
       "status": "a",
       "chance_next_round": 75,
-      "news": "Unspecified injury - 75% chance of playing",
+      "news": "Illness - 75% chance of playing",
       "news_added": "2026-12-20T15:00:06.505920Z",
       "event_points": 1,
       "total_points": 42,
@@ -118654,7 +118655,7 @@
       "clean_sheets": 0,
       "bonus": 1,
       "expected_goal_involvements": "2.84",
-      "form": "2.3",
+      "form": "2.6",
       "points_per_game": "2.6",
       "expected_points_next": null,
       "fixtures": [
@@ -118810,7 +118811,7 @@
         "injury_return_signal": "near-return",
         "expected_return": null,
         "expected_return_gameweek": null,
-        "health_trend": "stable",
+        "health_trend": "news-changed",
         "roster_score": 51.8,
         "stash_score": 43.4,
         "recommendation": "PASS",
@@ -119942,7 +119943,7 @@
       "clean_sheets": 7,
       "bonus": 4,
       "expected_goal_involvements": "3.89",
-      "form": "1.0",
+      "form": "0.0",
       "points_per_game": "3.7",
       "expected_points_next": null,
       "fixtures": [
@@ -120101,6 +120102,190 @@
         "health_trend": "stable",
         "roster_score": 30.6,
         "stash_score": 21.5,
+        "recommendation": "PASS",
+        "recommendation_reason": "Current value does not justify using a roster spot.",
+        "external_ratings": []
+      }
+    },
+    {
+      "player_id": 318,
+      "player": "Philogene",
+      "club": "IPS",
+      "team_id": 12,
+      "team_code": 40,
+      "position": "MID",
+      "status": "a",
+      "chance_next_round": 75,
+      "news": "Illness - 75% chance of playing",
+      "news_added": "2026-12-21T10:30:07.302825Z",
+      "event_points": 0,
+      "total_points": 11,
+      "minutes": 368,
+      "starts": 5,
+      "goals_scored": 0,
+      "assists": 0,
+      "clean_sheets": 0,
+      "bonus": 0,
+      "expected_goal_involvements": "0.37",
+      "form": "0.4",
+      "points_per_game": "1.4",
+      "expected_points_next": null,
+      "fixtures": [
+        {
+          "gameweek": 17,
+          "matches": [
+            {
+              "opponent_id": 4,
+              "opponent": "BRE",
+              "venue": "H",
+              "difficulty": 3,
+              "kickoff_time": "2026-12-26T15:00:00Z",
+              "started": false,
+              "finished": false
+            }
+          ]
+        },
+        {
+          "gameweek": 18,
+          "matches": [
+            {
+              "opponent_id": 6,
+              "opponent": "CHE",
+              "venue": "H",
+              "difficulty": 3,
+              "kickoff_time": "2026-12-30T20:15:00Z",
+              "started": false,
+              "finished": false
+            }
+          ]
+        },
+        {
+          "gameweek": 19,
+          "matches": [
+            {
+              "opponent_id": 1,
+              "opponent": "ARS",
+              "venue": "A",
+              "difficulty": 5,
+              "kickoff_time": "2027-01-02T15:00:00Z",
+              "started": false,
+              "finished": false
+            }
+          ]
+        },
+        {
+          "gameweek": 20,
+          "matches": [
+            {
+              "opponent_id": 7,
+              "opponent": "COV",
+              "venue": "H",
+              "difficulty": 2,
+              "kickoff_time": "2027-01-06T19:30:00Z",
+              "started": false,
+              "finished": false
+            }
+          ]
+        }
+      ],
+      "intelligence": {
+        "model": "v0.6.1",
+        "baseline_score": 15.9,
+        "fixture_score": 54.8,
+        "future_fixture_score": 52.2,
+        "availability_score": 75.0,
+        "post_return_fixture_score": null,
+        "stash_fixture_score": 33.9,
+        "start_probability": 30.0,
+        "expected_minutes": 24.1,
+        "usage_score": 28.6,
+        "sample_confidence": 6.8,
+        "role_evidence": "LOW",
+        "floor_score": 33.4,
+        "upside_score": 34.5,
+        "points_per_90": 2.69,
+        "attack_returns_per_90": 0.03,
+        "historical_prior_active": true,
+        "recent_match_evidence": {
+          "version": "v1",
+          "status": "available",
+          "score": 27.5,
+          "grade": "D",
+          "adjustment": -0.41,
+          "confidence": 18.0,
+          "completed_gameweeks": 4,
+          "appearances": 2,
+          "minutes": 73,
+          "starts": 1,
+          "gameweeks": [
+            {
+              "gameweek": 15,
+              "minutes": 0,
+              "starts": 0,
+              "points": 0,
+              "bonus": 0,
+              "bps": 0,
+              "xg": 0.0,
+              "xa": 0.0,
+              "xgi": 0.0,
+              "defensive_contribution": 0,
+              "played": false,
+              "grade_score": null,
+              "grade": null
+            },
+            {
+              "gameweek": 14,
+              "minutes": 0,
+              "starts": 0,
+              "points": 0,
+              "bonus": 0,
+              "bps": 0,
+              "xg": 0.0,
+              "xa": 0.0,
+              "xgi": 0.0,
+              "defensive_contribution": 0,
+              "played": false,
+              "grade_score": null,
+              "grade": null
+            },
+            {
+              "gameweek": 13,
+              "minutes": 57,
+              "starts": 1,
+              "points": 1,
+              "bonus": 0,
+              "bps": 10,
+              "xg": 0.0,
+              "xa": 0.06,
+              "xgi": 0.06,
+              "defensive_contribution": 4,
+              "played": true,
+              "grade_score": 32.0,
+              "grade": "D"
+            },
+            {
+              "gameweek": 12,
+              "minutes": 16,
+              "starts": 0,
+              "points": 1,
+              "bonus": 0,
+              "bps": 5,
+              "xg": 0.0,
+              "xa": 0.01,
+              "xgi": 0.01,
+              "defensive_contribution": 3,
+              "played": true,
+              "grade_score": 24.2,
+              "grade": "D"
+            }
+          ]
+        },
+        "injury_return_signal": "near-return",
+        "expected_return": null,
+        "expected_return_gameweek": null,
+        "health_trend": "worsening",
+        "roster_score": 39.5,
+        "stash_score": 31.3,
         "recommendation": "PASS",
         "recommendation_reason": "Current value does not justify using a roster spot.",
         "external_ratings": []
@@ -120310,7 +120495,7 @@
       "clean_sheets": 4,
       "bonus": 5,
       "expected_goal_involvements": "5.94",
-      "form": "0.7",
+      "form": "0.2",
       "points_per_game": "4.2",
       "expected_points_next": null,
       "fixtures": [
@@ -121966,7 +122151,7 @@
       "clean_sheets": 0,
       "bonus": 5,
       "expected_goal_involvements": "3.14",
-      "form": "4.5",
+      "form": "3.8",
       "points_per_game": "4.7",
       "expected_points_next": null,
       "fixtures": [
@@ -122150,7 +122335,7 @@
       "clean_sheets": 2,
       "bonus": 5,
       "expected_goal_involvements": "2.75",
-      "form": "1.8",
+      "form": "2.2",
       "points_per_game": "3.7",
       "expected_points_next": null,
       "fixtures": [
@@ -122334,7 +122519,7 @@
       "clean_sheets": 2,
       "bonus": 0,
       "expected_goal_involvements": "1.54",
-      "form": "0.2",
+      "form": "0.0",
       "points_per_game": "2.2",
       "expected_points_next": null,
       "fixtures": [
@@ -123070,7 +123255,7 @@
       "clean_sheets": 3,
       "bonus": 0,
       "expected_goal_involvements": "1.03",
-      "form": "1.8",
+      "form": "1.6",
       "points_per_game": "1.9",
       "expected_points_next": null,
       "fixtures": [
@@ -123806,7 +123991,7 @@
       "clean_sheets": 2,
       "bonus": 0,
       "expected_goal_involvements": "0.66",
-      "form": "1.7",
+      "form": "2.0",
       "points_per_game": "1.8",
       "expected_points_next": null,
       "fixtures": [
@@ -125646,7 +125831,7 @@
       "clean_sheets": 1,
       "bonus": 0,
       "expected_goal_involvements": "0.22",
-      "form": "1.3",
+      "form": "1.4",
       "points_per_game": "1.9",
       "expected_points_next": null,
       "fixtures": [
@@ -126382,7 +126567,7 @@
       "clean_sheets": 1,
       "bonus": 3,
       "expected_goal_involvements": "1.85",
-      "form": "3.3",
+      "form": "1.4",
       "points_per_game": "3.1",
       "expected_points_next": null,
       "fixtures": [
@@ -126750,7 +126935,7 @@
       "clean_sheets": 1,
       "bonus": 0,
       "expected_goal_involvements": "1.10",
-      "form": "1.0",
+      "form": "0.8",
       "points_per_game": "1.9",
       "expected_points_next": null,
       "fixtures": [
@@ -126934,7 +127119,7 @@
       "clean_sheets": 0,
       "bonus": 0,
       "expected_goal_involvements": "0.46",
-      "form": "1.2",
+      "form": "0.8",
       "points_per_game": "2.8",
       "expected_points_next": null,
       "fixtures": [
@@ -127302,7 +127487,7 @@
       "clean_sheets": 1,
       "bonus": 0,
       "expected_goal_involvements": "0.38",
-      "form": "1.3",
+      "form": "1.6",
       "points_per_game": "2.7",
       "expected_points_next": null,
       "fixtures": [
@@ -127486,7 +127671,7 @@
       "clean_sheets": 1,
       "bonus": 0,
       "expected_goal_involvements": "0.89",
-      "form": "1.3",
+      "form": "1.2",
       "points_per_game": "2.6",
       "expected_points_next": null,
       "fixtures": [
@@ -127670,7 +127855,7 @@
       "clean_sheets": 1,
       "bonus": 0,
       "expected_goal_involvements": "1.05",
-      "form": "1.5",
+      "form": "1.6",
       "points_per_game": "1.7",
       "expected_points_next": null,
       "fixtures": [
@@ -128406,7 +128591,7 @@
       "clean_sheets": 7,
       "bonus": 0,
       "expected_goal_involvements": "1.82",
-      "form": "4.3",
+      "form": "3.8",
       "points_per_game": "3.6",
       "expected_points_next": null,
       "fixtures": [
@@ -128958,7 +129143,7 @@
       "clean_sheets": 2,
       "bonus": 7,
       "expected_goal_involvements": "4.98",
-      "form": "5.8",
+      "form": "7.0",
       "points_per_game": "4.8",
       "expected_points_next": null,
       "fixtures": [
@@ -129142,7 +129327,7 @@
       "clean_sheets": 2,
       "bonus": 6,
       "expected_goal_involvements": "3.95",
-      "form": "3.8",
+      "form": "4.2",
       "points_per_game": "3.2",
       "expected_points_next": null,
       "fixtures": [
@@ -129872,7 +130057,7 @@
       "monitor": 4,
       "dated_returns": 3,
       "decision_count": 7,
-      "active_watch_count": 103,
+      "active_watch_count": 104,
       "transfer_alerts": 0,
       "early_pickups": 0
     },
@@ -132889,7 +133074,7 @@
         "clean_sheets": 5,
         "bonus": 9,
         "expected_goal_involvements": "0.06",
-        "form": "4.2",
+        "form": "2.8",
         "points_per_game": "3.6",
         "expected_points_next": null,
         "fixtures": [
@@ -133086,7 +133271,7 @@
         "clean_sheets": 7,
         "bonus": 7,
         "expected_goal_involvements": "2.44",
-        "form": "3.2",
+        "form": "3.6",
         "points_per_game": "5.3",
         "expected_points_next": null,
         "fixtures": [
@@ -133283,7 +133468,7 @@
         "clean_sheets": 4,
         "bonus": 3,
         "expected_goal_involvements": "2.26",
-        "form": "5.2",
+        "form": "4.6",
         "points_per_game": "4.3",
         "expected_points_next": null,
         "fixtures": [
@@ -133677,7 +133862,7 @@
         "clean_sheets": 4,
         "bonus": 9,
         "expected_goal_involvements": "2.28",
-        "form": "5.3",
+        "form": "6.2",
         "points_per_game": "4.9",
         "expected_points_next": null,
         "fixtures": [
@@ -134071,7 +134256,7 @@
         "clean_sheets": 3,
         "bonus": 6,
         "expected_goal_involvements": "6.08",
-        "form": "3.7",
+        "form": "3.4",
         "points_per_game": "4.9",
         "expected_points_next": null,
         "fixtures": [
@@ -134268,7 +134453,7 @@
         "clean_sheets": 4,
         "bonus": 11,
         "expected_goal_involvements": "7.15",
-        "form": "9.0",
+        "form": "9.4",
         "points_per_game": "6.1",
         "expected_points_next": null,
         "fixtures": [
@@ -134662,7 +134847,7 @@
         "clean_sheets": 4,
         "bonus": 15,
         "expected_goal_involvements": "7.68",
-        "form": "4.5",
+        "form": "5.0",
         "points_per_game": "5.8",
         "expected_points_next": null,
         "fixtures": [
@@ -135058,7 +135243,7 @@
         "clean_sheets": 4,
         "bonus": 2,
         "expected_goal_involvements": "4.76",
-        "form": "2.5",
+        "form": "1.6",
         "points_per_game": "2.5",
         "expected_points_next": null,
         "fixtures": [
@@ -136644,7 +136829,7 @@
           "clean_sheets": 5,
           "bonus": 9,
           "expected_goal_involvements": "0.06",
-          "form": "4.2",
+          "form": "2.8",
           "points_per_game": "3.6",
           "expected_points_next": null,
           "fixtures": [
@@ -136841,7 +137026,7 @@
           "clean_sheets": 7,
           "bonus": 7,
           "expected_goal_involvements": "2.44",
-          "form": "3.2",
+          "form": "3.6",
           "points_per_game": "5.3",
           "expected_points_next": null,
           "fixtures": [
@@ -137038,7 +137223,7 @@
           "clean_sheets": 4,
           "bonus": 3,
           "expected_goal_involvements": "2.26",
-          "form": "5.2",
+          "form": "4.6",
           "points_per_game": "4.3",
           "expected_points_next": null,
           "fixtures": [
@@ -137432,7 +137617,7 @@
           "clean_sheets": 4,
           "bonus": 9,
           "expected_goal_involvements": "2.28",
-          "form": "5.3",
+          "form": "6.2",
           "points_per_game": "4.9",
           "expected_points_next": null,
           "fixtures": [
@@ -137826,7 +138011,7 @@
           "clean_sheets": 3,
           "bonus": 6,
           "expected_goal_involvements": "6.08",
-          "form": "3.7",
+          "form": "3.4",
           "points_per_game": "4.9",
           "expected_points_next": null,
           "fixtures": [
@@ -138023,7 +138208,7 @@
           "clean_sheets": 4,
           "bonus": 11,
           "expected_goal_involvements": "7.15",
-          "form": "9.0",
+          "form": "9.4",
           "points_per_game": "6.1",
           "expected_points_next": null,
           "fixtures": [
@@ -138417,7 +138602,7 @@
           "clean_sheets": 4,
           "bonus": 15,
           "expected_goal_involvements": "7.68",
-          "form": "4.5",
+          "form": "5.0",
           "points_per_game": "5.8",
           "expected_points_next": null,
           "fixtures": [
@@ -138813,7 +138998,7 @@
           "clean_sheets": 4,
           "bonus": 2,
           "expected_goal_involvements": "4.76",
-          "form": "2.5",
+          "form": "1.6",
           "points_per_game": "2.5",
           "expected_points_next": null,
           "fixtures": [
@@ -140206,7 +140391,7 @@
           "clean_sheets": 4,
           "bonus": 5,
           "expected_goal_involvements": "1.88",
-          "form": "3.0",
+          "form": "3.2",
           "points_per_game": "3.7",
           "expected_points_next": null,
           "fixtures": [
@@ -140403,7 +140588,7 @@
           "clean_sheets": 3,
           "bonus": 6,
           "expected_goal_involvements": "3.14",
-          "form": "3.7",
+          "form": "4.2",
           "points_per_game": "4.1",
           "expected_points_next": null,
           "fixtures": [
@@ -140797,7 +140982,7 @@
           "clean_sheets": 5,
           "bonus": 7,
           "expected_goal_involvements": "2.08",
-          "form": "3.0",
+          "form": "3.6",
           "points_per_game": "6.0",
           "expected_points_next": null,
           "fixtures": [
@@ -140994,7 +141179,7 @@
           "clean_sheets": 3,
           "bonus": 9,
           "expected_goal_involvements": "4.62",
-          "form": "5.0",
+          "form": "5.8",
           "points_per_game": "4.7",
           "expected_points_next": null,
           "fixtures": [
@@ -141388,7 +141573,7 @@
           "clean_sheets": 7,
           "bonus": 12,
           "expected_goal_involvements": "7.46",
-          "form": "4.5",
+          "form": "4.4",
           "points_per_game": "4.8",
           "expected_points_next": null,
           "fixtures": [
@@ -141981,7 +142166,7 @@
           "clean_sheets": 0,
           "bonus": 6,
           "expected_goal_involvements": "3.73",
-          "form": "1.8",
+          "form": "2.0",
           "points_per_game": "3.0",
           "expected_points_next": null,
           "fixtures": [
@@ -143146,7 +143331,7 @@
         "clean_sheets": 7,
         "bonus": 12,
         "expected_goal_involvements": "7.46",
-        "form": "4.5",
+        "form": "4.4",
         "points_per_game": "4.8",
         "expected_points_next": null,
         "fixtures": [
@@ -143330,7 +143515,7 @@
         "clean_sheets": 5,
         "bonus": 7,
         "expected_goal_involvements": "2.08",
-        "form": "3.0",
+        "form": "3.6",
         "points_per_game": "6.0",
         "expected_points_next": null,
         "fixtures": [
@@ -143698,7 +143883,7 @@
         "clean_sheets": 4,
         "bonus": 5,
         "expected_goal_involvements": "1.88",
-        "form": "3.0",
+        "form": "3.2",
         "points_per_game": "3.7",
         "expected_points_next": null,
         "fixtures": [
@@ -144434,7 +144619,7 @@
         "clean_sheets": 3,
         "bonus": 9,
         "expected_goal_involvements": "4.62",
-        "form": "5.0",
+        "form": "5.8",
         "points_per_game": "4.7",
         "expected_points_next": null,
         "fixtures": [
@@ -144802,7 +144987,7 @@
         "clean_sheets": 3,
         "bonus": 6,
         "expected_goal_involvements": "3.14",
-        "form": "3.7",
+        "form": "4.2",
         "points_per_game": "4.1",
         "expected_points_next": null,
         "fixtures": [
@@ -145354,7 +145539,7 @@
         "clean_sheets": 0,
         "bonus": 6,
         "expected_goal_involvements": "3.73",
-        "form": "1.8",
+        "form": "2.0",
         "points_per_game": "3.0",
         "expected_points_next": null,
         "fixtures": [
@@ -145828,7 +146013,7 @@
         "clean_sheets": 5,
         "bonus": 9,
         "expected_goal_involvements": "0.06",
-        "form": "4.2",
+        "form": "2.8",
         "points_per_game": "3.6",
         "expected_points_next": null,
         "fixtures": [
@@ -146014,7 +146199,7 @@
         "clean_sheets": 4,
         "bonus": 3,
         "expected_goal_involvements": "2.26",
-        "form": "5.2",
+        "form": "4.6",
         "points_per_game": "4.3",
         "expected_points_next": null,
         "fixtures": [
@@ -146200,7 +146385,7 @@
         "clean_sheets": 7,
         "bonus": 7,
         "expected_goal_involvements": "2.44",
-        "form": "3.2",
+        "form": "3.6",
         "points_per_game": "5.3",
         "expected_points_next": null,
         "fixtures": [
@@ -146386,7 +146571,7 @@
         "clean_sheets": 4,
         "bonus": 9,
         "expected_goal_involvements": "2.28",
-        "form": "5.3",
+        "form": "6.2",
         "points_per_game": "4.9",
         "expected_points_next": null,
         "fixtures": [
@@ -146944,7 +147129,7 @@
         "clean_sheets": 3,
         "bonus": 6,
         "expected_goal_involvements": "6.08",
-        "form": "3.7",
+        "form": "3.4",
         "points_per_game": "4.9",
         "expected_points_next": null,
         "fixtures": [
@@ -147316,7 +147501,7 @@
         "clean_sheets": 4,
         "bonus": 11,
         "expected_goal_involvements": "7.15",
-        "form": "9.0",
+        "form": "9.4",
         "points_per_game": "6.1",
         "expected_points_next": null,
         "fixtures": [
@@ -147688,7 +147873,7 @@
         "clean_sheets": 4,
         "bonus": 15,
         "expected_goal_involvements": "7.68",
-        "form": "4.5",
+        "form": "5.0",
         "points_per_game": "5.8",
         "expected_points_next": null,
         "fixtures": [
@@ -148062,7 +148247,7 @@
         "clean_sheets": 4,
         "bonus": 2,
         "expected_goal_involvements": "4.76",
-        "form": "2.5",
+        "form": "1.6",
         "points_per_game": "2.5",
         "expected_points_next": null,
         "fixtures": [
@@ -155224,7 +155409,7 @@
       "17": {
         "baseline": {
           "model": "v0.3",
-          "captured_at": "2026-12-21T05:47:22.477327+00:00",
+          "captured_at": "2026-12-21T17:57:17.214727+00:00",
           "captured_phase": "SCHEDULED",
           "calibration_eligible": true,
           "exclusion_reason": null,
@@ -155333,7 +155518,7 @@
         },
         "challenger": {
           "model": "v0.3",
-          "captured_at": "2026-12-21T05:47:22.477327+00:00",
+          "captured_at": "2026-12-21T17:57:17.214727+00:00",
           "captured_phase": "SCHEDULED",
           "calibration_eligible": true,
           "exclusion_reason": null,
@@ -156438,6 +156623,25 @@
       {
         "kind": "availability",
         "priority": "important",
+        "title": "Philogene: availability fell",
+        "detail": "Availability Score 100 → 75 (-25).",
+        "badge": "↓ FIT",
+        "player_id": 318,
+        "player": "Philogene",
+        "club": "IPS",
+        "team_code": 40,
+        "position": "MID",
+        "event_id": "e03f42c81baae3bf",
+        "stream": "availability:player:318",
+        "decision_gameweek": 17,
+        "first_seen": "2026-12-21T17:57:17.214727+00:00",
+        "last_seen": "2026-12-21T17:57:17.214727+00:00",
+        "occurrences": 1,
+        "status": "active"
+      },
+      {
+        "kind": "availability",
+        "priority": "important",
         "title": "Garner: availability fell",
         "detail": "Availability Score 100 → 0 (-100).",
         "badge": "↓ FIT",
@@ -156448,25 +156652,6 @@
         "position": "MID",
         "event_id": "e15259fe1e879bdd",
         "stream": "availability:player:239",
-        "decision_gameweek": 17,
-        "first_seen": "2026-12-20T20:07:55.221184+00:00",
-        "last_seen": "2026-12-20T20:07:55.221184+00:00",
-        "occurrences": 1,
-        "status": "active"
-      },
-      {
-        "kind": "availability",
-        "priority": "important",
-        "title": "Davis: availability fell",
-        "detail": "Availability Score 100 → 75 (-25).",
-        "badge": "↓ FIT",
-        "player_id": 305,
-        "player": "Davis",
-        "club": "IPS",
-        "team_code": 40,
-        "position": "DEF",
-        "event_id": "f84839b5cc7d827e",
-        "stream": "availability:player:305",
         "decision_gameweek": 17,
         "first_seen": "2026-12-20T20:07:55.221184+00:00",
         "last_seen": "2026-12-20T20:07:55.221184+00:00",
@@ -156645,6 +156830,25 @@
         "status": "active"
       },
       {
+        "kind": "player_news",
+        "priority": "watch",
+        "title": "Davis: player news changed",
+        "detail": "Illness - 75% chance of playing",
+        "badge": "NEWS",
+        "player_id": 305,
+        "player": "Davis",
+        "club": "IPS",
+        "team_code": 40,
+        "position": "DEF",
+        "event_id": "c9d51e82f6246ba7",
+        "stream": "availability:player:305",
+        "decision_gameweek": 17,
+        "first_seen": "2026-12-21T17:57:17.214727+00:00",
+        "last_seen": "2026-12-21T17:57:17.214727+00:00",
+        "occurrences": 1,
+        "status": "active"
+      },
+      {
         "kind": "availability",
         "priority": "watch",
         "title": "Zubimendi: availability improved",
@@ -156738,6 +156942,26 @@
         "last_seen": "2026-12-20T14:36:29.515530+00:00",
         "occurrences": 1,
         "status": "active"
+      },
+      {
+        "kind": "availability",
+        "priority": "important",
+        "title": "Davis: availability fell",
+        "detail": "Availability Score 100 → 75 (-25).",
+        "badge": "↓ FIT",
+        "player_id": 305,
+        "player": "Davis",
+        "club": "IPS",
+        "team_code": 40,
+        "position": "DEF",
+        "event_id": "f84839b5cc7d827e",
+        "stream": "availability:player:305",
+        "decision_gameweek": 17,
+        "first_seen": "2026-12-20T20:07:55.221184+00:00",
+        "last_seen": "2026-12-20T20:07:55.221184+00:00",
+        "occurrences": 1,
+        "status": "resolved",
+        "resolved_at": "2026-12-21T17:57:17.214727+00:00"
       },
       {
         "kind": "gameweek_rollover",
@@ -159068,7 +159292,10 @@
         ]
       }
     ],
-    "new_item_ids": [],
+    "new_item_ids": [
+      "e03f42c81baae3bf",
+      "c9d51e82f6246ba7"
+    ],
     "changed_player_ids": [
       19,
       69,
@@ -159077,6 +159304,7 @@
       247,
       254,
       305,
+      318,
       328,
       447,
       464,
@@ -159089,14 +159317,14 @@
     ],
     "summary": {
       "critical": 0,
-      "important": 11,
-      "watch": 5,
+      "important": 12,
+      "watch": 6,
       "info": 1
     },
     "active_summary": {
       "critical": 0,
       "important": 11,
-      "watch": 5,
+      "watch": 6,
       "info": 0
     },
     "note": "Updates persist for the current decision Gameweek; small score noise remains intentionally suppressed."

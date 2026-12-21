@@ -3506,7 +3506,7 @@
     "owner_raw": null,
     "owner_entry_id": null,
     "chance_next_round": 75,
-    "news": "Unspecified injury - 75% chance of playing",
+    "news": "Illness - 75% chance of playing",
     "news_added": "2026-12-20T15:00:06.505920Z"
   },
   {
@@ -4012,9 +4012,9 @@
     "status": "a",
     "owner_raw": null,
     "owner_entry_id": null,
-    "chance_next_round": 100,
-    "news": "",
-    "news_added": "2026-08-25T11:30:07.532993Z"
+    "chance_next_round": 75,
+    "news": "Illness - 75% chance of playing",
+    "news_added": "2026-12-21T10:30:07.302825Z"
   },
   {
     "player_id": 19,
