@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T02:10:57.575619+00:00",
+  "generated_at": "2026-12-22T11:41:28.422304+00:00",
   "league_id": "58312",
   "league_name": "SD13 Þeir síðustu urðu fyrstir",
   "current_gameweek": 16,
@@ -1503,7 +1503,7 @@
       "assists": 2,
       "clean_sheets": 3,
       "bonus": 6,
-      "expected_goal_involvements": "6.26",
+      "expected_goal_involvements": "6.25",
       "form": "3.8",
       "points_per_game": "4.8",
       "expected_points_next": null,
@@ -2239,7 +2239,7 @@
       "assists": 2,
       "clean_sheets": 5,
       "bonus": 15,
-      "expected_goal_involvements": "8.00",
+      "expected_goal_involvements": "7.99",
       "form": "5.4",
       "points_per_game": "5.5",
       "expected_points_next": null,
@@ -3848,7 +3848,7 @@
       "assists": 0,
       "clean_sheets": 1,
       "bonus": 0,
-      "expected_goal_involvements": "0.79",
+      "expected_goal_involvements": "0.87",
       "form": "1.4",
       "points_per_game": "1.2",
       "expected_points_next": null,
@@ -48604,7 +48604,7 @@
         "injury_return_signal": "out",
         "expected_return": null,
         "expected_return_gameweek": null,
-        "health_trend": "worsening",
+        "health_trend": "stable",
         "roster_score": 34.7,
         "stash_score": 35.7,
         "recommendation": "PASS",
@@ -51392,7 +51392,7 @@
       "assists": 0,
       "clean_sheets": 3,
       "bonus": 0,
-      "expected_goal_involvements": "2.08",
+      "expected_goal_involvements": "2.06",
       "form": "3.6",
       "points_per_game": "2.5",
       "expected_points_next": null,
@@ -51549,7 +51549,7 @@
         "injury_return_signal": "out",
         "expected_return": null,
         "expected_return_gameweek": null,
-        "health_trend": "news-changed",
+        "health_trend": "stable",
         "roster_score": 32.2,
         "stash_score": 34.2,
         "recommendation": "PASS",
@@ -53446,7 +53446,7 @@
         "injury_return_signal": "near-return",
         "expected_return": null,
         "expected_return_gameweek": null,
-        "health_trend": "worsening",
+        "health_trend": "stable",
         "roster_score": 55.2,
         "stash_score": 49.6,
         "recommendation": "PASS",
@@ -62084,7 +62084,7 @@
         "injury_return_signal": "fit",
         "expected_return": null,
         "expected_return_gameweek": null,
-        "health_trend": "improving",
+        "health_trend": "stable",
         "roster_score": 57.8,
         "stash_score": 55.2,
         "recommendation": "PASS",
@@ -71619,7 +71619,7 @@
       "assists": 1,
       "clean_sheets": 0,
       "bonus": 0,
-      "expected_goal_involvements": "1.05",
+      "expected_goal_involvements": "1.17",
       "form": "1.0",
       "points_per_game": "1.3",
       "expected_points_next": null,
@@ -71697,7 +71697,7 @@
         "floor_score": 54.8,
         "upside_score": 82.3,
         "points_per_90": 5.74,
-        "attack_returns_per_90": 0.65,
+        "attack_returns_per_90": 0.68,
         "historical_prior_active": true,
         "recent_match_evidence": {
           "version": "v1",
@@ -84710,7 +84710,7 @@
       "assists": 0,
       "clean_sheets": 1,
       "bonus": 5,
-      "expected_goal_involvements": "1.72",
+      "expected_goal_involvements": "1.77",
       "form": "4.0",
       "points_per_game": "2.5",
       "expected_points_next": null,
@@ -86405,7 +86405,7 @@
       "assists": 2,
       "clean_sheets": 2,
       "bonus": 9,
-      "expected_goal_involvements": "2.95",
+      "expected_goal_involvements": "2.78",
       "form": "8.4",
       "points_per_game": "4.9",
       "expected_points_next": null,
@@ -86483,7 +86483,7 @@
         "floor_score": 67.1,
         "upside_score": 75.0,
         "points_per_90": 5.38,
-        "attack_returns_per_90": 0.54,
+        "attack_returns_per_90": 0.53,
         "historical_prior_active": true,
         "recent_match_evidence": {
           "version": "v1",
@@ -106101,12 +106101,12 @@
         "availability_score": 100.0,
         "post_return_fixture_score": null,
         "stash_fixture_score": 53.4,
-        "start_probability": 70.0,
-        "expected_minutes": 60.0,
-        "usage_score": 68.5,
+        "start_probability": 7.8,
+        "expected_minutes": 6.7,
+        "usage_score": 7.6,
         "sample_confidence": 0.0,
         "role_evidence": "LOW",
-        "floor_score": 48.9,
+        "floor_score": 33.7,
         "upside_score": 45.3,
         "points_per_90": 0.0,
         "attack_returns_per_90": 0.0,
@@ -106128,8 +106128,8 @@
         "expected_return": null,
         "expected_return_gameweek": null,
         "health_trend": "stable",
-        "roster_score": 51.4,
-        "stash_score": 46.5,
+        "roster_score": 39.2,
+        "stash_score": 39.2,
         "recommendation": "PASS",
         "recommendation_reason": "Current value does not justify using a roster spot.",
         "external_ratings": []
@@ -106140,17 +106140,17 @@
         "drop_player": "Kelleher",
         "drop_club": "BRE",
         "position": "GKP",
-        "roster_delta": 0.8,
-        "immediate_delta": 33.2,
-        "future_delta": -6.2,
-        "floor_delta": -2.8,
+        "roster_delta": -11.4,
+        "immediate_delta": 8.1,
+        "future_delta": -13.5,
+        "floor_delta": -18.0,
         "upside_delta": -18.3,
-        "combined_delta": 5.2,
+        "combined_delta": -8.6,
         "confidence": "LOW",
         "preseason_guardrail": false,
         "true_stash_candidate": false,
-        "action": "CONSIDER",
-        "comparison_action": "CONSIDER",
+        "action": "HOLD / WATCH",
+        "comparison_action": "KEEP ROSTER",
         "policy_revision": "20260910.2",
         "reason": "Overall improvement is below the priority threshold of 20 heuristic points. Comparison evidence is not HIGH. The move reduces the projected floor. The move reduces four-Gameweek roster value. Production baseline 17.3 versus 91.8: more than 5 points lower. Expected minutes are below 65.",
         "priority_checks_failed": [
@@ -106252,12 +106252,12 @@
         "availability_score": 100.0,
         "post_return_fixture_score": null,
         "stash_fixture_score": 61.4,
-        "start_probability": 70.0,
-        "expected_minutes": 60.0,
-        "usage_score": 68.5,
+        "start_probability": 7.8,
+        "expected_minutes": 6.7,
+        "usage_score": 7.6,
         "sample_confidence": 0.0,
         "role_evidence": "LOW",
-        "floor_score": 41.7,
+        "floor_score": 26.5,
         "upside_score": 37.7,
         "points_per_90": 0.0,
         "attack_returns_per_90": 0.0,
@@ -106279,8 +106279,8 @@
         "expected_return": null,
         "expected_return_gameweek": null,
         "health_trend": "stable",
-        "roster_score": 51.7,
-        "stash_score": 44.2,
+        "roster_score": 39.5,
+        "stash_score": 36.9,
         "recommendation": "PASS",
         "recommendation_reason": "Current value does not justify using a roster spot.",
         "external_ratings": []
@@ -106291,12 +106291,12 @@
         "drop_player": "Virgil",
         "drop_club": "LIV",
         "position": "DEF",
-        "roster_delta": 0.3,
-        "immediate_delta": 25.9,
-        "future_delta": -5.0,
-        "floor_delta": -11.5,
+        "roster_delta": -11.9,
+        "immediate_delta": 0.8,
+        "future_delta": -12.3,
+        "floor_delta": -26.7,
         "upside_delta": -13.0,
-        "combined_delta": 2.6,
+        "combined_delta": -11.1,
         "confidence": "LOW",
         "preseason_guardrail": false,
         "true_stash_candidate": false,
@@ -106403,12 +106403,12 @@
         "availability_score": 100.0,
         "post_return_fixture_score": null,
         "stash_fixture_score": 54.6,
-        "start_probability": 70.0,
-        "expected_minutes": 60.0,
-        "usage_score": 68.5,
+        "start_probability": 7.8,
+        "expected_minutes": 6.7,
+        "usage_score": 7.6,
         "sample_confidence": 0.0,
         "role_evidence": "LOW",
-        "floor_score": 41.1,
+        "floor_score": 25.9,
         "upside_score": 34.9,
         "points_per_90": 0.0,
         "attack_returns_per_90": 0.0,
@@ -106430,8 +106430,8 @@
         "expected_return": null,
         "expected_return_gameweek": null,
         "health_trend": "stable",
-        "roster_score": 48.7,
-        "stash_score": 41.3,
+        "roster_score": 36.5,
+        "stash_score": 34.0,
         "recommendation": "PASS",
         "recommendation_reason": "Current value does not justify using a roster spot.",
         "external_ratings": []
@@ -106442,12 +106442,12 @@
         "drop_player": "Saka",
         "drop_club": "ARS",
         "position": "MID",
-        "roster_delta": -0.8,
-        "immediate_delta": 32.1,
-        "future_delta": -21.1,
-        "floor_delta": -7.6,
+        "roster_delta": -13.0,
+        "immediate_delta": 7.0,
+        "future_delta": -28.4,
+        "floor_delta": -22.8,
         "upside_delta": -37.4,
-        "combined_delta": -0.9,
+        "combined_delta": -14.7,
         "confidence": "LOW",
         "preseason_guardrail": false,
         "true_stash_candidate": false,
@@ -118458,7 +118458,7 @@
         "injury_return_signal": "out",
         "expected_return": null,
         "expected_return_gameweek": null,
-        "health_trend": "worsening",
+        "health_trend": "stable",
         "roster_score": 34.7,
         "stash_score": 35.7,
         "recommendation": "PASS",
@@ -119037,7 +119037,7 @@
       "assists": 0,
       "clean_sheets": 3,
       "bonus": 0,
-      "expected_goal_involvements": "2.08",
+      "expected_goal_involvements": "2.06",
       "form": "3.6",
       "points_per_game": "2.5",
       "expected_points_next": null,
@@ -119194,7 +119194,7 @@
         "injury_return_signal": "out",
         "expected_return": null,
         "expected_return_gameweek": null,
-        "health_trend": "news-changed",
+        "health_trend": "stable",
         "roster_score": 32.2,
         "stash_score": 34.2,
         "recommendation": "PASS",
@@ -119746,7 +119746,7 @@
         "injury_return_signal": "near-return",
         "expected_return": null,
         "expected_return_gameweek": null,
-        "health_trend": "worsening",
+        "health_trend": "stable",
         "roster_score": 55.2,
         "stash_score": 49.6,
         "recommendation": "PASS",
@@ -133244,7 +133244,7 @@
       }
     }
   ],
-  "gameweek_phase": "LIVE",
+  "gameweek_phase": "FINAL",
   "decision_gameweek_phase": "SCHEDULED",
   "recommended_lineup": {
     "model": "v0.6.3",
@@ -134454,7 +134454,7 @@
         "assists": 2,
         "clean_sheets": 3,
         "bonus": 6,
-        "expected_goal_involvements": "6.26",
+        "expected_goal_involvements": "6.25",
         "form": "3.8",
         "points_per_game": "4.8",
         "expected_points_next": null,
@@ -135045,7 +135045,7 @@
         "assists": 2,
         "clean_sheets": 5,
         "bonus": 15,
-        "expected_goal_involvements": "8.00",
+        "expected_goal_involvements": "7.99",
         "form": "5.4",
         "points_per_game": "5.5",
         "expected_points_next": null,
@@ -136421,8 +136421,8 @@
     "opponent": {
       "display_name": "Gooseboys",
       "rank": 6,
-      "h2h_points": 15,
-      "points_for": 623
+      "h2h_points": 18,
+      "points_for": 663
     },
     "opponent_profile": {
       "model": "v0.3",
@@ -136451,17 +136451,17 @@
         "adds": 23,
         "drops": 23,
         "average_transfer_value": 9.9,
-        "lineup_gameweeks": 15,
-        "average_lineup_efficiency": 91.5,
+        "lineup_gameweeks": 16,
+        "average_lineup_efficiency": 91.1,
         "transfer_score": 51.4,
-        "lineup_score": 59.7,
-        "projected_points_adjustment": 0.4,
+        "lineup_score": 59.1,
+        "projected_points_adjustment": 0.3,
         "evidence": "MEDIUM"
       },
       "decision_threat": {
         "level": "MEDIUM",
-        "score": 55.0,
-        "projected_points_adjustment": 0.4,
+        "score": 53.8,
+        "projected_points_adjustment": 0.3,
         "evidence": "MEDIUM",
         "basis": "Draft quality is a small early-season prior; observed transfer and lineup decisions gradually replace it."
       }
@@ -136469,7 +136469,7 @@
     "my_standing": {
       "rank": 3,
       "h2h_points": 24,
-      "points_for": 665
+      "points_for": 723
     },
     "result": {
       "status": "SCHEDULED",
@@ -138209,7 +138209,7 @@
           "assists": 2,
           "clean_sheets": 3,
           "bonus": 6,
-          "expected_goal_involvements": "6.26",
+          "expected_goal_involvements": "6.25",
           "form": "3.8",
           "points_per_game": "4.8",
           "expected_points_next": null,
@@ -138800,7 +138800,7 @@
           "assists": 2,
           "clean_sheets": 5,
           "bonus": 15,
-          "expected_goal_involvements": "8.00",
+          "expected_goal_involvements": "7.99",
           "form": "5.4",
           "points_per_game": "5.5",
           "expected_points_next": null,
@@ -141377,7 +141377,7 @@
           "assists": 6,
           "clean_sheets": 3,
           "bonus": 9,
-          "expected_goal_involvements": "5.04",
+          "expected_goal_involvements": "5.14",
           "form": "6.2",
           "points_per_game": "4.6",
           "expected_points_next": null,
@@ -141455,7 +141455,7 @@
             "floor_score": 91.5,
             "upside_score": 85.5,
             "points_per_90": 5.27,
-            "attack_returns_per_90": 0.54,
+            "attack_returns_per_90": 0.55,
             "historical_prior_active": true,
             "recent_match_evidence": {
               "version": "v1",
@@ -144817,7 +144817,7 @@
         "assists": 6,
         "clean_sheets": 3,
         "bonus": 9,
-        "expected_goal_involvements": "5.04",
+        "expected_goal_involvements": "5.14",
         "form": "6.2",
         "points_per_game": "4.6",
         "expected_points_next": null,
@@ -144895,7 +144895,7 @@
           "floor_score": 91.5,
           "upside_score": 85.5,
           "points_per_90": 5.27,
-          "attack_returns_per_90": 0.54,
+          "attack_returns_per_90": 0.55,
           "historical_prior_active": true,
           "recent_match_evidence": {
             "version": "v1",
@@ -147327,7 +147327,7 @@
         "assists": 2,
         "clean_sheets": 3,
         "bonus": 6,
-        "expected_goal_involvements": "6.26",
+        "expected_goal_involvements": "6.25",
         "form": "3.8",
         "points_per_game": "4.8",
         "expected_points_next": null,
@@ -148071,7 +148071,7 @@
         "assists": 2,
         "clean_sheets": 5,
         "bonus": 15,
-        "expected_goal_involvements": "8.00",
+        "expected_goal_involvements": "7.99",
         "form": "5.4",
         "points_per_game": "5.5",
         "expected_points_next": null,
@@ -148991,7 +148991,7 @@
     "model": "v0.3",
     "current": {
       "gameweek": 16,
-      "phase": "LIVE",
+      "phase": "FINAL",
       "forecast": {
         "model": "v0.3",
         "captured_at": "2026-12-12T19:43:47.432806+00:00",
@@ -149169,8 +149169,12 @@
         "h2h_score_source": "league_details"
       },
       "evaluation": {
-        "complete": false,
-        "calibration_eligible": true
+        "complete": true,
+        "calibration_eligible": true,
+        "recommended_absolute_error": 7.4,
+        "h2h_edge_error": 3.9,
+        "predicted_h2h_result": "WIN",
+        "h2h_result_correct": false
       },
       "deadline_selection": {
         "baseline": {
@@ -149693,18 +149697,18 @@
       },
       "selection_comparison": {
         "captured_at": "2026-12-19T05:20:07.294992+00:00",
-        "complete": false,
+        "complete": true,
         "baseline": {
           "projected_points": 52.5,
-          "actual_points": null,
-          "absolute_error": null
+          "actual_points": 58.0,
+          "absolute_error": 5.5
         },
         "challenger": {
           "projected_points": 52.8,
-          "actual_points": null,
-          "absolute_error": null
+          "actual_points": 53.0,
+          "absolute_error": 0.2
         },
-        "challenger_gain": null,
+        "challenger_gain": -5.0,
         "note": "Raw XI player points, without simulated autosubs; experimental selection only."
       }
     },
@@ -155608,7 +155612,7 @@
       "17": {
         "baseline": {
           "model": "v0.3",
-          "captured_at": "2026-12-22T02:10:57.575619+00:00",
+          "captured_at": "2026-12-22T11:41:28.422304+00:00",
           "captured_phase": "SCHEDULED",
           "calibration_eligible": true,
           "exclusion_reason": null,
@@ -155717,7 +155721,7 @@
         },
         "challenger": {
           "model": "v0.3",
-          "captured_at": "2026-12-22T02:10:57.575619+00:00",
+          "captured_at": "2026-12-22T11:41:28.422304+00:00",
           "captured_phase": "SCHEDULED",
           "calibration_eligible": true,
           "exclusion_reason": null,
@@ -156137,8 +156141,8 @@
         "opponent": {
           "display_name": "Gooseboys",
           "rank": 6,
-          "h2h_points": 15,
-          "points_for": 623
+          "h2h_points": 18,
+          "points_for": 663
         },
         "my": {
           "formation": "4-4-2",
@@ -156149,12 +156153,12 @@
         },
         "opponent_projection": {
           "formation": "5-4-1",
-          "total": 49.3,
-          "range_low": 28.2,
-          "range_high": 70.1,
+          "total": 49.2,
+          "range_low": 28.1,
+          "range_high": 70.0,
           "evidence": "HIGH",
           "roster_total": 48.9,
-          "decision_adjustment": 0.4
+          "decision_adjustment": 0.3
         },
         "opponent_profile": {
           "model": "v0.3",
@@ -156183,23 +156187,23 @@
             "adds": 23,
             "drops": 23,
             "average_transfer_value": 9.9,
-            "lineup_gameweeks": 15,
-            "average_lineup_efficiency": 91.5,
+            "lineup_gameweeks": 16,
+            "average_lineup_efficiency": 91.1,
             "transfer_score": 51.4,
-            "lineup_score": 59.7,
-            "projected_points_adjustment": 0.4,
+            "lineup_score": 59.1,
+            "projected_points_adjustment": 0.3,
             "evidence": "MEDIUM"
           },
           "decision_threat": {
             "level": "MEDIUM",
-            "score": 55.0,
-            "projected_points_adjustment": 0.4,
+            "score": 53.8,
+            "projected_points_adjustment": 0.3,
             "evidence": "MEDIUM",
             "basis": "Draft quality is a small early-season prior; observed transfer and lineup decisions gradually replace it."
           }
         },
-        "decision_adjustment": 0.4,
-        "projected_edge": 4.2,
+        "decision_adjustment": 0.3,
+        "projected_edge": 4.3,
         "signal": "EDGE",
         "projection_source": "current_roster_plus_decision_profile",
         "position_edges": [
@@ -156302,7 +156306,7 @@
           "display_name": "No Salad",
           "rank": 1,
           "h2h_points": 30,
-          "points_for": 719
+          "points_for": 758
         },
         "my": {
           "formation": "4-4-2",
@@ -156347,10 +156351,10 @@
             "adds": 9,
             "drops": 9,
             "average_transfer_value": 13.1,
-            "lineup_gameweeks": 15,
-            "average_lineup_efficiency": 94.9,
+            "lineup_gameweeks": 16,
+            "average_lineup_efficiency": 95.1,
             "transfer_score": 47.3,
-            "lineup_score": 64.9,
+            "lineup_score": 65.1,
             "projected_points_adjustment": 0.4,
             "evidence": "MEDIUM"
           },
@@ -156465,8 +156469,8 @@
         "opponent": {
           "display_name": "Vængir Júpíters",
           "rank": 2,
-          "h2h_points": 27,
-          "points_for": 690
+          "h2h_points": 30,
+          "points_for": 756
         },
         "my": {
           "formation": "4-4-2",
@@ -156477,12 +156481,12 @@
         },
         "opponent_projection": {
           "formation": "4-4-2",
-          "total": 49.3,
-          "range_low": 29.3,
-          "range_high": 69.2,
+          "total": 49.4,
+          "range_low": 29.4,
+          "range_high": 69.3,
           "evidence": "HIGH",
           "roster_total": 49.0,
-          "decision_adjustment": 0.3
+          "decision_adjustment": 0.4
         },
         "opponent_profile": {
           "model": "v0.3",
@@ -156511,23 +156515,23 @@
             "adds": 26,
             "drops": 26,
             "average_transfer_value": 8.6,
-            "lineup_gameweeks": 15,
-            "average_lineup_efficiency": 87.4,
+            "lineup_gameweeks": 16,
+            "average_lineup_efficiency": 88.2,
             "transfer_score": 57.5,
-            "lineup_score": 53.6,
-            "projected_points_adjustment": 0.3,
+            "lineup_score": 54.8,
+            "projected_points_adjustment": 0.4,
             "evidence": "MEDIUM"
           },
           "decision_threat": {
             "level": "MEDIUM",
-            "score": 53.8,
-            "projected_points_adjustment": 0.3,
+            "score": 55.0,
+            "projected_points_adjustment": 0.4,
             "evidence": "MEDIUM",
             "basis": "Draft quality is a small early-season prior; observed transfer and lineup decisions gradually replace it."
           }
         },
-        "decision_adjustment": 0.3,
-        "projected_edge": 3.3,
+        "decision_adjustment": 0.4,
+        "projected_edge": 3.2,
         "signal": "EDGE",
         "projection_source": "current_roster_plus_decision_profile",
         "position_edges": [
@@ -156628,9 +156632,9 @@
         "available": true,
         "opponent": {
           "display_name": "Weapon X",
-          "rank": 4,
+          "rank": 5,
           "h2h_points": 19,
-          "points_for": 686
+          "points_for": 735
         },
         "my": {
           "formation": "4-4-2",
@@ -156675,10 +156679,10 @@
             "adds": 22,
             "drops": 22,
             "average_transfer_value": 7.7,
-            "lineup_gameweeks": 15,
+            "lineup_gameweeks": 16,
             "average_lineup_efficiency": 86.9,
             "transfer_score": 52.3,
-            "lineup_score": 52.9,
+            "lineup_score": 52.8,
             "projected_points_adjustment": 0.2,
             "evidence": "HIGH"
           },
@@ -156801,7 +156805,7 @@
       "toughest_matchup": {
         "gameweek": 19,
         "opponent": "Vængir Júpíters",
-        "projected_edge": 3.3
+        "projected_edge": 3.2
       },
       "best_opportunity": {
         "gameweek": 18,
@@ -157237,6 +157241,26 @@
         "occurrences": 1,
         "status": "resolved",
         "resolved_at": "2026-12-21T17:57:17.214727+00:00"
+      },
+      {
+        "kind": "gameweek_result",
+        "priority": "info",
+        "title": "GW16 result captured",
+        "detail": "Official XI: 58 points. Toolkit XI: 58 actual versus 50.6 projected. H2H: 58–61.",
+        "badge": "GW FINAL",
+        "player_id": null,
+        "player": null,
+        "club": null,
+        "team_code": null,
+        "position": null,
+        "event_id": "ed2302004d49063c",
+        "stream": "gameweek_result:GW16 result captured",
+        "decision_gameweek": 17,
+        "first_seen": "2026-12-22T11:41:28.422304+00:00",
+        "last_seen": "2026-12-22T11:41:28.422304+00:00",
+        "occurrences": 1,
+        "status": "resolved",
+        "resolved_at": "2026-12-22T11:41:28.422304+00:00"
       },
       {
         "kind": "gameweek_rollover",
@@ -159568,10 +159592,7 @@
       }
     ],
     "new_item_ids": [
-      "9d0f94d4b92fe771",
-      "575fb69ee303aed9",
-      "9d4bba24e0283065",
-      "64fa660083ead3e7"
+      "ed2302004d49063c"
     ],
     "changed_player_ids": [
       19,
@@ -159600,7 +159621,7 @@
       "critical": 0,
       "important": 15,
       "watch": 7,
-      "info": 1
+      "info": 2
     },
     "active_summary": {
       "critical": 0,
