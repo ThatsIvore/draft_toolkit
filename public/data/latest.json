@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T00:26:33.140542+00:00",
+  "generated_at": "2026-12-24T11:34:56.358381+00:00",
   "league_id": "58312",
   "league_name": "SD13 Þeir síðustu urðu fyrstir",
   "current_gameweek": 16,
@@ -31338,7 +31338,7 @@
         "injury_return_signal": "fit",
         "expected_return": null,
         "expected_return_gameweek": null,
-        "health_trend": "improving",
+        "health_trend": "stable",
         "roster_score": 63.5,
         "stash_score": 64.2,
         "recommendation": "WATCH",
@@ -155870,7 +155870,7 @@
       "17": {
         "baseline": {
           "model": "v0.3",
-          "captured_at": "2026-12-24T00:26:33.140542+00:00",
+          "captured_at": "2026-12-24T11:34:56.358381+00:00",
           "captured_phase": "SCHEDULED",
           "calibration_eligible": true,
           "exclusion_reason": null,
@@ -155979,7 +155979,7 @@
         },
         "challenger": {
           "model": "v0.3",
-          "captured_at": "2026-12-24T00:26:33.140542+00:00",
+          "captured_at": "2026-12-24T11:34:56.358381+00:00",
           "captured_phase": "SCHEDULED",
           "calibration_eligible": true,
           "exclusion_reason": null,
@@ -160530,9 +160530,7 @@
         ]
       }
     ],
-    "new_item_ids": [
-      "179dcf377278e290"
-    ],
+    "new_item_ids": [],
     "changed_player_ids": [
       12,
       54,
