@@ -3614,19 +3614,6 @@
     "news_added": "2026-11-23T12:00:05.467109Z"
   },
   {
-    "player_id": 167,
-    "player": "Delap",
-    "club": "NFO",
-    "team_id": 18,
-    "position": "FWD",
-    "status": "a",
-    "owner_raw": null,
-    "owner_entry_id": null,
-    "chance_next_round": 100,
-    "news": "",
-    "news_added": "2026-12-02T21:00:06.141878Z"
-  },
-  {
     "player_id": 125,
     "player": "Georginio",
     "club": "BHA",
@@ -7748,6 +7735,19 @@
     "news_added": "2026-07-23T12:01:23.272929Z"
   },
   {
+    "player_id": 316,
+    "player": "Emersonn",
+    "club": "IPS",
+    "team_id": 12,
+    "position": "FWD",
+    "status": "l",
+    "owner_raw": null,
+    "owner_entry_id": null,
+    "chance_next_round": 100,
+    "news": "",
+    "news_added": "2026-08-31T09:30:08.306145Z"
+  },
+  {
     "player_id": 124,
     "player": "Groß",
     "club": "BHA",
@@ -8450,6 +8450,19 @@
     "news_added": "2026-07-23T12:01:23.289376Z"
   },
   {
+    "player_id": 167,
+    "player": "Delap",
+    "club": "NFO",
+    "team_id": 18,
+    "position": "FWD",
+    "status": "o",
+    "owner_raw": 339421,
+    "owner_entry_id": 339421,
+    "chance_next_round": 100,
+    "news": "",
+    "news_added": "2026-12-02T21:00:06.141878Z"
+  },
+  {
     "player_id": 60,
     "player": "Hill",
     "club": "BOU",
@@ -8773,19 +8786,6 @@
     "chance_next_round": 100,
     "news": "",
     "news_added": "2026-11-10T19:00:09.431074Z"
-  },
-  {
-    "player_id": 316,
-    "player": "Emersonn",
-    "club": "IPS",
-    "team_id": 12,
-    "position": "FWD",
-    "status": "o",
-    "owner_raw": 339421,
-    "owner_entry_id": 339421,
-    "chance_next_round": 100,
-    "news": "",
-    "news_added": "2026-08-31T09:30:08.306145Z"
   },
   {
     "player_id": 358,

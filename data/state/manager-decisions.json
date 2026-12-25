@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25T13:49:46.982154+00:00",
+  "updated_at": "2026-12-25T18:45:29.041873+00:00",
   "managers": {
     "307364": {
       "transactions": [
@@ -6723,6 +6723,46 @@
             "incoming_starts": 1,
             "excess_points_per_player_week": -1.1
           }
+        },
+        {
+          "evaluation_version": 1,
+          "eligible": true,
+          "expected_gains": {
+            "17": 0.7,
+            "18": 0.7,
+            "19": 1.4,
+            "20": 0.5
+          },
+          "observations": {},
+          "fingerprint": "2026-12-25T18:45:29.041873+00:00:17:167:316",
+          "captured_at": "2026-12-25T18:45:29.041873+00:00",
+          "gameweek": 17,
+          "adds": [
+            {
+              "player_id": 167,
+              "player": "Delap",
+              "position": "FWD",
+              "roster_score": 69.8
+            }
+          ],
+          "drops": [
+            {
+              "player_id": 316,
+              "player": "Emersonn",
+              "position": "FWD",
+              "roster_score": 62.1
+            }
+          ],
+          "value_delta": 7.7,
+          "outcome": {
+            "status": "pending",
+            "observed_gameweeks": 0,
+            "target_gameweeks": 4,
+            "points_gain": null,
+            "incoming_started_points": null,
+            "incoming_starts": 0,
+            "excess_points_per_player_week": null
+          }
         }
       ],
       "lineups": {
@@ -10461,6 +10501,28 @@
       "from_team": "Vængir Júpíters",
       "to_team": "Free pool",
       "captured_at": "2026-12-25T11:35:22.908513+00:00",
+      "gameweek": 17,
+      "source": "ownership snapshot"
+    },
+    {
+      "type": "add",
+      "player_id": 167,
+      "player": "Delap",
+      "club": "NFO",
+      "from_team": "Free pool",
+      "to_team": "Gooseboys",
+      "captured_at": "2026-12-25T18:45:29.041873+00:00",
+      "gameweek": 17,
+      "source": "ownership snapshot"
+    },
+    {
+      "type": "drop",
+      "player_id": 316,
+      "player": "Emersonn",
+      "club": "IPS",
+      "from_team": "Gooseboys",
+      "to_team": "Free pool",
+      "captured_at": "2026-12-25T18:45:29.041873+00:00",
       "gameweek": 17,
       "source": "ownership snapshot"
     }
