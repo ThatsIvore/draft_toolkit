@@ -32,6 +32,7 @@ from .recent_match_evidence import (
 )
 from .state import compact_ownership_state, decorate_change_manager_names
 from .storage import newest_snapshot, read_json, timestamp_slug, write_json
+from .swap_points import attach_projected_gains
 from .transfer_intel import attach_transfer_intel
 from .waivers import attach_locked_analysis, attach_replacement_analysis
 
@@ -226,6 +227,8 @@ def collect(settings: Settings, client: DraftApiClient | None = None, fantasy_cl
         report.get("my_squad", []),
         current_gameweek=decision_gw,
     )
+    for key in ("available_players", "locked_players"):
+        attach_projected_gains(report[key], report.get("my_squad", []), planning_gws)
     report["injury_stash"] = build_injury_stash_dashboard(
         report.get("my_squad", []),
         report.get("available_players", []),
