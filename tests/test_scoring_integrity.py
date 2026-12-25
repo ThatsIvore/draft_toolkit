@@ -126,3 +126,18 @@ def test_post_deadline_scheduled_capture_and_missing_fixtures_are_excluded():
     missing = report()
     missing["my_squad"][0]["fixtures"] = []
     assert not build_outcome_diagnostics(None, missing, "SCHEDULED")["current"]["forecast"]["calibration_eligible"]
+
+
+def test_doubtful_projection_discounts_availability_once():
+    from fpl_toolkit.intelligence import attach_intelligence
+
+    def projected(chance):
+        row = {"player_id": 1, "player": "Doubt", "position": "MID", "total_points": 90,
+               "minutes": 1350, "starts": 15, "goals_scored": 5, "assists": 5,
+               "expected_goal_involvements": "9.0", "chance_next_round": chance, "news": "",
+               "fixtures": [{"gameweek": 17, "matches": [{"difficulty": 3}]}]}
+        scored = attach_intelligence([row], current_gameweek=16)[0]
+        return player_projected_points(scored, 17)["projected_points"]
+
+    assert projected(50) == pytest.approx(projected(None) / 2, abs=0.1)
+    assert projected(0) == 0

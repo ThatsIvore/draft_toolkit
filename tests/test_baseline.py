@@ -1,5 +1,5 @@
 from fpl_toolkit.baseline import baseline_lookup, capture_performance_baseline
-from fpl_toolkit.intelligence import attach_intelligence, usage_scores
+from fpl_toolkit.intelligence import _season_points_total, attach_intelligence, usage_scores
 
 
 def _fixtures():
@@ -128,3 +128,42 @@ def test_finished_first_match_blends_usage_gradually():
 
     assert 80 < start_probability < 100
     assert 80 < expected_minutes < 90
+
+
+def _season_player(player_id, points, minutes=1350, starts=15):
+    return {
+        "player_id": player_id, "player": f"P{player_id}", "position": "DEF",
+        "total_points": points, "minutes": minutes, "starts": starts,
+        "goals_scored": 0, "assists": 0, "expected_goal_involvements": "0.0",
+        "chance_next_round": None, "fixtures": _fixtures(),
+    }
+
+
+def _prior(points, minutes):
+    return {"total_points": points, "minutes": minutes, "starts": minutes // 90,
+            "goals_scored": 0, "assists": 0, "expected_goal_involvements": "0.0"}
+
+
+def test_newcomer_with_empty_prior_is_not_held_at_last_seasons_zero():
+    players = [_season_player(1, 95), _season_player(2, 56), _season_player(3, 40)]
+    baseline = {1: _prior(0, 0), 2: _prior(175, 3420), 3: _prior(120, 3000)}
+    rows = {row["player_id"]: row["intelligence"] for row in attach_intelligence(
+        players, performance_baseline=baseline, current_gameweek=16)}
+    assert rows[1]["baseline_score"] > rows[2]["baseline_score"]
+    # An empty prior row is missing history, so it must match having no row.
+    missing = attach_intelligence(
+        players, performance_baseline={k: v for k, v in baseline.items() if k != 1}, current_gameweek=16)
+    assert missing[0]["intelligence"]["baseline_score"] == rows[1]["baseline_score"]
+    assert missing[0]["intelligence"]["sample_confidence"] == rows[1]["sample_confidence"]
+
+
+def test_one_early_haul_does_not_outrank_an_established_season():
+    players = [_season_player(1, 15, 90, 1), _season_player(2, 4, 90, 1)]
+    baseline = {1: _prior(0, 0), 2: _prior(175, 3420)}
+    total = {p["player_id"]: _season_points_total(p, baseline[p["player_id"]], 1) for p in players}
+    assert total[2] > total[1]
+
+
+def test_preseason_still_ranks_on_last_seasons_totals():
+    assert _season_points_total(_season_player(1, 0, 0, 0), _prior(120, 3000), 0) == 120
+    assert _season_points_total(_season_player(1, 88), None, None) == 88

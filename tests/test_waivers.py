@@ -1,4 +1,4 @@
-from fpl_toolkit.waivers import attach_replacement_analysis
+from fpl_toolkit.waivers import attach_locked_analysis, attach_replacement_analysis
 
 
 def player(player_id, name, position, roster, stash, fixture=60, start=70, minutes=60, availability=100, floor=60, upside=60, confidence=80, return_signal="fit", usage=70):
@@ -150,3 +150,14 @@ def test_verdict_explains_specific_missing_evidence_and_fixture():
     verdict = attach_replacement_analysis([target], [drop], 2)[0]["replacement"]
     assert "No fixture in the decision Gameweek." in verdict["reason"]
     assert "Comparison evidence is not HIGH." in verdict["reason"]
+
+
+def test_locked_player_is_compared_but_never_offered_for_this_deadline():
+    squad = [player(1, "Injured", "DEF", 40, 40, minutes=20, availability=25, floor=40, usage=20)]
+    target = player(2, "Dropped star", "DEF", 88, 85, minutes=85, floor=85, upside=85, usage=90)
+    assert attach_replacement_analysis([dict(target)], squad, current_gameweek=2)[0]["replacement"]["action"] == "PRIORITY MOVE"
+    row = attach_locked_analysis([target], squad, current_gameweek=2)[0]
+    assert row["locked"] is True
+    assert row["replacement"]["action"] == "CONSIDER"
+    assert row["replacement"]["reason"].startswith("Locked until after the GW2 deadline.")
+    assert "lead_player_id" not in row["replacement"]

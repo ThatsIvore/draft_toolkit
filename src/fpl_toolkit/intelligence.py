@@ -9,6 +9,12 @@ from .transfer_intel import transfer_blocks_acquisition, transfer_blocks_selecti
 from .recent_match_evidence import _percentiles
 
 
+SEASON_MATCHES = 38
+# A served suspension ends outright; an injury return date is only an estimate.
+SUSPENSION_RETURN_AVAILABILITY = 100.0
+INJURY_RETURN_AVAILABILITY = 75.0
+
+
 def _clamp(value: float, low: float = 0.0, high: float = 100.0) -> float:
     return max(low, min(high, value))
 
@@ -85,6 +91,22 @@ def _attacking_rate(player: dict[str, Any], prior: dict[str, Any] | None = None,
     return _blend_rate(current, previous, _live_evidence_weight(player, current_gameweek), previous > 0)
 
 
+def _season_points_total(player: dict[str, Any], prior: dict[str, Any] | None = None, current_gameweek: int | None = None) -> float:
+    """Return a comparable full-season points total for every player.
+
+    Preseason feeds still hold last season's totals. In season, this season's
+    total is scaled to 38 matches and replaces the prior as minutes accumulate,
+    on the same evidence weight as the per-90 rates. A player with no top-flight
+    history therefore starts from zero but is not held there all season.
+    """
+    if current_gameweek in (None, 0):
+        return _number((prior or player).get("total_points"))
+    completed = sum((player.get("_completed_fixture_counts") or {}).values()) or int(current_gameweek)
+    pace = _number(player.get("total_points")) * SEASON_MATCHES / max(1, completed)
+    weight = _live_evidence_weight(player, current_gameweek)
+    return _blend_rate(pace, _number((prior or {}).get("total_points")), weight, True)
+
+
 def _sample_confidence(player: dict[str, Any], prior: dict[str, Any] | None = None, current_gameweek: int | None = None) -> float:
     minutes = _number(player.get("minutes"))
     starts = _number(player.get("starts"))
@@ -92,6 +114,9 @@ def _sample_confidence(player: dict[str, Any], prior: dict[str, Any] | None = No
     if not prior or current_gameweek in (None, 0):
         return current
     prior_minutes = _number(prior.get("minutes"))
+    if prior_minutes <= 0:
+        # An empty prior row (new to the league) is missing history, not evidence.
+        return current
     prior_starts = _number(prior.get("starts"))
     previous = _clamp(max(prior_minutes / 1800.0, prior_starts / 20.0) * 100.0)
     weight = _live_evidence_weight(player, current_gameweek)
@@ -112,7 +137,7 @@ def _normalized_baselines(
     )
     raw_points_pct = _percentile_scores(
         players,
-        lambda p: _number((performance_baseline.get(int(p.get("player_id") or 0)) or p).get("total_points")),
+        lambda p: _season_points_total(p, performance_baseline.get(int(p.get("player_id") or 0)), current_gameweek),
     )
     baseline: dict[int, float] = {}
     floor: dict[int, float] = {}
@@ -278,6 +303,70 @@ def usage_scores(
     return _clamp(base_start * availability), _clamp(base_minutes * availability, 0.0, 90.0)
 
 
+def _fit_minutes(
+    player: dict[str, Any],
+    prior: dict[str, Any] | None,
+    current_gameweek: int | None,
+    recent_match_evidence: dict[str, Any] | None,
+) -> float:
+    """Expected minutes once fit, ignoring the rounds missed in this absence."""
+    evidence = dict(recent_match_evidence or {})
+    rows = sorted(evidence.get("gameweeks") or [], key=lambda row: _number(row.get("gameweek")))
+    missed = set()
+    while rows and _number(rows[-1].get("minutes")) <= 0:
+        missed.add(str(rows.pop().get("gameweek")))
+    evidence["gameweeks"] = rows
+    fit = {**player, "chance_next_round": None}
+    if not rows:
+        # Absent for the whole recent window: use minutes per start, not totals
+        # diluted by the matches that the absence itself caused.
+        fit["_completed_fixture_counts"] = {}
+    return usage_scores(fit, prior, current_gameweek, evidence)[1]
+
+
+def return_projection(
+    player: dict[str, Any],
+    expected_return_gameweek: int | None,
+    prior: dict[str, Any] | None = None,
+    current_gameweek: int | None = None,
+    recent_match_evidence: dict[str, Any] | None = None,
+) -> dict[str, Any] | None:
+    """Describe a dated return inside the planning window, or None.
+
+    The official chance always governs the first planning Gameweek. A dated
+    return only changes later rounds, and never overrides a transfer block.
+    """
+    gameweeks = [int(_number(row.get("gameweek"), -1)) for row in player.get("fixtures") or []]
+    if expected_return_gameweek is None or not gameweeks or transfer_blocks_selection(player):
+        return None
+    suspended = "suspended" in str(player.get("news") or "").lower()
+    availability = SUSPENSION_RETURN_AVAILABILITY if suspended else INJURY_RETURN_AVAILABILITY
+    if availability_score(player) >= availability:
+        return None
+    later = [gameweek for gameweek in gameweeks[1:] if gameweek >= int(expected_return_gameweek)]
+    if not later:
+        return None
+    return {
+        "gameweek": min(later),
+        "availability": availability,
+        "fit_minutes": round(_fit_minutes(player, prior, current_gameweek, recent_match_evidence), 1),
+    }
+
+
+def availability_for_gameweek(player: dict[str, Any], gameweek: int) -> tuple[float | None, float | None]:
+    """Return availability and expected minutes for one Gameweek.
+
+    Expected minutes already include availability. Undated absences keep the
+    current official chance for every round, because no return is evidenced.
+    """
+    intel = player.get("intelligence") or {}
+    projection = intel.get("return_projection")
+    if projection and int(gameweek) >= int(projection["gameweek"]):
+        availability = _number(projection.get("availability"))
+        return availability, _number(projection.get("fit_minutes")) * availability / 100.0
+    return intel.get("availability_score"), intel.get("expected_minutes")
+
+
 def role_evidence(sample_confidence: float) -> str:
     if sample_confidence >= 70:
         return "HIGH"
@@ -307,7 +396,7 @@ def parse_expected_return(news: str, now: datetime | None = None) -> str | None:
     text = str(news or "")
     if not text:
         return None
-    match = re.search(r"(?:expected\s+(?:back|return)|return(?:ing)?(?:\s+date)?|back)\s+(?:on\s+|by\s+)?(\d{1,2})\s+([A-Za-z]{3,9})(?:\s+(\d{4}))?", text, flags=re.IGNORECASE)
+    match = re.search(r"(?:suspended\s+until|expected\s+(?:back|return)|return(?:ing)?(?:\s+date)?|back)\s+(?:on\s+|by\s+)?(\d{1,2})\s+([A-Za-z]{3,9})(?:\s+(\d{4}))?", text, flags=re.IGNORECASE)
     if not match:
         return None
     day = int(match.group(1)); month = _MONTHS.get(match.group(2).lower())
@@ -434,7 +523,7 @@ def attach_intelligence(
         stash = (0.30 * baseline + 0.30 * stash_fixtures + 0.08 * availability + 0.12 * usage + 0.20 * upside) * active_factor
         action, reason = _recommendation(row, roster, stash, availability, return_signal, trend, my_entry_id)
         row["intelligence"] = {
-            "model": "v0.6.1", "baseline_score": round(_clamp(baseline), 1), "fixture_score": round(_clamp(fixtures), 1),
+            "model": "v0.6.2", "baseline_score": round(_clamp(baseline), 1), "fixture_score": round(_clamp(fixtures), 1),
             "future_fixture_score": round(_clamp(future_fixtures), 1), "availability_score": round(_clamp(availability), 1),
             "post_return_fixture_score": None if post_return_fixtures is None else round(_clamp(post_return_fixtures), 1),
             "stash_fixture_score": round(_clamp(stash_fixtures), 1),
@@ -444,6 +533,7 @@ def attach_intelligence(
             "points_per_90": round(_points_rate(row, prior, current_gameweek), 2), "attack_returns_per_90": round(_attacking_rate(row, prior, current_gameweek), 2),
             "historical_prior_active": bool(prior and current_gameweek not in (None, 0)),
             "recent_match_evidence": recent,
+            "return_projection": return_projection(row, expected_return_gw, prior, current_gameweek, recent),
             "injury_return_signal": return_signal, "expected_return": expected_return, "expected_return_gameweek": expected_return_gw,
             "health_trend": trend, "roster_score": round(_clamp(roster), 1), "stash_score": round(_clamp(stash), 1),
             "recommendation": action, "recommendation_reason": reason,

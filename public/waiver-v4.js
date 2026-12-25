@@ -5,11 +5,17 @@ function signed(value) {
   return `${n > 0 ? '+' : ''}${n.toFixed(1)}`;
 }
 
+function projectedGain(r) {
+  const gain = r?.projected_points_gain;
+  if (!gain) return '';
+  return `Projected XI ${signed(gain.next)} pts in GW${esc(gain.gameweeks[0])} · ${signed(gain.window)} over ${esc(gain.gameweeks.length)} GWs`;
+}
+
 function replacementSummary(p) {
   const r = p.replacement;
   if (!r) return '';
   return `<div class="swap-summary ${r.combined_delta > 0 ? 'positive' : ''}">
-    <span>Overall ${signed(r.combined_delta)} · Floor ${signed(r.floor_delta)} · Upside ${signed(r.upside_delta)} · Evidence ${esc(r.confidence || 'LOW')}</span>
+    ${projectedGain(r) ? `<strong>${projectedGain(r)}</strong><br>` : ''}<span>Model score ${signed(r.combined_delta)} · Floor ${signed(r.floor_delta)} · Upside ${signed(r.upside_delta)} · Evidence ${esc(r.confidence || 'LOW')}</span>
   </div>`;
 }
 
@@ -70,6 +76,14 @@ controls = function() {
     </select>` : ''}`;
 };
 
+function lockedPlayersSection() {
+  const locked = filtered(DATA.locked_players || []);
+  if (!locked.length) return '';
+  const gameweek = DATA.decision_gameweek ? `the GW${esc(DATA.decision_gameweek)} deadline` : 'the next deadline';
+  locked.sort((a,b) => Number(b.replacement?.combined_delta ?? -999) - Number(a.replacement?.combined_delta ?? -999));
+  return `<section class="priority-group"><h3>Recently dropped · locked</h3><p>These players cannot be added until after ${gameweek}. Plan ahead for the following round.</p><div class="player-list">${locked.map(p => playerCard(p,'LOCKED')).join('')}</div></section>`;
+}
+
 renderAvailable = function() {
   let list = filtered(DATA.available_players || []);
   const score = (p,key) => Number(p.intelligence?.[key] || 0);
@@ -95,7 +109,8 @@ renderAvailable = function() {
   const remaining = list.filter(p => !grouped.has(p.player_id) && !(p.replacement?.action === 'ALTERNATIVE' && grouped.has(p.replacement.lead_player_id)));
   const shown = (SORT === 'swap' ? remaining : list).slice(0,100);
   const intro = `<p>Priority moves meet strong improvement, evidence and timing checks. Alternatives replace the same player; they are fallback choices.</p>${SORT === 'swap' ? groups || '<p>No priority move clears the checks. Keeping your squad is a valid decision.</p>' : ''}`;
-  return (shown.length || leads.length) ? `${intro}<div class="group-title"><h3>Available players</h3><span class="count">Showing ${shown.length} of ${list.length}</span></div><div class="player-list">${shown.map(p => playerCard(p,'AVAILABLE')).join('')}</div>` : '<div class="empty">No available players match these filters.</div>';
+  const locked = lockedPlayersSection();
+  return (shown.length || leads.length || locked) ? `${intro}${locked}<div class="group-title"><h3>Available players</h3><span class="count">Showing ${shown.length} of ${list.length}</span></div><div class="player-list">${shown.map(p => playerCard(p,'AVAILABLE')).join('')}</div>` : '<div class="empty">No available players match these filters.</div>';
 };
 
 const v3OpenPlayer = openPlayer;
@@ -113,6 +128,7 @@ openPlayer = function(id) {
   panel.innerHTML = `<strong>Waiver replacement check · v0.6.0</strong>
     <div class="swap-head"><b>${esc(r.action)}</b><span>Add ${esc(p.player)} · Drop ${esc(r.drop_player)} · ${esc(r.confidence || 'LOW')} confidence</span></div>
     <p class="model-note">${esc(r.reason || "")}</p>
+    ${projectedGain(r) ? `<p class="model-note"><strong>${projectedGain(r)}</strong>. The deltas below are model scores, not points.</p>` : ''}
     <div class="model-grid"><span>Combined delta <b>${signed(r.combined_delta)}</b></span><span>Immediate delta <b>${signed(r.immediate_delta)}</b></span><span>Floor delta <b>${signed(r.floor_delta)}</b></span><span>Upside delta <b>${signed(r.upside_delta)}</b></span><span>4-GW roster delta <b>${signed(r.roster_delta)}</b></span><span>Future delta <b>${signed(r.future_delta)}</b></span></div>
     <div class="model-note">The model preserves a preseason 2025/26 performance prior and gradually blends in 2026/27 evidence as minutes accumulate. Role evidence is intentionally categorical rather than a pseudo-precise next-match probability.</div>`;
   body.prepend(panel);

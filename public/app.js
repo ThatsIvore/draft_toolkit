@@ -263,6 +263,7 @@ function allPlayers() {
   const rows = [
     ...(DATA.my_squad || []),
     ...(DATA.available_players || []),
+    ...(DATA.locked_players || []),
     ...(DATA.h2h_matchup?.opponent_squad || []),
   ];
   return [...new Map(rows.map(player => [String(player.player_id), player])).values()];

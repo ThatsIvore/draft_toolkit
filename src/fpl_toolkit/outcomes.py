@@ -205,6 +205,59 @@ def _selection_comparison(pair: dict[str, Any] | None, report: dict[str, Any], p
     return output
 
 
+def _calibration_row(outcome: dict[str, Any]) -> dict[str, Any] | None:
+    """Reduce one finished round to the figures needed for season calibration."""
+    evaluation = outcome.get("evaluation") or {}
+    if outcome.get("phase") != "FINAL" or not evaluation.get("calibration_eligible"):
+        return None
+    forecast = outcome.get("forecast") or {}
+    actual = outcome.get("actual") or {}
+    comparison = outcome.get("selection_comparison") or {}
+    paired = bool(comparison.get("complete"))
+    baseline = comparison.get("baseline") or {}
+    challenger = comparison.get("challenger") or {}
+    return {
+        "gameweek": int(outcome.get("gameweek") or 0),
+        "planning_projected": (forecast.get("recommended") or {}).get("projected_total"),
+        "planning_actual": actual.get("recommended_points"),
+        "deadline_projected": baseline.get("projected_points") if paired else None,
+        "deadline_actual": baseline.get("actual_points") if paired else None,
+        "challenger_projected": challenger.get("projected_points") if paired else None,
+        "challenger_actual": challenger.get("actual_points") if paired else None,
+        "h2h_result_correct": evaluation.get("h2h_result_correct"),
+    }
+
+
+def _season_calibration(previous: dict[str, Any], outcomes: list[dict[str, Any]]) -> dict[str, Any]:
+    """Keep a compact row for every finished round after full detail expires."""
+    rows = {
+        int(row["gameweek"]): row
+        for row in (previous.get("calibration") or {}).get("rows") or []
+        if isinstance(row, dict) and row.get("gameweek") is not None
+    }
+    for outcome in outcomes:
+        row = _calibration_row(outcome)
+        if row:
+            rows[row["gameweek"]] = row
+    ordered = [rows[gameweek] for gameweek in sorted(rows)]
+    paired = [row for row in ordered if row.get("deadline_actual") is not None]
+    errors = [_number(row["deadline_projected"]) - _number(row["deadline_actual"]) for row in paired]
+    gains = [_number(row["challenger_actual"]) - _number(row["deadline_actual"]) for row in paired]
+    results = [row["h2h_result_correct"] for row in ordered if row.get("h2h_result_correct") is not None]
+    return {
+        "rows": ordered,
+        "summary": {
+            "paired_rounds": len(paired),
+            "mean_projection_bias": round(sum(errors) / len(errors), 1) if errors else None,
+            "mean_absolute_error": round(sum(abs(error) for error in errors) / len(errors), 1) if errors else None,
+            "challenger_total_gain": round(sum(gains), 1) if gains else None,
+            "h2h_results_correct": sum(1 for result in results if result),
+            "h2h_results_total": len(results),
+        },
+        "note": "Positive bias means the deadline XI was projected too high. Descriptive only; a few rounds do not justify new model weights.",
+    }
+
+
 def build_outcome_diagnostics(
     previous_state: dict[str, Any] | None,
     report: dict[str, Any],
@@ -274,6 +327,7 @@ def build_outcome_diagnostics(
         "model": OUTCOME_MODEL,
         "current": current,
         "history": history[-8:],
+        "calibration": _season_calibration(previous, [*history, current]),
         "pending_forecasts": pending,
         "pending_deadline_selections": pending_deadline,
         "note": (

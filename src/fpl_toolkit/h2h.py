@@ -206,8 +206,8 @@ def player_projected_points(player: dict[str, Any], gameweek: int) -> dict[str, 
 
     This is intentionally a conservative first-generation projection, not a
     calibrated probability model. It converts blended historical/live points
-    per 90 into expected playing-time points, then applies a bounded fixture
-    modifier and current availability. The displayed range widens when role
+    per 90 into expected playing-time points, where minutes already reflect
+    availability, then applies a bounded fixture modifier. The displayed range widens when role
     evidence is thin. It must not be interpreted as a statistical confidence
     interval or win probability.
     """
@@ -240,8 +240,9 @@ def player_projected_points(player: dict[str, Any], gameweek: int) -> dict[str, 
         for match in matches
     ]
     fixture_multiplier = _mean(multipliers) if multipliers else 1.0
-    availability_factor = 0.25 + 0.75 * availability / 100.0
-    central = points_per_90 * expected_minutes / 90.0 * sum(multipliers) * availability_factor
+    # Expected minutes already include availability; applying it again would
+    # project a 50% doubt at about a third of a fit player's points.
+    central = points_per_90 * expected_minutes / 90.0 * sum(multipliers)
 
     uncertainty = 0.32 + 0.38 * (1.0 - confidence / 100.0)
     half_width = max(1.2 * len(matches), central * uncertainty) if matches else 0.0

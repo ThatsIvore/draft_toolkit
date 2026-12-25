@@ -144,6 +144,9 @@ def test_collector_keeps_scoring_fixtures_and_captures_next_week_before_lock(tmp
     assert diagnostics["pending_forecasts"]["2"]["recommended"]["projected_total"] > 0
     assert diagnostics["pending_forecasts"]["2"]["calibration_eligible"]
     assert report["my_squad"][0]["fixtures"][0]["gameweek"] == 2
+    # P15 was just dropped in this fixture: visible, but not addable yet.
+    assert [row["player"] for row in report["locked_players"]] == ["P15"]
+    assert "P15" not in {row["player"] for row in report["available_players"]}
     public = sanitize_public_report(report)
 
     def check(node):

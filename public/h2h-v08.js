@@ -85,6 +85,14 @@ function scoutWeakStarter(row) {
   return `${esc(row.player)} · ${esc(row.position)} · ${esc(h2hScore(row.projected_points))} proj.`;
 }
 
+function h2hCalibration() {
+  const summary = DATA?.outcome_diagnostics?.calibration?.summary;
+  if (!summary?.paired_rounds) return '';
+  const bias = Number(summary.mean_projection_bias);
+  const direction = bias > 0 ? 'too high' : bias < 0 ? 'too low' : 'balanced';
+  return `<div><small>Forecast record · ${esc(summary.paired_rounds)} rounds</small><strong>±${esc(h2hScore(summary.mean_absolute_error))}</strong><span>average miss · ${esc(h2hScore(Math.abs(bias)))} pts ${direction} on average</span><span>H2H calls ${esc(summary.h2h_results_correct)}/${esc(summary.h2h_results_total)} · points-only experiment ${esc(h2hSigned(summary.challenger_total_gain))} pts in total</span></div>`;
+}
+
 function h2hOutcomePanel() {
   const current = DATA?.outcome_diagnostics?.current;
   if (!current || current.phase === 'UNKNOWN') return '';
@@ -110,6 +118,7 @@ function h2hOutcomePanel() {
     <div><small>Original planning XI</small><strong>${liveOrFinal ? esc(h2hScore(actual.recommended_points)) : esc(h2hScore(recommended.projected_total))}</strong><span>${esc(h2hScore(recommended.projected_total))} forecast · ${esc(h2hScore(recommended.range_low))}–${esc(h2hScore(recommended.range_high))} band</span>${error}</div>
     <div><small>Official submitted XI</small><strong>${liveOrFinal && actual.official_points != null ? esc(h2hScore(actual.official_points)) : 'Pending'}</strong><span>${liveOrFinal ? 'current FPL Draft points' : 'available after the deadline'}</span></div>
     ${trial}
+    ${h2hCalibration()}
   </section>`;
 }
 
