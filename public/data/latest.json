@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-25T18:45:29.041873+00:00",
+  "generated_at": "2026-12-25T23:32:02.292713+00:00",
   "league_id": "58312",
   "league_name": "SD13 Þeir síðustu urðu fyrstir",
   "current_gameweek": 16,
   "planning_horizon": 4,
   "summary": {
     "my_squad_count": 15,
-    "available_count": 491,
-    "locked_count": 3,
+    "available_count": 490,
+    "locked_count": 4,
     "tracked_players": 686,
     "ownership_changes": 2,
     "injured_or_doubtful_count": 109
@@ -25044,225 +25044,6 @@
           ],
           "next": 0.0,
           "window": 0.0
-        }
-      }
-    },
-    {
-      "player_id": 114,
-      "player": "Boscagli",
-      "club": "BHA",
-      "team_id": 5,
-      "team_code": 36,
-      "position": "DEF",
-      "status": "a",
-      "chance_next_round": 100,
-      "news": "",
-      "news_added": "2026-11-29T15:30:05.876023Z",
-      "event_points": 9,
-      "total_points": 62,
-      "minutes": 1063,
-      "starts": 14,
-      "goals_scored": 0,
-      "assists": 2,
-      "clean_sheets": 9,
-      "bonus": 2,
-      "expected_goal_involvements": "1.82",
-      "form": "2.2",
-      "points_per_game": "4.4",
-      "expected_points_next": null,
-      "fixtures": [
-        {
-          "gameweek": 17,
-          "matches": [
-            {
-              "opponent_id": 10,
-              "opponent": "FUL",
-              "venue": "A",
-              "difficulty": 2,
-              "kickoff_time": "2026-12-26T15:00:00Z",
-              "started": false,
-              "finished": false
-            }
-          ]
-        },
-        {
-          "gameweek": 18,
-          "matches": [
-            {
-              "opponent_id": 19,
-              "opponent": "TOT",
-              "venue": "A",
-              "difficulty": 3,
-              "kickoff_time": "2026-12-29T19:30:00Z",
-              "started": false,
-              "finished": false
-            }
-          ]
-        },
-        {
-          "gameweek": 19,
-          "matches": [
-            {
-              "opponent_id": 16,
-              "opponent": "MUN",
-              "venue": "H",
-              "difficulty": 2,
-              "kickoff_time": "2027-01-02T12:30:00Z",
-              "started": false,
-              "finished": false
-            }
-          ]
-        },
-        {
-          "gameweek": 20,
-          "matches": [
-            {
-              "opponent_id": 3,
-              "opponent": "BOU",
-              "venue": "H",
-              "difficulty": 3,
-              "kickoff_time": "2027-01-05T19:30:00Z",
-              "started": false,
-              "finished": false
-            }
-          ]
-        }
-      ],
-      "intelligence": {
-        "model": "v0.6.2",
-        "baseline_score": 79.2,
-        "fixture_score": 71.0,
-        "future_fixture_score": 66.6,
-        "availability_score": 100.0,
-        "post_return_fixture_score": null,
-        "stash_fixture_score": 66.6,
-        "start_probability": 65.1,
-        "expected_minutes": 57.0,
-        "usage_score": 64.3,
-        "sample_confidence": 64.7,
-        "role_evidence": "MEDIUM",
-        "floor_score": 82.8,
-        "upside_score": 81.6,
-        "points_per_90": 5.07,
-        "attack_returns_per_90": 0.15,
-        "historical_prior_active": true,
-        "recent_match_evidence": {
-          "version": "v1",
-          "status": "available",
-          "score": 72.3,
-          "grade": "B",
-          "adjustment": 0.93,
-          "confidence": 42.0,
-          "completed_gameweeks": 4,
-          "appearances": 2,
-          "minutes": 170,
-          "starts": 2,
-          "gameweeks": [
-            {
-              "gameweek": 16,
-              "minutes": 90,
-              "starts": 1,
-              "points": 9,
-              "bonus": 0,
-              "bps": 39,
-              "xg": 0.01,
-              "xa": 0.1,
-              "xgi": 0.11,
-              "defensive_contribution": 7,
-              "played": true,
-              "grade_score": 88.8,
-              "grade": "A"
-            },
-            {
-              "gameweek": 15,
-              "minutes": 80,
-              "starts": 1,
-              "points": 2,
-              "bonus": 0,
-              "bps": 9,
-              "xg": 0.03,
-              "xa": 0.19,
-              "xgi": 0.22,
-              "defensive_contribution": 6,
-              "played": true,
-              "grade_score": 60.6,
-              "grade": "B"
-            },
-            {
-              "gameweek": 14,
-              "minutes": 0,
-              "starts": 0,
-              "points": 0,
-              "bonus": 0,
-              "bps": 0,
-              "xg": 0.0,
-              "xa": 0.0,
-              "xgi": 0.0,
-              "defensive_contribution": 0,
-              "played": false,
-              "grade_score": null,
-              "grade": null
-            },
-            {
-              "gameweek": 13,
-              "minutes": 0,
-              "starts": 0,
-              "points": 0,
-              "bonus": 0,
-              "bps": 0,
-              "xg": 0.0,
-              "xa": 0.0,
-              "xgi": 0.0,
-              "defensive_contribution": 0,
-              "played": false,
-              "grade_score": null,
-              "grade": null
-            }
-          ]
-        },
-        "return_projection": null,
-        "injury_return_signal": "fit",
-        "expected_return": null,
-        "expected_return_gameweek": null,
-        "health_trend": "stable",
-        "roster_score": 78.7,
-        "stash_score": 75.8,
-        "recommendation": "CLAIM",
-        "recommendation_reason": "High immediate roster value and usable availability.",
-        "external_ratings": []
-      },
-      "replacement": {
-        "model": "v0.6.0",
-        "drop_player_id": 356,
-        "drop_player": "Virgil",
-        "drop_club": "LIV",
-        "position": "DEF",
-        "roster_delta": 29.1,
-        "immediate_delta": 37.5,
-        "future_delta": 28.1,
-        "floor_delta": 31.9,
-        "upside_delta": 31.3,
-        "combined_delta": 31.7,
-        "confidence": "MEDIUM",
-        "preseason_guardrail": false,
-        "true_stash_candidate": false,
-        "action": "CONSIDER",
-        "comparison_action": "SWAP NOW",
-        "policy_revision": "20261225.1",
-        "reason": "Comparison evidence is not HIGH. Expected minutes are below 65.",
-        "priority_checks_failed": [
-          "Comparison evidence is not HIGH.",
-          "Expected minutes are below 65."
-        ],
-        "projected_points_gain": {
-          "gameweeks": [
-            17,
-            18,
-            19,
-            20
-          ],
-          "next": -1.1,
-          "window": -2.2
         }
       }
     },
@@ -109369,6 +109150,225 @@
   ],
   "locked_players": [
     {
+      "player_id": 502,
+      "player": "Robertson",
+      "club": "TOT",
+      "team_id": 19,
+      "team_code": 6,
+      "position": "DEF",
+      "status": "l",
+      "chance_next_round": 100,
+      "news": "",
+      "news_added": "2026-10-19T22:30:08.861525Z",
+      "event_points": 2,
+      "total_points": 59,
+      "minutes": 1012,
+      "starts": 12,
+      "goals_scored": 0,
+      "assists": 4,
+      "clean_sheets": 4,
+      "bonus": 5,
+      "expected_goal_involvements": "2.73",
+      "form": "4.0",
+      "points_per_game": "3.9",
+      "expected_points_next": null,
+      "fixtures": [
+        {
+          "gameweek": 17,
+          "matches": [
+            {
+              "opponent_id": 3,
+              "opponent": "BOU",
+              "venue": "H",
+              "difficulty": 3,
+              "kickoff_time": "2026-12-26T15:00:00Z",
+              "started": false,
+              "finished": false
+            }
+          ]
+        },
+        {
+          "gameweek": 18,
+          "matches": [
+            {
+              "opponent_id": 5,
+              "opponent": "BHA",
+              "venue": "H",
+              "difficulty": 4,
+              "kickoff_time": "2026-12-29T19:30:00Z",
+              "started": false,
+              "finished": false
+            }
+          ]
+        },
+        {
+          "gameweek": 19,
+          "matches": [
+            {
+              "opponent_id": 15,
+              "opponent": "MCI",
+              "venue": "A",
+              "difficulty": 5,
+              "kickoff_time": "2027-01-03T16:30:00Z",
+              "started": false,
+              "finished": false
+            }
+          ]
+        },
+        {
+          "gameweek": 20,
+          "matches": [
+            {
+              "opponent_id": 10,
+              "opponent": "FUL",
+              "venue": "A",
+              "difficulty": 2,
+              "kickoff_time": "2027-01-06T19:30:00Z",
+              "started": false,
+              "finished": false
+            }
+          ]
+        }
+      ],
+      "intelligence": {
+        "model": "v0.6.2",
+        "baseline_score": 75.8,
+        "fixture_score": 49.4,
+        "future_fixture_score": 44.2,
+        "availability_score": 100.0,
+        "post_return_fixture_score": null,
+        "stash_fixture_score": 44.2,
+        "start_probability": 83.3,
+        "expected_minutes": 71.2,
+        "usage_score": 81.4,
+        "sample_confidence": 61.2,
+        "role_evidence": "MEDIUM",
+        "floor_score": 85.6,
+        "upside_score": 76.8,
+        "points_per_90": 5.0,
+        "attack_returns_per_90": 0.27,
+        "historical_prior_active": true,
+        "recent_match_evidence": {
+          "version": "v1",
+          "status": "available",
+          "score": 51.2,
+          "grade": "C",
+          "adjustment": 0.11,
+          "confidence": 91.5,
+          "completed_gameweeks": 4,
+          "appearances": 4,
+          "minutes": 247,
+          "starts": 3,
+          "gameweeks": [
+            {
+              "gameweek": 16,
+              "minutes": 70,
+              "starts": 1,
+              "points": 2,
+              "bonus": 0,
+              "bps": 11,
+              "xg": 0.0,
+              "xa": 0.03,
+              "xgi": 0.03,
+              "defensive_contribution": 6,
+              "played": true,
+              "grade_score": 50.3,
+              "grade": "C"
+            },
+            {
+              "gameweek": 15,
+              "minutes": 70,
+              "starts": 1,
+              "points": 1,
+              "bonus": 0,
+              "bps": 8,
+              "xg": 0.0,
+              "xa": 0.13,
+              "xgi": 0.13,
+              "defensive_contribution": 1,
+              "played": true,
+              "grade_score": 42.2,
+              "grade": "C"
+            },
+            {
+              "gameweek": 14,
+              "minutes": 90,
+              "starts": 1,
+              "points": 5,
+              "bonus": 0,
+              "bps": 26,
+              "xg": 0.0,
+              "xa": 0.33,
+              "xgi": 0.33,
+              "defensive_contribution": 7,
+              "played": true,
+              "grade_score": 77.7,
+              "grade": "A"
+            },
+            {
+              "gameweek": 13,
+              "minutes": 17,
+              "starts": 0,
+              "points": 1,
+              "bonus": 0,
+              "bps": 3,
+              "xg": 0.0,
+              "xa": 0.0,
+              "xgi": 0.0,
+              "defensive_contribution": 1,
+              "played": true,
+              "grade_score": 13.0,
+              "grade": "E"
+            }
+          ]
+        },
+        "return_projection": null,
+        "injury_return_signal": "fit",
+        "expected_return": null,
+        "expected_return_gameweek": null,
+        "health_trend": "stable",
+        "roster_score": 75.8,
+        "stash_score": 69.1,
+        "recommendation": "WATCH",
+        "recommendation_reason": "Interesting value, but not yet a clear claim signal.",
+        "external_ratings": []
+      },
+      "replacement": {
+        "model": "v0.6.0",
+        "drop_player_id": 356,
+        "drop_player": "Virgil",
+        "drop_club": "LIV",
+        "position": "DEF",
+        "roster_delta": 26.2,
+        "immediate_delta": 38.8,
+        "future_delta": 21.4,
+        "floor_delta": 34.7,
+        "upside_delta": 26.5,
+        "combined_delta": 29.8,
+        "confidence": "MEDIUM",
+        "preseason_guardrail": false,
+        "true_stash_candidate": false,
+        "action": "CONSIDER",
+        "comparison_action": "SWAP NOW",
+        "policy_revision": "20261225.1",
+        "reason": "Locked until after the GW17 deadline. Comparison evidence is not HIGH.",
+        "priority_checks_failed": [
+          "Comparison evidence is not HIGH."
+        ],
+        "projected_points_gain": {
+          "gameweeks": [
+            17,
+            18,
+            19,
+            20
+          ],
+          "next": -0.6,
+          "window": -0.2
+        }
+      },
+      "locked": true
+    },
+    {
       "player_id": 397,
       "player": "Semenyo",
       "club": "MCI",
@@ -110024,6 +110024,28 @@
     }
   ],
   "league_activity": [
+    {
+      "type": "drop",
+      "player_id": 502,
+      "player": "Robertson",
+      "club": "TOT",
+      "from_team": "Weapon X",
+      "to_team": "Free pool",
+      "captured_at": "2026-12-25T23:32:02.292713+00:00",
+      "gameweek": 17,
+      "source": "ownership snapshot"
+    },
+    {
+      "type": "add",
+      "player_id": 114,
+      "player": "Boscagli",
+      "club": "BHA",
+      "from_team": "Free pool",
+      "to_team": "Weapon X",
+      "captured_at": "2026-12-25T23:32:02.292713+00:00",
+      "gameweek": 17,
+      "source": "ownership snapshot"
+    },
     {
       "type": "drop",
       "player_id": 316,
@@ -134742,53 +134764,6 @@
       },
       {
         "label": "SCHEDULE UPGRADE",
-        "add_player_id": 114,
-        "add_player": "Boscagli",
-        "add_club": "BHA",
-        "team_code": 36,
-        "position": "DEF",
-        "drop_player_id": 356,
-        "drop_player": "Virgil",
-        "schedule_delta": 16.0,
-        "roster_delta": 29.1,
-        "next_start_delta": 65.3,
-        "candidate_schedule_score": 74.9,
-        "drop_schedule_score": 58.9,
-        "role_evidence": "MEDIUM",
-        "availability_now": 100.0,
-        "weeks": [
-          {
-            "gameweek": 17,
-            "schedule_score": 79.9,
-            "fixture": "FUL (A)",
-            "difficulty": 2.0,
-            "fixture_count": 1
-          },
-          {
-            "gameweek": 18,
-            "schedule_score": 69.9,
-            "fixture": "TOT (A)",
-            "difficulty": 3.0,
-            "fixture_count": 1
-          },
-          {
-            "gameweek": 19,
-            "schedule_score": 79.9,
-            "fixture": "MUN (H)",
-            "difficulty": 2.0,
-            "fixture_count": 1
-          },
-          {
-            "gameweek": 20,
-            "schedule_score": 69.9,
-            "fixture": "BOU (H)",
-            "difficulty": 3.0,
-            "fixture_count": 1
-          }
-        ]
-      },
-      {
-        "label": "SCHEDULE UPGRADE",
         "add_player_id": 151,
         "add_player": "Acheampong",
         "add_club": "CHE",
@@ -134880,6 +134855,53 @@
             "fixture_count": 1
           }
         ]
+      },
+      {
+        "label": "SCHEDULE UPGRADE",
+        "add_player_id": 452,
+        "add_player": "Bruno G.",
+        "add_club": "ARS",
+        "team_code": 3,
+        "position": "MID",
+        "drop_player_id": 12,
+        "drop_player": "Saka",
+        "schedule_delta": 13.3,
+        "roster_delta": 37.0,
+        "next_start_delta": 81.5,
+        "candidate_schedule_score": 79.5,
+        "drop_schedule_score": 66.2,
+        "role_evidence": "MEDIUM",
+        "availability_now": 100.0,
+        "weeks": [
+          {
+            "gameweek": 17,
+            "schedule_score": 82.0,
+            "fixture": "CRY (A)",
+            "difficulty": 2.0,
+            "fixture_count": 1
+          },
+          {
+            "gameweek": 18,
+            "schedule_score": 82.0,
+            "fixture": "FUL (A)",
+            "difficulty": 2.0,
+            "fixture_count": 1
+          },
+          {
+            "gameweek": 19,
+            "schedule_score": 82.0,
+            "fixture": "IPS (H)",
+            "difficulty": 2.0,
+            "fixture_count": 1
+          },
+          {
+            "gameweek": 20,
+            "schedule_score": 72.0,
+            "fixture": "BRE (H)",
+            "difficulty": 3.0,
+            "fixture_count": 1
+          }
+        ]
       }
     ],
     "note": "Schedule Score measures fixture-window utility, not projected FPL points. Start Score remains a next-Gameweek selection signal; Roster Value remains the longer-term player signal."
@@ -134937,11 +134959,32 @@
     }
   },
   "league_activity_summary": {
-    "retained": 301,
+    "retained": 303,
     "new_this_collection": 2,
     "limit": 500
   },
   "transfer_reviews": [
+    {
+      "team_name": "Weapon X",
+      "captured_at": "2026-12-25T23:32:02.292713+00:00",
+      "gameweek": 17,
+      "adds": [
+        "Boscagli"
+      ],
+      "drops": [
+        "Robertson"
+      ],
+      "decision_value": 2.9,
+      "outcome": {
+        "status": "pending",
+        "observed_gameweeks": 0,
+        "target_gameweeks": 4,
+        "points_gain": null,
+        "incoming_started_points": null,
+        "incoming_starts": 0,
+        "excess_points_per_player_week": null
+      }
+    },
     {
       "team_name": "Gooseboys",
       "captured_at": "2026-12-25T18:45:29.041873+00:00",
@@ -135109,7 +135152,7 @@
       ],
       "decision_value": 12.0,
       "outcome": {
-        "status": "pending",
+        "status": "stopped",
         "observed_gameweeks": 2,
         "target_gameweeks": 4,
         "points_gain": 3.0,
@@ -159061,7 +159104,7 @@
       "17": {
         "baseline": {
           "model": "v0.3",
-          "captured_at": "2026-12-25T18:45:29.041873+00:00",
+          "captured_at": "2026-12-25T23:32:02.292713+00:00",
           "captured_phase": "SCHEDULED",
           "calibration_eligible": true,
           "exclusion_reason": null,
@@ -159170,7 +159213,7 @@
         },
         "challenger": {
           "model": "v0.3",
-          "captured_at": "2026-12-25T18:45:29.041873+00:00",
+          "captured_at": "2026-12-25T23:32:02.292713+00:00",
           "captured_phase": "SCHEDULED",
           "calibration_eligible": true,
           "exclusion_reason": null,
@@ -160094,11 +160137,11 @@
         },
         "opponent_projection": {
           "formation": "5-3-2",
-          "total": 45.9,
-          "range_low": 26.3,
-          "range_high": 65.7,
+          "total": 44.8,
+          "range_low": 25.8,
+          "range_high": 64.1,
           "evidence": "HIGH",
-          "roster_total": 45.7,
+          "roster_total": 44.6,
           "decision_adjustment": 0.2
         },
         "opponent_profile": {
@@ -160117,7 +160160,7 @@
             "evidence": "LOW"
           },
           "management": {
-            "transaction_windows": 14,
+            "transaction_windows": 15,
             "evaluated_transfers": 10,
             "transfer_review_gameweeks": 24,
             "effective_transfer_windows": 6.0,
@@ -160125,9 +160168,9 @@
             "average_transfer_points_gain": 3.9,
             "average_transfer_excess": 0.43,
             "transfer_points_adjustment": 0.07,
-            "adds": 22,
-            "drops": 22,
-            "average_transfer_value": 7.7,
+            "adds": 23,
+            "drops": 23,
+            "average_transfer_value": 7.2,
             "lineup_gameweeks": 16,
             "average_lineup_efficiency": 86.9,
             "transfer_score": 52.2,
@@ -160144,7 +160187,7 @@
           }
         },
         "decision_adjustment": 0.2,
-        "projected_edge": 6.4,
+        "projected_edge": 7.5,
         "signal": "EDGE",
         "projection_source": "current_roster_plus_decision_profile",
         "position_edges": [
@@ -160166,12 +160209,12 @@
             "my_count": 4,
             "opponent_count": 5,
             "my_start_score": 86.0,
-            "opponent_start_score": 82.4,
-            "start_score_edge": 3.6,
-            "fixture_edge": -1.0,
-            "projected_points_edge": -0.6,
+            "opponent_start_score": 81.0,
+            "start_score_edge": 5.1,
+            "fixture_edge": 3.0,
+            "projected_points_edge": 0.5,
             "my_projected_points": 19.7,
-            "opponent_projected_points": 20.3,
+            "opponent_projected_points": 19.2,
             "signal": "EDGE"
           },
           {
@@ -160202,17 +160245,17 @@
           }
         ],
         "weakest_position": {
-          "position": "DEF",
-          "my_count": 4,
-          "opponent_count": 5,
-          "my_start_score": 86.0,
-          "opponent_start_score": 82.4,
-          "start_score_edge": 3.6,
-          "fixture_edge": -1.0,
-          "projected_points_edge": -0.6,
-          "my_projected_points": 19.7,
-          "opponent_projected_points": 20.3,
-          "signal": "EDGE"
+          "position": "FWD",
+          "my_count": 2,
+          "opponent_count": 2,
+          "my_start_score": 79.2,
+          "opponent_start_score": 78.1,
+          "start_score_edge": 1.1,
+          "fixture_edge": 20.0,
+          "projected_points_edge": -0.4,
+          "my_projected_points": 8.3,
+          "opponent_projected_points": 8.7,
+          "signal": "EVEN"
         },
         "strongest_position": {
           "position": "MID",
@@ -160249,8 +160292,8 @@
         "TRAIL": 0
       },
       "projected_for": 216.9,
-      "projected_against": 191.6,
-      "projected_net": 25.3,
+      "projected_against": 190.5,
+      "projected_net": 26.4,
       "toughest_matchup": {
         "gameweek": 19,
         "opponent": "Vængir Júpíters",
@@ -161263,6 +161306,25 @@
       {
         "kind": "opponent_drop",
         "priority": "watch",
+        "title": "Robertson entered the free pool",
+        "detail": "A league roster released this player.",
+        "badge": "NEW FREE AGENT",
+        "player_id": 502,
+        "player": "Robertson",
+        "club": "TOT",
+        "team_code": null,
+        "position": null,
+        "event_id": "3c5b70e8ee0ba0f8",
+        "stream": "free_pool:player:502",
+        "decision_gameweek": 17,
+        "first_seen": "2026-12-25T23:32:02.292713+00:00",
+        "last_seen": "2026-12-25T23:32:02.292713+00:00",
+        "occurrences": 1,
+        "status": "active"
+      },
+      {
+        "kind": "opponent_drop",
+        "priority": "watch",
         "title": "Emersonn entered the free pool",
         "detail": "A league roster released this player.",
         "badge": "NEW FREE AGENT",
@@ -161387,25 +161449,6 @@
         "position": "MID",
         "event_id": "698e7dce36261ba7",
         "stream": "waiver:player:309",
-        "decision_gameweek": 17,
-        "first_seen": "2026-12-25T13:49:46.982154+00:00",
-        "last_seen": "2026-12-25T13:49:46.982154+00:00",
-        "occurrences": 1,
-        "status": "active"
-      },
-      {
-        "kind": "waiver_change",
-        "priority": "watch",
-        "title": "Khalaili: HOLD / WATCH → CONSIDER",
-        "detail": "Waiver recommendation changed since the previous collection. Best comparison: drop Virgil. Combined delta +5.9.",
-        "badge": "WAIVER ↑",
-        "player_id": 588,
-        "player": "Khalaili",
-        "club": "CRY",
-        "team_code": 31,
-        "position": "DEF",
-        "event_id": "24f6ac7bcd1d38b2",
-        "stream": "waiver:player:588",
         "decision_gameweek": 17,
         "first_seen": "2026-12-25T13:49:46.982154+00:00",
         "last_seen": "2026-12-25T13:49:46.982154+00:00",
@@ -163722,8 +163765,8 @@
       }
     ],
     "new_item_ids": [
-      "fa3d769f13307ec0",
-      "3b88b44aceeb1ccf"
+      "3c5b70e8ee0ba0f8",
+      "f6d3122f1ece7cd5"
     ],
     "changed_player_ids": [
       54,
@@ -163759,6 +163802,7 @@
       448,
       464,
       491,
+      502,
       504,
       541,
       552,

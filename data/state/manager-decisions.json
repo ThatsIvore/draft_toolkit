@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25T18:45:29.041873+00:00",
+  "updated_at": "2026-12-25T23:32:02.292713+00:00",
   "managers": {
     "307364": {
       "transactions": [
@@ -5411,13 +5411,54 @@
           ],
           "value_delta": 12.0,
           "outcome": {
-            "status": "pending",
+            "status": "stopped",
             "observed_gameweeks": 2,
             "target_gameweeks": 4,
             "points_gain": 3.0,
             "incoming_started_points": 3.0,
             "incoming_starts": 2,
             "excess_points_per_player_week": -0.67
+          },
+          "ended_gameweek": 17
+        },
+        {
+          "evaluation_version": 1,
+          "eligible": true,
+          "expected_gains": {
+            "17": -0.5,
+            "18": -0.4,
+            "19": 0.2,
+            "20": -1.1
+          },
+          "observations": {},
+          "fingerprint": "2026-12-25T23:32:02.292713+00:00:17:114:502",
+          "captured_at": "2026-12-25T23:32:02.292713+00:00",
+          "gameweek": 17,
+          "adds": [
+            {
+              "player_id": 114,
+              "player": "Boscagli",
+              "position": "DEF",
+              "roster_score": 78.7
+            }
+          ],
+          "drops": [
+            {
+              "player_id": 502,
+              "player": "Robertson",
+              "position": "DEF",
+              "roster_score": 75.8
+            }
+          ],
+          "value_delta": 2.9,
+          "outcome": {
+            "status": "pending",
+            "observed_gameweeks": 0,
+            "target_gameweeks": 4,
+            "points_gain": null,
+            "incoming_started_points": null,
+            "incoming_starts": 0,
+            "excess_points_per_player_week": null
           }
         }
       ],
@@ -10523,6 +10564,28 @@
       "from_team": "Gooseboys",
       "to_team": "Free pool",
       "captured_at": "2026-12-25T18:45:29.041873+00:00",
+      "gameweek": 17,
+      "source": "ownership snapshot"
+    },
+    {
+      "type": "add",
+      "player_id": 114,
+      "player": "Boscagli",
+      "club": "BHA",
+      "from_team": "Free pool",
+      "to_team": "Weapon X",
+      "captured_at": "2026-12-25T23:32:02.292713+00:00",
+      "gameweek": 17,
+      "source": "ownership snapshot"
+    },
+    {
+      "type": "drop",
+      "player_id": 502,
+      "player": "Robertson",
+      "club": "TOT",
+      "from_team": "Weapon X",
+      "to_team": "Free pool",
+      "captured_at": "2026-12-25T23:32:02.292713+00:00",
       "gameweek": 17,
       "source": "ownership snapshot"
     }
