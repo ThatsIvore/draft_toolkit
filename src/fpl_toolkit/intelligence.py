@@ -9,6 +9,9 @@ from .transfer_intel import transfer_blocks_acquisition, transfer_blocks_selecti
 from .recent_match_evidence import _percentiles
 
 
+SEASON_MATCHES = 38
+
+
 def _clamp(value: float, low: float = 0.0, high: float = 100.0) -> float:
     return max(low, min(high, value))
 
@@ -85,6 +88,22 @@ def _attacking_rate(player: dict[str, Any], prior: dict[str, Any] | None = None,
     return _blend_rate(current, previous, _live_evidence_weight(player, current_gameweek), previous > 0)
 
 
+def _season_points_total(player: dict[str, Any], prior: dict[str, Any] | None = None, current_gameweek: int | None = None) -> float:
+    """Return a comparable full-season points total for every player.
+
+    Preseason feeds still hold last season's totals. In season, this season's
+    total is scaled to 38 matches and replaces the prior as minutes accumulate,
+    on the same evidence weight as the per-90 rates. A player with no top-flight
+    history therefore starts from zero but is not held there all season.
+    """
+    if current_gameweek in (None, 0):
+        return _number((prior or player).get("total_points"))
+    completed = sum((player.get("_completed_fixture_counts") or {}).values()) or int(current_gameweek)
+    pace = _number(player.get("total_points")) * SEASON_MATCHES / max(1, completed)
+    weight = _live_evidence_weight(player, current_gameweek)
+    return _blend_rate(pace, _number((prior or {}).get("total_points")), weight, True)
+
+
 def _sample_confidence(player: dict[str, Any], prior: dict[str, Any] | None = None, current_gameweek: int | None = None) -> float:
     minutes = _number(player.get("minutes"))
     starts = _number(player.get("starts"))
@@ -92,6 +111,9 @@ def _sample_confidence(player: dict[str, Any], prior: dict[str, Any] | None = No
     if not prior or current_gameweek in (None, 0):
         return current
     prior_minutes = _number(prior.get("minutes"))
+    if prior_minutes <= 0:
+        # An empty prior row (new to the league) is missing history, not evidence.
+        return current
     prior_starts = _number(prior.get("starts"))
     previous = _clamp(max(prior_minutes / 1800.0, prior_starts / 20.0) * 100.0)
     weight = _live_evidence_weight(player, current_gameweek)
@@ -112,7 +134,7 @@ def _normalized_baselines(
     )
     raw_points_pct = _percentile_scores(
         players,
-        lambda p: _number((performance_baseline.get(int(p.get("player_id") or 0)) or p).get("total_points")),
+        lambda p: _season_points_total(p, performance_baseline.get(int(p.get("player_id") or 0)), current_gameweek),
     )
     baseline: dict[int, float] = {}
     floor: dict[int, float] = {}
