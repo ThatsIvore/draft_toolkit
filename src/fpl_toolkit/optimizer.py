@@ -2,6 +2,7 @@ from __future__ import annotations
 
 from typing import Any
 
+from .intelligence import availability_for_gameweek
 from .transfer_intel import transfer_blocks_selection
 
 
@@ -75,9 +76,10 @@ def player_start_score(player: dict[str, Any], gameweek: int) -> dict[str, float
             "selection_blocked": True,
         }
     chance = player.get("chance_next_round")
-    availability = _number(intel.get("availability_score"), 100.0 if chance is None else _number(chance))
+    gameweek_availability, gameweek_minutes = availability_for_gameweek(player, gameweek)
+    availability = _number(gameweek_availability, 100.0 if chance is None else _number(chance))
     availability = _clamp(availability)
-    expected_minutes = _clamp(_number(intel.get("expected_minutes"), 60.0 if availability > 0 else 0.0), 0.0, 90.0)
+    expected_minutes = _clamp(_number(gameweek_minutes, 60.0 if availability > 0 else 0.0), 0.0, 90.0)
     minutes_score = expected_minutes / 90.0 * 100.0
     fixture = next_fixture_score(player, gameweek)
     floor = _clamp(_number(intel.get("floor_score"), intel.get("roster_score", 0.0)))

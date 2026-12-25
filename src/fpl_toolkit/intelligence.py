@@ -10,6 +10,9 @@ from .recent_match_evidence import _percentiles
 
 
 SEASON_MATCHES = 38
+# A served suspension ends outright; an injury return date is only an estimate.
+SUSPENSION_RETURN_AVAILABILITY = 100.0
+INJURY_RETURN_AVAILABILITY = 75.0
 
 
 def _clamp(value: float, low: float = 0.0, high: float = 100.0) -> float:
@@ -300,6 +303,70 @@ def usage_scores(
     return _clamp(base_start * availability), _clamp(base_minutes * availability, 0.0, 90.0)
 
 
+def _fit_minutes(
+    player: dict[str, Any],
+    prior: dict[str, Any] | None,
+    current_gameweek: int | None,
+    recent_match_evidence: dict[str, Any] | None,
+) -> float:
+    """Expected minutes once fit, ignoring the rounds missed in this absence."""
+    evidence = dict(recent_match_evidence or {})
+    rows = sorted(evidence.get("gameweeks") or [], key=lambda row: _number(row.get("gameweek")))
+    missed = set()
+    while rows and _number(rows[-1].get("minutes")) <= 0:
+        missed.add(str(rows.pop().get("gameweek")))
+    evidence["gameweeks"] = rows
+    fit = {**player, "chance_next_round": None}
+    if not rows:
+        # Absent for the whole recent window: use minutes per start, not totals
+        # diluted by the matches that the absence itself caused.
+        fit["_completed_fixture_counts"] = {}
+    return usage_scores(fit, prior, current_gameweek, evidence)[1]
+
+
+def return_projection(
+    player: dict[str, Any],
+    expected_return_gameweek: int | None,
+    prior: dict[str, Any] | None = None,
+    current_gameweek: int | None = None,
+    recent_match_evidence: dict[str, Any] | None = None,
+) -> dict[str, Any] | None:
+    """Describe a dated return inside the planning window, or None.
+
+    The official chance always governs the first planning Gameweek. A dated
+    return only changes later rounds, and never overrides a transfer block.
+    """
+    gameweeks = [int(_number(row.get("gameweek"), -1)) for row in player.get("fixtures") or []]
+    if expected_return_gameweek is None or not gameweeks or transfer_blocks_selection(player):
+        return None
+    suspended = "suspended" in str(player.get("news") or "").lower()
+    availability = SUSPENSION_RETURN_AVAILABILITY if suspended else INJURY_RETURN_AVAILABILITY
+    if availability_score(player) >= availability:
+        return None
+    later = [gameweek for gameweek in gameweeks[1:] if gameweek >= int(expected_return_gameweek)]
+    if not later:
+        return None
+    return {
+        "gameweek": min(later),
+        "availability": availability,
+        "fit_minutes": round(_fit_minutes(player, prior, current_gameweek, recent_match_evidence), 1),
+    }
+
+
+def availability_for_gameweek(player: dict[str, Any], gameweek: int) -> tuple[float | None, float | None]:
+    """Return availability and expected minutes for one Gameweek.
+
+    Expected minutes already include availability. Undated absences keep the
+    current official chance for every round, because no return is evidenced.
+    """
+    intel = player.get("intelligence") or {}
+    projection = intel.get("return_projection")
+    if projection and int(gameweek) >= int(projection["gameweek"]):
+        availability = _number(projection.get("availability"))
+        return availability, _number(projection.get("fit_minutes")) * availability / 100.0
+    return intel.get("availability_score"), intel.get("expected_minutes")
+
+
 def role_evidence(sample_confidence: float) -> str:
     if sample_confidence >= 70:
         return "HIGH"
@@ -329,7 +396,7 @@ def parse_expected_return(news: str, now: datetime | None = None) -> str | None:
     text = str(news or "")
     if not text:
         return None
-    match = re.search(r"(?:expected\s+(?:back|return)|return(?:ing)?(?:\s+date)?|back)\s+(?:on\s+|by\s+)?(\d{1,2})\s+([A-Za-z]{3,9})(?:\s+(\d{4}))?", text, flags=re.IGNORECASE)
+    match = re.search(r"(?:suspended\s+until|expected\s+(?:back|return)|return(?:ing)?(?:\s+date)?|back)\s+(?:on\s+|by\s+)?(\d{1,2})\s+([A-Za-z]{3,9})(?:\s+(\d{4}))?", text, flags=re.IGNORECASE)
     if not match:
         return None
     day = int(match.group(1)); month = _MONTHS.get(match.group(2).lower())
@@ -466,6 +533,7 @@ def attach_intelligence(
             "points_per_90": round(_points_rate(row, prior, current_gameweek), 2), "attack_returns_per_90": round(_attacking_rate(row, prior, current_gameweek), 2),
             "historical_prior_active": bool(prior and current_gameweek not in (None, 0)),
             "recent_match_evidence": recent,
+            "return_projection": return_projection(row, expected_return_gw, prior, current_gameweek, recent),
             "injury_return_signal": return_signal, "expected_return": expected_return, "expected_return_gameweek": expected_return_gw,
             "health_trend": trend, "roster_score": round(_clamp(roster), 1), "stash_score": round(_clamp(stash), 1),
             "recommendation": action, "recommendation_reason": reason,

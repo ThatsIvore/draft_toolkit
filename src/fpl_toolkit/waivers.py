@@ -4,6 +4,9 @@ from typing import Any
 from .transfer_intel import transfer_blocks_acquisition
 
 
+SHORT_ABSENCE_GAMEWEEKS = 2
+
+
 def _score(player: dict[str, Any], key: str) -> float:
     try:
         return float((player.get("intelligence") or {}).get(key) or 0.0)
@@ -30,6 +33,15 @@ def _confidence_label(available: dict[str, Any], owned: dict[str, Any], combined
     if sample >= 40 and abs(combined) >= 5:
         return "MEDIUM"
     return "LOW"
+
+
+def _short_absence(player: dict[str, Any], gameweek: int | None) -> dict[str, Any] | None:
+    """Return the dated return when the player misses at most two rounds."""
+    projection = (player.get("intelligence") or {}).get("return_projection")
+    if not projection or gameweek in (None, 0):
+        return None
+    missed = int(projection["gameweek"]) - int(gameweek)
+    return projection if missed <= SHORT_ABSENCE_GAMEWEEKS else None
 
 
 def _is_true_stash_candidate(player: dict[str, Any]) -> bool:
@@ -120,7 +132,7 @@ def _prioritize_moves(players, squad, gameweek):
             continue
         r["comparison_action"] = r["action"]
         r["model"] = "v0.6.0"
-        r["policy_revision"] = "20260910.2"
+        r["policy_revision"] = "20261225.1"
         r["action"] = "CONSIDER" if r["combined_delta"] >= (5 if gameweek in (None, 0) else 3) else "HOLD / WATCH"
         r["reason"] = "Potential improvement, but no sufficiently strong, timely transfer clears the priority checks." if r["action"] == "CONSIDER" else "No compelling improvement over the current roster."
         drop = owned[r["drop_player_id"]]
@@ -130,9 +142,17 @@ def _prioritize_moves(players, squad, gameweek):
         production_ok = _score(player, "baseline_score") >= _score(drop, "baseline_score") - 5
         usable = (_score(player, "availability_score") == 100 and _score(player, "expected_minutes") >= 65
                   and bool(fixtures) and not transfer_blocks_acquisition(player))
-        timely = (_score(drop, "availability_score") <= 50 or
-                  (_score(player, "expected_minutes") - _score(drop, "expected_minutes") >= 15
+        # A short, dated absence is not a roster weakness. Judge that player on
+        # the minutes expected once fit instead of on this week's zero.
+        absence = _short_absence(drop, gameweek)
+        drop_minutes = float(absence["fit_minutes"]) if absence else _score(drop, "expected_minutes")
+        timely = ((absence is None and _score(drop, "availability_score") <= 50) or
+                  (_score(player, "expected_minutes") - drop_minutes >= 15
                    and r["immediate_delta"] >= 15))
+        untimely_reason = (
+            f"{drop.get('player')} is due back in GW{absence['gameweek']}; a short absence does not justify a drop."
+            if absence else "No urgent availability or playing-time weakness to address."
+        )
         recent = (player.get("intelligence") or {}).get("recent_match_evidence") or {}
         improving = (not production_ok and _score(player, "baseline_score") >= _score(drop, "baseline_score") - 10
                      and recent.get("status") == "available" and float(recent.get("confidence") or 0) >= 70
@@ -148,7 +168,7 @@ def _prioritize_moves(players, squad, gameweek):
             (_score(player, "availability_score") == 100, "Incoming player is not fully available."),
             (_score(player, "expected_minutes") >= 65, "Expected minutes are below 65."),
             (bool(fixtures), "No fixture in the decision Gameweek."),
-            (timely, "No urgent availability or playing-time weakness to address."),
+            (timely, untimely_reason),
         ]
         failures = [reason for passed, reason in checks if not passed]
         r["priority_checks_failed"] = failures
