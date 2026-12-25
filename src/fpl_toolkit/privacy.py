@@ -39,7 +39,7 @@ def sanitize_public_report(report: dict[str, Any]) -> dict[str, Any]:
     public.pop("manager", None)
     public.pop("entry_id", None)
     public.pop("snapshot", None)
-    for key in ("my_squad", "available_players", "injury_watch"):
+    for key in ("my_squad", "available_players", "locked_players", "injury_watch"):
         rows = public.get(key, [])
         if isinstance(rows, list):
             public[key] = [_strip_owner_fields(row) for row in rows if isinstance(row, dict)]

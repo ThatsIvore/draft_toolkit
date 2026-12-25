@@ -70,6 +70,14 @@ controls = function() {
     </select>` : ''}`;
 };
 
+function lockedPlayersSection() {
+  const locked = filtered(DATA.locked_players || []);
+  if (!locked.length) return '';
+  const gameweek = DATA.decision_gameweek ? `the GW${esc(DATA.decision_gameweek)} deadline` : 'the next deadline';
+  locked.sort((a,b) => Number(b.replacement?.combined_delta ?? -999) - Number(a.replacement?.combined_delta ?? -999));
+  return `<section class="priority-group"><h3>Recently dropped · locked</h3><p>These players cannot be added until after ${gameweek}. Plan ahead for the following round.</p><div class="player-list">${locked.map(p => playerCard(p,'LOCKED')).join('')}</div></section>`;
+}
+
 renderAvailable = function() {
   let list = filtered(DATA.available_players || []);
   const score = (p,key) => Number(p.intelligence?.[key] || 0);
@@ -95,7 +103,8 @@ renderAvailable = function() {
   const remaining = list.filter(p => !grouped.has(p.player_id) && !(p.replacement?.action === 'ALTERNATIVE' && grouped.has(p.replacement.lead_player_id)));
   const shown = (SORT === 'swap' ? remaining : list).slice(0,100);
   const intro = `<p>Priority moves meet strong improvement, evidence and timing checks. Alternatives replace the same player; they are fallback choices.</p>${SORT === 'swap' ? groups || '<p>No priority move clears the checks. Keeping your squad is a valid decision.</p>' : ''}`;
-  return (shown.length || leads.length) ? `${intro}<div class="group-title"><h3>Available players</h3><span class="count">Showing ${shown.length} of ${list.length}</span></div><div class="player-list">${shown.map(p => playerCard(p,'AVAILABLE')).join('')}</div>` : '<div class="empty">No available players match these filters.</div>';
+  const locked = lockedPlayersSection();
+  return (shown.length || leads.length || locked) ? `${intro}${locked}<div class="group-title"><h3>Available players</h3><span class="count">Showing ${shown.length} of ${list.length}</span></div><div class="player-list">${shown.map(p => playerCard(p,'AVAILABLE')).join('')}</div>` : '<div class="empty">No available players match these filters.</div>';
 };
 
 const v3OpenPlayer = openPlayer;

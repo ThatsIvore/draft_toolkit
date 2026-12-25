@@ -33,7 +33,7 @@ from .recent_match_evidence import (
 from .state import compact_ownership_state, decorate_change_manager_names
 from .storage import newest_snapshot, read_json, timestamp_slug, write_json
 from .transfer_intel import attach_transfer_intel
-from .waivers import attach_replacement_analysis
+from .waivers import attach_locked_analysis, attach_replacement_analysis
 
 
 def _final_lineup_decisions(
@@ -218,6 +218,11 @@ def collect(settings: Settings, client: DraftApiClient | None = None, fantasy_cl
     report = build_report(settings.draft_entry_id, league_id, league, bootstrap, ownership, changes, settings.planning_horizon, planning_gws)
     report["available_players"] = attach_replacement_analysis(
         report.get("available_players", []),
+        report.get("my_squad", []),
+        current_gameweek=decision_gw,
+    )
+    report["locked_players"] = attach_locked_analysis(
+        report.get("locked_players", []),
         report.get("my_squad", []),
         current_gameweek=decision_gw,
     )

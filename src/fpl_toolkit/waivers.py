@@ -121,6 +121,35 @@ def attach_replacement_analysis(
     return _prioritize_moves(output, my_squad, current_gameweek)
 
 
+def attach_locked_analysis(
+    locked_players: list[dict[str, Any]],
+    my_squad: list[dict[str, Any]],
+    current_gameweek: int | None = None,
+) -> list[dict[str, Any]]:
+    """Compare recently dropped players that cannot be added yet.
+
+    They are never a move for the current deadline, so an otherwise qualifying
+    comparison is capped at CONSIDER and kept out of the priority groups.
+    """
+    rows = attach_replacement_analysis(locked_players, my_squad, current_gameweek)
+    lock_note = (
+        f"Locked until after the GW{current_gameweek} deadline."
+        if current_gameweek not in (None, 0) else "Locked until after the next deadline."
+    )
+    for row in rows:
+        row["locked"] = True
+        replacement = row.get("replacement")
+        if not replacement:
+            continue
+        for key in ("group_rank", "lead_player_id", "lead_player"):
+            replacement.pop(key, None)
+        if replacement["action"] in {"PRIORITY MOVE", "ALTERNATIVE"}:
+            replacement["action"] = "CONSIDER"
+            replacement["reason"] = "Clears the priority checks on current evidence; review it for the next round."
+        replacement["reason"] = f"{lock_note} {replacement['reason']}"
+    return rows
+
+
 def _prioritize_moves(players, squad, gameweek):
     """One urgent lead per outgoing player; scores alone do not imply urgency."""
     owned = {p.get("player_id"): p for p in squad}

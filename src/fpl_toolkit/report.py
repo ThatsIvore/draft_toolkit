@@ -46,6 +46,14 @@ def build_report(entry_id: str, league_id: str, league_details: dict[str, Any], 
         if str(row.get("status", "")).lower() == "a"
         and not is_hard_inactive(row)
     ]
+    # A dropped player stays locked ("l") until the next deadline has passed.
+    locked = [
+        row
+        for row in ownership
+        if str(row.get("status", "")).lower() == "l"
+        and row.get("owner_raw") is None
+        and not is_hard_inactive(row)
+    ]
     injured_or_doubtful = [
         row for row in ownership
         if row.get("chance_next_round") is not None
@@ -63,12 +71,14 @@ def build_report(entry_id: str, league_id: str, league_details: dict[str, Any], 
         "summary": {
             "my_squad_count": len(my_squad),
             "available_count": len(available),
+            "locked_count": len(locked),
             "tracked_players": len(ownership),
             "ownership_changes": len(changes),
             "injured_or_doubtful_count": len(injured_or_doubtful),
         },
         "my_squad": my_squad,
         "available_players": available,
+        "locked_players": locked,
         "league_activity": changes,
         "injury_watch": injured_or_doubtful,
         "notes": ["Recommendations combine roster value, availability, role evidence and fixture timing.", "Explicit return dates come only from official FPL news and are never invented."],
