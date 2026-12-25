@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T18:49:32.123294+00:00",
+  "generated_at": "2026-12-25T00:18:41.232891+00:00",
   "league_id": "58312",
   "league_name": "SD13 Þeir síðustu urðu fyrstir",
   "current_gameweek": 16,
@@ -27343,7 +27343,7 @@
         "injury_return_signal": "fit",
         "expected_return": null,
         "expected_return_gameweek": null,
-        "health_trend": "improving",
+        "health_trend": "stable",
         "roster_score": 57.7,
         "stash_score": 55.4,
         "recommendation": "PASS",
@@ -50907,7 +50907,7 @@
         "injury_return_signal": "fit",
         "expected_return": null,
         "expected_return_gameweek": null,
-        "health_trend": "improving",
+        "health_trend": "stable",
         "roster_score": 59.4,
         "stash_score": 54.1,
         "recommendation": "PASS",
@@ -58071,7 +58071,7 @@
         "injury_return_signal": "fit",
         "expected_return": null,
         "expected_return_gameweek": null,
-        "health_trend": "improving",
+        "health_trend": "stable",
         "roster_score": 46.1,
         "stash_score": 41.7,
         "recommendation": "PASS",
@@ -96700,7 +96700,7 @@
         "injury_return_signal": "fit",
         "expected_return": null,
         "expected_return_gameweek": null,
-        "health_trend": "improving",
+        "health_trend": "stable",
         "roster_score": 59.7,
         "stash_score": 60.0,
         "recommendation": "PASS",
@@ -155127,7 +155127,7 @@
       "17": {
         "baseline": {
           "model": "v0.3",
-          "captured_at": "2026-12-24T18:49:32.123294+00:00",
+          "captured_at": "2026-12-25T00:18:41.232891+00:00",
           "captured_phase": "SCHEDULED",
           "calibration_eligible": true,
           "exclusion_reason": null,
@@ -155236,7 +155236,7 @@
         },
         "challenger": {
           "model": "v0.3",
-          "captured_at": "2026-12-24T18:49:32.123294+00:00",
+          "captured_at": "2026-12-25T00:18:41.232891+00:00",
           "captured_phase": "SCHEDULED",
           "calibration_eligible": true,
           "exclusion_reason": null,
@@ -159787,14 +159787,7 @@
         ]
       }
     ],
-    "new_item_ids": [
-      "d901df94a420d65a",
-      "fe7c33733cfddc80",
-      "31c13d87c7818a18",
-      "e76464d444cae492",
-      "5a9f5a6b8dab00c7",
-      "891a44453210bc9e"
-    ],
+    "new_item_ids": [],
     "changed_player_ids": [
       12,
       54,
