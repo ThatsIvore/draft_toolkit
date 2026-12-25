@@ -243,7 +243,7 @@ def collect(settings: Settings, client: DraftApiClient | None = None, fantasy_cl
     )
     report["snapshot"] = str(snapshot_path)
     report["intelligence_model"] = {
-        "version": "v0.6.1",
+        "version": "v0.6.2",
         "description": "Heuristic model with tied percentile ranks, completed-match role opportunities and durable production priors, capped position-relative grades from final official Gameweeks, live-match stabilization, floor/upside and conservative waiver guardrails.",
         "performance_baseline_players": len(performance_baseline_rows),
         "recent_match_evidence": {

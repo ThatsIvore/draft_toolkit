@@ -1,6 +1,6 @@
 # Maintainer onboarding
 
-Last reviewed: 9 September 2026
+Last reviewed: 25 December 2026
 
 This is the repository-owned handoff for agents and maintainers. The source and tests remain authoritative; update this document when a durable data boundary or recommendation meaning changes.
 
@@ -20,6 +20,8 @@ FPL Draft Classic scoring and odd-sized H2H average-team fixtures remain unsuppo
 | Recent Match Evidence | Finalized and data-checked Standard FPL event feed | Completed Gameweeks | Standard and Draft element IDs can differ. Map them through the official stable player `code`; never join cross-feed evidence by numeric element ID alone. |
 | Transfer eligibility | Official availability plus curated, expiring transfer evidence | Decision horizon | A reliable agreed or confirmed league exit is a hard selection/acquisition block. Every lineup, waiver, H2H, threat, outlook, and planner consumer must enforce it independently. |
 | Available recommendation | Same-position waiver comparison | Decision Gameweek and four-Gameweek value | `PRIORITY MOVE`, `ALTERNATIVE`, `CONSIDER`, or `HOLD / WATCH` is the primary roster-action verdict. |
+| Locked players | Draft `element-status` value `l` | After the next deadline | Recently dropped and not addable yet. Keep them out of `available_players`, priority groups and H2H moves. |
+| Dated return | Official news date plus fixtures | From the return Gameweek | Read availability and minutes per round through `availability_for_gameweek`; never apply the next-round chance to later rounds when a return is dated. |
 | H2H tactical move | Simulation of a waiver-supported candidate in the likely XI | Next matchup | This is a secondary one-Gameweek countermeasure. It must be labelled as tactical and must not silently override a stronger season-value verdict on Available. When the surfaces differ, inspect both models and explain the criteria rather than presenting either as universally authoritative. |
 | Frozen outcome | First eligible pre-deadline forecast | Scoring Gameweek | Never rewrite a frozen forecast with later information. Exclude first-time mid-Gameweek baselines from calibration. |
 

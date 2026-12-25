@@ -136,6 +136,18 @@ Development tests require Node.js (CI uses Node 22) as well as the Python develo
 The scheduled collector reads the optional GitHub Actions repository secret `API_FOOTBALL_KEY`. If it is absent, external evidence remains `missing_api_key`; connecting the secret enables shadow collection only, not recommendation changes. Never put the key in repository files or public reports.
 
 
+## Recommendation integrity (25 December 2026)
+
+- **Season totals:** the raw-points part of baseline and floor blends last season's total with this season's total scaled to 38 matches, on the existing minutes-based evidence weight. A zero-minute prior row counts as missing history, not as evidence.
+- **Dated returns:** `return_projection` restores availability (100% after a suspension, 75% after an injury) and fit-role minutes from the return Gameweek. The official chance always governs the first planning Gameweek; undated absences and transfer blocks are unchanged.
+- **Short absences:** a dated absence of at most two rounds does not make a drop timely.
+- **Projected points:** availability is applied once, through expected minutes.
+- **Locked players:** `locked_players` holds dropped players with Draft status `l`. They cannot be added until the next deadline passes, so their comparison is capped at CONSIDER.
+- **Swap value:** `projected_points_gain` is the change in the Recommended XI's projected points, next round and across the window. It is display evidence and changes no verdict.
+- **Forecast record:** `outcome_diagnostics.calibration` keeps one compact row per eligible round after detailed history expires.
+
+Forecasts already frozen before this change keep their original values.
+
 ## Action priorities (10 September 2026)
 
 Available now groups one PRIORITY MOVE and qualifying ALTERNATIVE targets per outgoing player. Other comparisons are CONSIDER or HOLD / WATCH; no priority is forced. Priority requires combined improvement >=20, HIGH comparison evidence, full availability, >=65 expected minutes, a fixture in the decision week, non-negative floor/future deltas, and baseline production no more than five points below the outgoing player. It must address <=50 availability or a >=15-minute role improvement with >=15 immediate-value gain. These are conservative heuristic gates, not calibrated guarantees. Among qualifying targets, the highest combined score leads.
@@ -159,7 +171,7 @@ The transfer component now uses performance above that frozen forecast, averaged
 
 ### Prospective selection evaluation (21 September 2026)
 
-Evaluation v0.3 preserves the original planning forecast and separately saves the last collected pre-deadline recommendation with a points-only experimental XI from the same squad and timestamp. The latest pair refreshes while the decision Gameweek is actionable, then freezes together on rollover; kickoff alone is not the deadline check. No historical deadline pairs are invented. Completed comparisons use raw XI player points without simulated autosubs; missing player results invalidate the paired comparison. The challenger maximises the existing projected points across legal formations, respects transfer selection blocks and does not affect Recommended XI, waivers or H2H advice. Last collected does not mean collected exactly at deadline. One pending pair and eight completed rounds are retained. The first post-deployment collection starts prospective tracking; the existing early GW6 forecast is preserved.
+Evaluation v0.3 preserves the original planning forecast and separately saves the last collected pre-deadline recommendation with a points-only experimental XI from the same squad and timestamp. The latest pair refreshes while the decision Gameweek is actionable, then freezes together on rollover; kickoff alone is not the deadline check. No historical deadline pairs are invented. Completed comparisons use raw XI player points without simulated autosubs; missing player results invalidate the paired comparison. The challenger maximises the existing projected points across legal formations, respects transfer selection blocks and does not affect Recommended XI, waivers or H2H advice. Last collected does not mean collected exactly at deadline. One pending pair and eight detailed completed rounds are retained, plus a compact `calibration` row for every eligible round. The first post-deployment collection starts prospective tracking; the existing early GW6 forecast is preserved.
 
 Transfer evidence now includes observed rounds from ongoing and stopped reviews, weighted by observation duration within the existing cap. Acquisition performance is independent of whether the player was started; submitted-XI points remain descriptive. These are heuristic signals, not proof of skill. The small historical replay (GW4 tied; GW5 +4 raw points for the challenger) motivates an experiment, not a production optimiser switch. No new prediction weights have been fitted.
 
