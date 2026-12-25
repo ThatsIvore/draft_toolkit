@@ -1287,19 +1287,6 @@
     "news_added": "2026-12-13T18:00:05.153898Z"
   },
   {
-    "player_id": 87,
-    "player": "Ajer",
-    "club": "BRE",
-    "team_id": 4,
-    "position": "DEF",
-    "status": "a",
-    "owner_raw": null,
-    "owner_entry_id": null,
-    "chance_next_round": 100,
-    "news": "",
-    "news_added": "2026-12-12T14:30:05.953302Z"
-  },
-  {
     "player_id": 280,
     "player": "Coyle",
     "club": "HUL",
@@ -6422,19 +6409,6 @@
     "news_added": "2026-12-20T20:00:06.296055Z"
   },
   {
-    "player_id": 52,
-    "player": "Alysson",
-    "club": "AVL",
-    "team_id": 2,
-    "position": "MID",
-    "status": "a",
-    "owner_raw": null,
-    "owner_entry_id": null,
-    "chance_next_round": 100,
-    "news": "",
-    "news_added": "2026-09-19T11:30:09.355376Z"
-  },
-  {
     "player_id": 225,
     "player": "Uche",
     "club": "CRY",
@@ -7748,6 +7722,32 @@
     "news_added": null
   },
   {
+    "player_id": 397,
+    "player": "Semenyo",
+    "club": "MCI",
+    "team_id": 15,
+    "position": "MID",
+    "status": "l",
+    "owner_raw": null,
+    "owner_entry_id": null,
+    "chance_next_round": 100,
+    "news": "",
+    "news_added": "2026-10-17T17:30:09.977110Z"
+  },
+  {
+    "player_id": 5,
+    "player": "J.Timber",
+    "club": "ARS",
+    "team_id": 1,
+    "position": "DEF",
+    "status": "l",
+    "owner_raw": null,
+    "owner_entry_id": null,
+    "chance_next_round": 100,
+    "news": "",
+    "news_added": "2026-07-23T12:01:23.272929Z"
+  },
+  {
     "player_id": 124,
     "player": "Groß",
     "club": "BHA",
@@ -7915,6 +7915,19 @@
     "chance_next_round": null,
     "news": "",
     "news_added": null
+  },
+  {
+    "player_id": 87,
+    "player": "Ajer",
+    "club": "BRE",
+    "team_id": 4,
+    "position": "DEF",
+    "status": "o",
+    "owner_raw": 307364,
+    "owner_entry_id": 307364,
+    "chance_next_round": 100,
+    "news": "",
+    "news_added": "2026-12-12T14:30:05.953302Z"
   },
   {
     "player_id": 10,
@@ -8346,19 +8359,6 @@
     "news_added": "2026-12-13T16:30:05.980255Z"
   },
   {
-    "player_id": 397,
-    "player": "Semenyo",
-    "club": "MCI",
-    "team_id": 15,
-    "position": "MID",
-    "status": "o",
-    "owner_raw": 307364,
-    "owner_entry_id": 307364,
-    "chance_next_round": 100,
-    "news": "",
-    "news_added": "2026-10-17T17:30:09.977110Z"
-  },
-  {
     "player_id": 237,
     "player": "Ndiaye",
     "club": "MCI",
@@ -8409,19 +8409,6 @@
     "chance_next_round": 0,
     "news": "Suspended until 30 Dec",
     "news_added": "2026-12-19T19:30:06.705410Z"
-  },
-  {
-    "player_id": 5,
-    "player": "J.Timber",
-    "club": "ARS",
-    "team_id": 1,
-    "position": "DEF",
-    "status": "o",
-    "owner_raw": 307364,
-    "owner_entry_id": 307364,
-    "chance_next_round": 100,
-    "news": "",
-    "news_added": "2026-07-23T12:01:23.272929Z"
   },
   {
     "player_id": 427,
@@ -8903,6 +8890,19 @@
     "chance_next_round": null,
     "news": "",
     "news_added": null
+  },
+  {
+    "player_id": 52,
+    "player": "Alysson",
+    "club": "AVL",
+    "team_id": 2,
+    "position": "MID",
+    "status": "o",
+    "owner_raw": 307364,
+    "owner_entry_id": 307364,
+    "chance_next_round": 100,
+    "news": "",
+    "news_added": "2026-09-19T11:30:09.355376Z"
   },
   {
     "player_id": 628,

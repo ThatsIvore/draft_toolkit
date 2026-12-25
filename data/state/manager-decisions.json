@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25T00:18:41.232891+00:00",
+  "updated_at": "2026-12-25T11:35:22.908513+00:00",
   "managers": {
     "307364": {
       "transactions": [
@@ -842,6 +842,58 @@
             "incoming_started_points": 28.0,
             "incoming_starts": 4,
             "excess_points_per_player_week": 3.9
+          }
+        },
+        {
+          "evaluation_version": 1,
+          "eligible": true,
+          "expected_gains": {
+            "17": 0.9,
+            "18": 0.6,
+            "19": 0.9,
+            "20": 0.4
+          },
+          "observations": {},
+          "fingerprint": "2026-12-25T11:35:22.908513+00:00:17:52,87:397,5",
+          "captured_at": "2026-12-25T11:35:22.908513+00:00",
+          "gameweek": 17,
+          "adds": [
+            {
+              "player_id": 52,
+              "player": "Alysson",
+              "position": "MID",
+              "roster_score": 63.4
+            },
+            {
+              "player_id": 87,
+              "player": "Ajer",
+              "position": "DEF",
+              "roster_score": 79.3
+            }
+          ],
+          "drops": [
+            {
+              "player_id": 5,
+              "player": "J.Timber",
+              "position": "DEF",
+              "roster_score": 76.3
+            },
+            {
+              "player_id": 397,
+              "player": "Semenyo",
+              "position": "MID",
+              "roster_score": 75.1
+            }
+          ],
+          "value_delta": -8.7,
+          "outcome": {
+            "status": "pending",
+            "observed_gameweeks": 0,
+            "target_gameweeks": 4,
+            "points_gain": null,
+            "incoming_started_points": null,
+            "incoming_starts": 0,
+            "excess_points_per_player_week": null
           }
         }
       ],
@@ -10365,6 +10417,50 @@
       "from_team": "Free pool",
       "to_team": "Free pool",
       "captured_at": "2026-12-19T14:15:32.021701+00:00",
+      "gameweek": 17,
+      "source": "ownership snapshot"
+    },
+    {
+      "type": "drop",
+      "player_id": 5,
+      "player": "J.Timber",
+      "club": "ARS",
+      "from_team": "Vængir Júpíters",
+      "to_team": "Free pool",
+      "captured_at": "2026-12-25T11:35:22.908513+00:00",
+      "gameweek": 17,
+      "source": "ownership snapshot"
+    },
+    {
+      "type": "add",
+      "player_id": 52,
+      "player": "Alysson",
+      "club": "AVL",
+      "from_team": "Free pool",
+      "to_team": "Vængir Júpíters",
+      "captured_at": "2026-12-25T11:35:22.908513+00:00",
+      "gameweek": 17,
+      "source": "ownership snapshot"
+    },
+    {
+      "type": "add",
+      "player_id": 87,
+      "player": "Ajer",
+      "club": "BRE",
+      "from_team": "Free pool",
+      "to_team": "Vængir Júpíters",
+      "captured_at": "2026-12-25T11:35:22.908513+00:00",
+      "gameweek": 17,
+      "source": "ownership snapshot"
+    },
+    {
+      "type": "drop",
+      "player_id": 397,
+      "player": "Semenyo",
+      "club": "MCI",
+      "from_team": "Vængir Júpíters",
+      "to_team": "Free pool",
+      "captured_at": "2026-12-25T11:35:22.908513+00:00",
       "gameweek": 17,
       "source": "ownership snapshot"
     }
