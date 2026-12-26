@@ -1,6 +1,6 @@
 {
   "schema_version": 4,
-  "captured_at": "2026-12-26T00:05:29.131837+00:00",
+  "captured_at": "2026-12-26T00:06:42.552267+00:00",
   "gameweek": 17,
   "scoring_gameweek": 16,
   "scoring_phase": "FINAL",
@@ -21270,7 +21270,7 @@
       "17": {
         "baseline": {
           "model": "v0.3",
-          "captured_at": "2026-12-26T00:05:29.131837+00:00",
+          "captured_at": "2026-12-26T00:06:42.552267+00:00",
           "captured_phase": "SCHEDULED",
           "calibration_eligible": true,
           "exclusion_reason": null,
@@ -21379,7 +21379,7 @@
         },
         "challenger": {
           "model": "v0.3",
-          "captured_at": "2026-12-26T00:05:29.131837+00:00",
+          "captured_at": "2026-12-26T00:06:42.552267+00:00",
           "captured_phase": "SCHEDULED",
           "calibration_eligible": true,
           "exclusion_reason": null,
@@ -25245,10 +25245,7 @@
         ]
       }
     ],
-    "new_item_ids": [
-      "733f5cbc62952690",
-      "7728c47e9406f24b"
-    ],
+    "new_item_ids": [],
     "changed_player_ids": [
       54,
       105,

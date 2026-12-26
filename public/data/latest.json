@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T00:05:29.131837+00:00",
+  "generated_at": "2026-12-26T00:06:42.552267+00:00",
   "league_id": "58312",
   "league_name": "SD13 Þeir síðustu urðu fyrstir",
   "current_gameweek": 16,
@@ -9,7 +9,7 @@
     "available_count": 489,
     "locked_count": 5,
     "tracked_players": 686,
-    "ownership_changes": 2,
+    "ownership_changes": 0,
     "injured_or_doubtful_count": 109
   },
   "my_squad": [
@@ -134982,7 +134982,7 @@
   },
   "league_activity_summary": {
     "retained": 305,
-    "new_this_collection": 2,
+    "new_this_collection": 0,
     "limit": 500
   },
   "transfer_reviews": [
@@ -159147,7 +159147,7 @@
       "17": {
         "baseline": {
           "model": "v0.3",
-          "captured_at": "2026-12-26T00:05:29.131837+00:00",
+          "captured_at": "2026-12-26T00:06:42.552267+00:00",
           "captured_phase": "SCHEDULED",
           "calibration_eligible": true,
           "exclusion_reason": null,
@@ -159256,7 +159256,7 @@
         },
         "challenger": {
           "model": "v0.3",
-          "captured_at": "2026-12-26T00:05:29.131837+00:00",
+          "captured_at": "2026-12-26T00:06:42.552267+00:00",
           "captured_phase": "SCHEDULED",
           "calibration_eligible": true,
           "exclusion_reason": null,
@@ -163807,10 +163807,7 @@
         ]
       }
     ],
-    "new_item_ids": [
-      "733f5cbc62952690",
-      "7728c47e9406f24b"
-    ],
+    "new_item_ids": [],
     "changed_player_ids": [
       54,
       105,
