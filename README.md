@@ -10,7 +10,7 @@ This project turns public FPL and FPL Draft data into an in-season decision tool
 6. attach a four-Gameweek fixture matrix;
 7. score roster value, floor, upside, role evidence and return-aligned stash value;
 8. grade recent finalized performances from the official Standard FPL event feed, retaining xG/xA and using official defensive contribution as a small outfield tie-break when present, while mapping safely to Draft players through the shared stable player code;
-9. optionally collect finalized API-Football process evidence into a provider-neutral shadow state without changing recommendations;
+9. project points with a model calibrated on the previous season, and show recent shot and chance numbers as display-only context;
 10. apply expiring, source-linked transfer evidence to availability, destination fixtures, acquisition advice and H2H eligibility;
 11. compare same-position waiver replacements and recommend a legal starting XI;
 12. project and audit H2H matchups across a four-Gameweek window;
@@ -89,29 +89,37 @@ New pre-deadline evaluation pairs retain all 15 players' Start Score components,
 
 Recent Match Evidence v1 remains outcome-led and uses only finalized official FPL Gameweeks. Points, BPS, expected goal involvement and minutes retain the dominant share. The collector also retains official xG and xA for diagnosis and, for outfield position groups where the feed contains real defensive-contribution values, reallocates only 10 percentage points of the match grade to position-relative defensive contribution. If that signal is absent, the exact legacy weights are used; goalkeeper scoring is unchanged. Recency weighting, sample-confidence shrinkage and the existing ±5 intelligence adjustment cap are preserved.
 
-## External Match Evidence shadow mode
+## Calibrated points projection
 
-API-Football is the first optional external provider. Set `FPL_EXTERNAL_STATS_PROVIDER=api_football` and provide `API_FOOTBALL_KEY` as a GitHub Actions secret. Missing credentials, provider failures, unmatched fixtures and ambiguous player mappings fail neutral and do not block the normal FPL collector.
+`projection_model.py` estimates a player's points per match from season totals (points, BPS, xG, xA, xGC, defensive contributions, saves, creativity, threat), the last four rounds' minutes, venue and the official fixture rating. Rates are pulled toward the position average with 360 minutes of evidence, so a short hot streak cannot dominate. Expected minutes, which already include availability and dated returns, scale the result, and `minutes_reliability` accounts for rests and late withdrawals.
 
-External Match Evidence v1 currently uses only finalized Premier League process activity that adds information beyond the official outcome-led grade: shots, shots on target, key passes and successful dribbles. It does not use API-Football's match rating in the model, and it deliberately excludes external tackle/interception activity from this first process score to avoid double-counting official FPL defensive contribution. Goalkeepers receive no external process score.
+It drives projected points in H2H, the Outlook, swap gains, transfer reviews and the points-only experiment. It does **not** change Start Score, the Recommended XI or waiver verdicts. It applies from four completed Gameweeks; before that, or when season totals are missing, the previous points-per-90 formula is used. `previous_model_points` is kept beside every projection, and `outcome_diagnostics.calibration.projection_check` scores both on the same XI.
 
-Provider players are mapped to the official FPL stable player `code` through an exact team-scoped identity check. Ambiguous or unmatched players are excluded rather than fuzzy-joined, with an explicit override hook available for verified edge cases. The derived shadow state is saved at `data/state/external-match-evidence.json`; raw provider payloads, provider player/fixture IDs, credentials and raw per-match statistics are not persisted. The public report exposes only aggregate provider status and mapping counts.
+Coefficients and holdout results are in `src/fpl_toolkit/data/projection-model.json`. Trained on 2025/26 and tested on 2026/27 GW5-16 (2,923 regular-player rows), the average miss fell from 2.30 to 2.14 points, bias from +0.36 to -0.04, and the weekly top 30 averaged 4.61 instead of 4.23 points. The test reproduces the previous formula and uses the availability flag from the round before; it does not replay the full toolkit.
 
-Shadow scores are recency weighted and confidence shrunk. A diagnostic combined score allows at most a 20% external share at full confidence; after one 90-minute appearance the effective external weight is only about 2.2%. Crucially, the shadow score is not passed into `attach_intelligence`, so Available, Recommended XI, H2H, Planner and every current recommendation remain unchanged while the evidence is evaluated over several Gameweeks.
+Refit each summer from a clone of [FPL Core Insights](https://github.com/olbauday/FPL-Core-Insights) (needs numpy; never runs in the collector):
+
+```bash
+python scripts/fit_projection_model.py CLONE --train 2026-2027 --write
+```
+
+## Shots and chances (display only)
+
+`underlying_stats.py` reads the last completed rounds' league match files from FPL Core Insights and shows shots, shots on target, box touches and chances created in the player drawer, with a link back as the author asks. In the same holdout test these numbers, team xG and cup minutes did not improve forecasts, so no score or recommendation reads them. Failed or partial downloads are neutral and reported in `intelligence_model.underlying_stats`.
 
 ## GitHub Actions
 
-The workflow runs every four hours at minute 17 and can also be run manually. `FPL_DRAFT_ENTRY_ID` is configured as `336654` in the workflow. `FPL_DRAFT_LEAGUE_ID` is optional unless live API validation shows it is needed. API-Football shadow collection requires `FPL_EXTERNAL_STATS_PROVIDER=api_football` and an `API_FOOTBALL_KEY` repository Actions secret to be exposed to the collector environment.
+The workflow runs every four hours at minute 17 and can also be run manually. `FPL_DRAFT_ENTRY_ID` is configured as `336654` in the workflow. `FPL_DRAFT_LEAGUE_ID` is optional unless live API validation shows it is needed.
 
 The notification email address is deliberately not committed. When email alerts are implemented, the address and provider API key should be GitHub Actions secrets.
 
 ## Privacy
 
-League payloads can contain manager names. Raw API responses and full historical snapshots are gitignored. Minimal ownership and aggregate manager-decision states persist only what is needed for change detection and opponent profiling. External shadow state contains derived scores keyed by the public official FPL player code, not raw API-Football records or provider identifiers. The public report strips real manager names and entry IDs, but keeps each manager's chosen league team name as the H2H label.
+League payloads can contain manager names. Raw API responses and full historical snapshots are gitignored. Minimal ownership and aggregate manager-decision states persist only what is needed for change detection and opponent profiling. The public report strips real manager names and entry IDs, but keeps each manager's chosen league team name as the H2H label.
 
 ## Current boundary
 
-The toolkit now includes projections, recent finalized-match evidence, recommendation scoring, injury-return timing, transfer-aware selection eligibility, stash/roster value, opponent-drop monitoring, personalised add/drop comparisons, Recommended XI, a decision-first Overview, H2H scouting and evidence-weighted opponent decision profiles. API-Football process evidence is currently a shadow experiment only and cannot change any recommendation. Material Decision Updates persist through the current actionable Gameweek, while the previous two completed decision cycles remain available as a compact archive. Once a Gameweek locks, live scoring and outcome diagnostics remain attached to that round while every actionable recommendation advances to the next open Gameweek. The Available view supplies the primary season-value add/drop verdict; an H2H move is a secondary one-Gameweek simulation and can differ because it ranks projected XI gain. It remains decision support rather than an automated transaction system. Opponent profiles observe outcomes rather than intent: unsubmitted waiver requests are invisible, draft influence is deliberately small, and early samples are pulled toward neutral. Return dates come only from readable official FPL news, expected minutes and projected points remain transparent heuristics, and the model does not ingest press conferences or specialist medical reporting.
+The toolkit now includes projections, recent finalized-match evidence, recommendation scoring, injury-return timing, transfer-aware selection eligibility, stash/roster value, opponent-drop monitoring, personalised add/drop comparisons, Recommended XI, a decision-first Overview, H2H scouting and evidence-weighted opponent decision profiles. Material Decision Updates persist through the current actionable Gameweek, while the previous two completed decision cycles remain available as a compact archive. Once a Gameweek locks, live scoring and outcome diagnostics remain attached to that round while every actionable recommendation advances to the next open Gameweek. The Available view supplies the primary season-value add/drop verdict; an H2H move is a secondary one-Gameweek simulation and can differ because it ranks projected XI gain. It remains decision support rather than an automated transaction system. Opponent profiles observe outcomes rather than intent: unsubmitted waiver requests are invisible, draft influence is deliberately small, and early samples are pulled toward neutral. Return dates come only from readable official FPL news, expected minutes and projected points remain transparent heuristics, and the model does not ingest press conferences or specialist medical reporting.
 
 The Python package version in `pyproject.toml` is separate from feature/model versions shown in the dashboard. Do not use package version `0.1.0` as evidence that a particular intelligence, H2H or interface model is deployed.
 
@@ -132,8 +140,6 @@ Development tests require Node.js (CI uses Node 22) as well as the Python develo
 - Outcome diagnostics v0.2 retain separate scoring-week fixtures and freeze the first valid next-actionable-week forecast before rollover. A first capture after the lineup deadline cannot become eligible merely because kickoff is still pending.
 - Forecast actuals resolve against the complete scoring player pool, independent of current ownership. Missing player points stay unknown and exclude the sample from calibration.
 - Legacy zero forecasts are preserved with an exclusion reason and removed from calibration, including retained history. Their original predictions are never reconstructed with hindsight. This migration runs on collection; deploying source alone does not update existing JSON.
-
-The scheduled collector reads the optional GitHub Actions repository secret `API_FOOTBALL_KEY`. If it is absent, external evidence remains `missing_api_key`; connecting the secret enables shadow collection only, not recommendation changes. Never put the key in repository files or public reports.
 
 
 ## Recommendation integrity (25 December 2026)
@@ -173,20 +179,7 @@ The transfer component now uses performance above that frozen forecast, averaged
 
 Evaluation v0.3 preserves the original planning forecast and separately saves the last collected pre-deadline recommendation with a points-only experimental XI from the same squad and timestamp. The latest pair refreshes while the decision Gameweek is actionable, then freezes together on rollover; kickoff alone is not the deadline check. No historical deadline pairs are invented. Completed comparisons use raw XI player points without simulated autosubs; missing player results invalidate the paired comparison. The challenger maximises the existing projected points across legal formations, respects transfer selection blocks and does not affect Recommended XI, waivers or H2H advice. Last collected does not mean collected exactly at deadline. One pending pair and eight detailed completed rounds are retained, plus a compact `calibration` row for every eligible round. The first post-deployment collection starts prospective tracking; the existing early GW6 forecast is preserved.
 
-Transfer evidence now includes observed rounds from ongoing and stopped reviews, weighted by observation duration within the existing cap. Acquisition performance is independent of whether the player was started; submitted-XI points remain descriptive. These are heuristic signals, not proof of skill. The small historical replay (GW4 tied; GW5 +4 raw points for the challenger) motivates an experiment, not a production optimiser switch. No new prediction weights have been fitted.
-
-### Reviewed external ratings
-
-The collector attaches `intelligence.external_ratings` to players and publishes coverage under `intelligence_model.reviewed_external_ratings`. This descriptive shadow evidence does **not** change XI, waiver or points scores. It is not an independent prediction. Provider algorithms can share underlying event data.
-
-Reviewed inputs live in `src/fpl_toolkit/data/reviewed-ratings.json`. Each record requires an official stable player code, provider (FotMob, Sofascore or Flashscore), HTTPS provider source URL, UTC observation timestamp, season start year, Premier League competition, last fully covered Gameweek, rating on a 0–10 scale, appearances, starts and minutes. Verify the actual page includes the latest completed round before updating the record; a fresh crawl of an old page is insufficient. Never mix cup ratings into league averages or combine different providers into one average. Records expire after 48 hours and are rejected when the season or completed-Gameweek coverage differs. Missing evidence is neutral, not a zero rating. Samples below five appearances or 450 minutes are marked small. Only explicit public fields are retained.
-
-The initial three reviewed FotMob records are a limited comparison, not league-wide coverage. Renew them from verified sources or allow them to expire. Broader coverage and prospective validation are required before adding any production scoring weight. No past predictions are reconstructed. Player drawers display accepted ratings with source links, collection time, season, finalized round, appearances, minutes and small-sample warnings. Missing starts are shown as unavailable, never inferred.
-
-The scheduled collector now enables `FPL_FOTMOB_RATINGS=true`: a bounded public-page pilot for explicit entries in `data/fotmob-mappings.json` inside the package (the current 15-player squad plus Rayan and Doku). It reads embedded structured page data, not search snippets or blocked API routes, and verifies provider identity, current club, season, and latest finalized league fixture by date/opponent/venue. Cup matches are excluded; later unchecked league matches invalidate the record. Requests time out after 15 seconds, use at most three workers and 30 mappings, and never bypass challenges. Failed collection is explicit and neutral; automatic mode does not substitute curated records after failure. Public page structure is not a guaranteed API and may break.
-
-A prospective `ratings-shadow-v1` selection experiment requires FotMob coverage for **all 15 squad members** with matching season/round. Mapping coverage alone does not meet that gate: injured players absent from the latest match log, stale pages or failed requests can still prevent a comparison. It applies an experimental, uncalibrated multiplier to the existing points-only selection objective: `(rating - 7) * 0.05`, capped at ±5%, shrunk by appearances/5 and minutes/450. It does not change the production XI, waiver scores, or points forecasts. Frozen deadline pairs retain source inputs and experimental multipliers; completed raw-XI points are compared against the existing points-only challenger, without simulated autosubs. Existing locked rounds are not backfilled. Maintain verified mappings after squad changes. No experiment is emitted when coverage is incomplete.
-
+Transfer evidence now includes observed rounds from ongoing and stopped reviews, weighted by observation duration within the existing cap. Acquisition performance is independent of whether the player was started; submitted-XI points remain descriptive. These are heuristic signals, not proof of skill. The small historical replay (GW4 tied; GW5 +4 raw points for the challenger) motivates an experiment, not a production optimiser switch.
 
 ## Outside Match Evidence v0.1.0
 

@@ -358,4 +358,4 @@ def test_collector_captures_experimental_pair_for_actionable_round_only(tmp_path
     assert {p["player_id"] for p in pair["baseline"]["recommended"]["starters"]} == {
         p["player_id"] for p in report["recommended_lineup"]["starters"]}
     assert report["recommended_lineup"]["model"] == "v0.6.3"
-    assert pair["challenger_model"] == "points-shadow-v1"
+    assert pair["challenger_model"] == "points-shadow-v2"

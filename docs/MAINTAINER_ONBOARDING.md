@@ -1,6 +1,6 @@
 # Maintainer onboarding
 
-Last reviewed: 25 December 2026
+Last reviewed: 26 December 2026
 
 This is the repository-owned handoff for agents and maintainers. The source and tests remain authoritative; update this document when a durable data boundary or recommendation meaning changes.
 
@@ -22,6 +22,8 @@ FPL Draft Classic scoring and odd-sized H2H average-team fixtures remain unsuppo
 | Available recommendation | Same-position waiver comparison | Decision Gameweek and four-Gameweek value | `PRIORITY MOVE`, `ALTERNATIVE`, `CONSIDER`, or `HOLD / WATCH` is the primary roster-action verdict. |
 | Locked players | Draft `element-status` value `l` | After the next deadline | Recently dropped and not addable yet. Keep them out of `available_players`, priority groups and H2H moves. |
 | Dated return | Official news date plus fixtures | From the return Gameweek | Read availability and minutes per round through `availability_for_gameweek`; never apply the next-round chance to later rounds when a return is dated. |
+| Projected points | `data/projection-model.json` coefficients plus official season totals | Every collection | Refit with `scripts/fit_projection_model.py`; build features only through `rate_features` so training and production match. Keep `previous_model_points` until the check has enough rounds. |
+| Shots and chances | FPL Core Insights | Last completed rounds | Display only. Do not feed scoring without a new holdout test that shows a gain. |
 | H2H tactical move | Simulation of a waiver-supported candidate in the likely XI | Next matchup | This is a secondary one-Gameweek countermeasure. It must be labelled as tactical and must not silently override a stronger season-value verdict on Available. When the surfaces differ, inspect both models and explain the criteria rather than presenting either as universally authoritative. |
 | Frozen outcome | First eligible pre-deadline forecast | Scoring Gameweek | Never rewrite a frozen forecast with later information. Exclude first-time mid-Gameweek baselines from calibration. |
 

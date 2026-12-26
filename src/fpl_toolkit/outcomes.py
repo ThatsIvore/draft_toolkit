@@ -4,7 +4,7 @@ from copy import deepcopy
 from typing import Any
 
 from .h2h import player_projected_points
-from .selection_trial import points_challenger, ratings_challenger
+from .selection_trial import points_challenger
 from .optimizer import player_start_score
 
 
@@ -51,7 +51,10 @@ def _capture_forecast(report: dict[str, Any], gameweek: int, phase: str) -> dict
             "projected_points": projection.get("projected_points"),
             "range_low": projection.get("range_low"),
             "range_high": projection.get("range_high"),
+            "previous_model_points": projection.get("previous_model_points"),
+            "projection_model": projection.get("projection_model"),
         })
+    projection_models = {row["projection_model"] for row in starters if row["projection_model"]}
     has_context = bool(starters) and all(
         any(int(week.get("gameweek") or 0) == gameweek for week in player.get("fixtures") or [])
         for player in recommended.get("starters") or []
@@ -71,6 +74,8 @@ def _capture_forecast(report: dict[str, Any], gameweek: int, phase: str) -> dict
             "projected_total": round(sum(_number(row.get("projected_points")) for row in starters), 1),
             "range_low": round(sum(_number(row.get("range_low")) for row in starters), 1),
             "range_high": round(sum(_number(row.get("range_high")) for row in starters), 1),
+            "projection_model": projection_models.pop() if len(projection_models) == 1 else "mixed" if projection_models else None,
+            "previous_model_total": round(sum(_number(row.get("previous_model_points")) for row in starters), 1),
             "starters": starters,
         },
         "h2h": {
@@ -171,15 +176,8 @@ def _deadline_pair(report: dict[str, Any], gameweek: int, phase: str) -> dict[st
         "start_components": player_start_score(p, gameweek),
         "projected_points": player_projected_points(p, gameweek)["projected_points"],
     } for p in squad]
-    pair = {"baseline": candidate, "challenger": challenger, "challenger_model": "points-shadow-v1",
+    pair = {"baseline": candidate, "challenger": challenger, "challenger_model": "points-shadow-v2",
             "selection_inputs": selection_inputs}
-    ratings_xi = ratings_challenger(squad, gameweek)
-    pair["ratings_trial_status"] = "available" if ratings_xi else "insufficient_same_provider_coverage"
-    if ratings_xi:
-        rating_forecast = _capture_forecast({**report, "recommended_lineup": ratings_xi}, gameweek, phase)
-        rating_forecast["h2h"] = {}
-        pair["ratings_challenger"] = rating_forecast
-        pair["ratings_inputs"] = ratings_xi["rating_inputs"]
     return pair
 
 
@@ -188,19 +186,18 @@ def _selection_comparison(pair: dict[str, Any] | None, report: dict[str, Any], p
     if not pair:
         return None
     output = {"captured_at": pair["baseline"]["captured_at"], "complete": False}
-    for name in ("baseline", "challenger") + (("ratings_challenger",) if pair.get("ratings_challenger") else ()):
+    for name in ("baseline", "challenger"):
         forecast = pair[name]
         actual = _actuals(report, forecast, phase, scoring_players)
         total = actual["recommended_points"] if phase == "FINAL" else None
         expected = forecast["recommended"]["projected_total"]
         output[name] = {"projected_points": expected, "actual_points": total,
-                        "absolute_error": round(abs(total - expected), 1) if total is not None else None}
+                        "absolute_error": round(abs(total - expected), 1) if total is not None else None,
+                        "projection_model": forecast["recommended"].get("projection_model"),
+                        "previous_model_total": forecast["recommended"].get("previous_model_total")}
     left, right = output["baseline"]["actual_points"], output["challenger"]["actual_points"]
     output["complete"] = left is not None and right is not None
     output["challenger_gain"] = round(right - left, 1) if output["complete"] else None
-    if "ratings_challenger" in output:
-        rated = output["ratings_challenger"]["actual_points"]
-        output["ratings_gain_vs_points"] = round(rated - right, 1) if rated is not None and right is not None else None
     output["note"] = "Raw XI player points, without simulated autosubs; experimental selection only."
     return output
 
@@ -225,7 +222,22 @@ def _calibration_row(outcome: dict[str, Any]) -> dict[str, Any] | None:
         "challenger_projected": challenger.get("projected_points") if paired else None,
         "challenger_actual": challenger.get("actual_points") if paired else None,
         "h2h_result_correct": evaluation.get("h2h_result_correct"),
+        "projection_model": baseline.get("projection_model") if paired else None,
+        "previous_model_projected": baseline.get("previous_model_total") if paired else None,
     }
+
+
+def _projection_check(rows: list[dict[str, Any]]) -> dict[str, Any]:
+    """Score the calibrated and previous projections on the same XI and rounds."""
+    rows = [row for row in rows if str(row.get("projection_model") or "").startswith("calibrated-")
+            and row.get("previous_model_projected") is not None]
+
+    def score(key: str) -> dict[str, Any]:
+        errors = [_number(row[key]) - _number(row["deadline_actual"]) for row in rows]
+        return {"mean_bias": round(sum(errors) / len(errors), 1) if errors else None,
+                "mean_absolute_error": round(sum(map(abs, errors)) / len(errors), 1) if errors else None}
+
+    return {"rounds": len(rows), "calibrated": score("deadline_projected"), "previous": score("previous_model_projected")}
 
 
 def _season_calibration(previous: dict[str, Any], outcomes: list[dict[str, Any]]) -> dict[str, Any]:
@@ -254,6 +266,7 @@ def _season_calibration(previous: dict[str, Any], outcomes: list[dict[str, Any]]
             "h2h_results_correct": sum(1 for result in results if result),
             "h2h_results_total": len(results),
         },
+        "projection_check": _projection_check(paired),
         "note": "Positive bias means the deadline XI was projected too high. Descriptive only; a few rounds do not justify new model weights.",
     }
 

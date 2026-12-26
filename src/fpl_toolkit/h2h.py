@@ -3,12 +3,14 @@ from __future__ import annotations
 from typing import Any
 
 from .optimizer import player_start_score, recommend_lineup
+from .projection_model import match_points
 from .transfer_intel import transfer_blocks_selection
 
 
 POSITION_ORDER = {"GKP": 0, "DEF": 1, "MID": 2, "FWD": 3}
 EDGE_THRESHOLD = 3.0
 TACTICAL_WATCH_THRESHOLD = 3.0
+PREVIOUS_PROJECTION_MODEL = "points-per-90-v1"
 
 
 def _number(value: Any, default: float = 0.0) -> float:
@@ -202,12 +204,14 @@ def _apply_decision_adjustment(projection: dict[str, Any], profile: dict[str, An
 
 
 def player_projected_points(player: dict[str, Any], gameweek: int) -> dict[str, Any]:
-    """Estimate next-GW FPL points from the toolkit's existing evidence.
+    """Estimate FPL points for one Gameweek.
 
-    This is intentionally a conservative first-generation projection, not a
-    calibrated probability model. It converts blended historical/live points
-    per 90 into expected playing-time points, where minutes already reflect
-    availability, then applies a bounded fixture modifier. The displayed range widens when role
+    From four completed Gameweeks, a model calibrated on the previous season
+    estimates points per match from season totals (including xG, xA, xGC and
+    defensive contributions), venue and fixture rating. Expected minutes, which
+    already reflect availability, scale it. Earlier, or without season totals,
+    the previous points-per-90 formula applies; its value is always returned as
+    ``previous_model_points`` for comparison. The displayed range widens when role
     evidence is thin. It must not be interpreted as a statistical confidence
     interval or win probability.
     """
@@ -216,6 +220,8 @@ def player_projected_points(player: dict[str, Any], gameweek: int) -> dict[str, 
     if transfer_blocks_selection(player):
         return {
             "projected_points": 0.0,
+            "projection_model": None,
+            "previous_model_points": 0.0,
             "range_low": 0.0,
             "range_high": 0.0,
             "points_per_90": round(points_per_90, 2),
@@ -242,7 +248,13 @@ def player_projected_points(player: dict[str, Any], gameweek: int) -> dict[str, 
     fixture_multiplier = _mean(multipliers) if multipliers else 1.0
     # Expected minutes already include availability; applying it again would
     # project a 50% doubt at about a third of a fit player's points.
-    central = points_per_90 * expected_minutes / 90.0 * sum(multipliers)
+    previous = points_per_90 * expected_minutes / 90.0 * sum(multipliers)
+    projection = (player.get("intelligence") or {}).get("projection")
+    if projection:
+        central = (sum(match_points(projection, match) for match in matches)
+                   * expected_minutes / projection["match_minutes"] * projection["minutes_reliability"])
+    else:  # Early season or missing totals: keep the uncalibrated estimate.
+        central = previous
 
     uncertainty = 0.32 + 0.38 * (1.0 - confidence / 100.0)
     half_width = max(1.2 * len(matches), central * uncertainty) if matches else 0.0
@@ -250,6 +262,8 @@ def player_projected_points(player: dict[str, Any], gameweek: int) -> dict[str, 
     high = central + half_width
     return {
         "projected_points": round(central, 1),
+        "projection_model": projection["model"] if projection else PREVIOUS_PROJECTION_MODEL,
+        "previous_model_points": round(previous, 1),
         "range_low": round(low, 1),
         "range_high": round(high, 1),
         "points_per_90": round(points_per_90, 2),

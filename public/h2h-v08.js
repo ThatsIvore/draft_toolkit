@@ -93,6 +93,12 @@ function h2hCalibration() {
   return `<div><small>Forecast record · ${esc(summary.paired_rounds)} rounds</small><strong>±${esc(h2hScore(summary.mean_absolute_error))}</strong><span>average miss · ${esc(h2hScore(Math.abs(bias)))} pts ${direction} on average</span><span>H2H calls ${esc(summary.h2h_results_correct)}/${esc(summary.h2h_results_total)} · points-only experiment ${esc(h2hSigned(summary.challenger_total_gain))} pts in total</span></div>`;
 }
 
+function h2hProjectionCheck() {
+  const check = DATA?.outcome_diagnostics?.calibration?.projection_check;
+  if (!check?.rounds) return '';
+  return `<div><small>New projection vs previous · ${esc(check.rounds)} rounds</small><strong>±${esc(h2hScore(check.calibrated.mean_absolute_error))}</strong><span>average miss · previous formula ±${esc(h2hScore(check.previous.mean_absolute_error))}</span></div>`;
+}
+
 function h2hOutcomePanel() {
   const current = DATA?.outcome_diagnostics?.current;
   if (!current || current.phase === 'UNKNOWN') return '';
@@ -119,6 +125,7 @@ function h2hOutcomePanel() {
     <div><small>Official submitted XI</small><strong>${liveOrFinal && actual.official_points != null ? esc(h2hScore(actual.official_points)) : 'Pending'}</strong><span>${liveOrFinal ? 'current FPL Draft points' : 'available after the deadline'}</span></div>
     ${trial}
     ${h2hCalibration()}
+    ${h2hProjectionCheck()}
   </section>`;
 }
 
