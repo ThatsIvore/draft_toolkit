@@ -1,0 +1,197 @@
+{
+  "version": "calibrated-v1-2025-2026",
+  "trained_on": "2025-2026",
+  "fitted_at": "2026-12-26",
+  "source": "https://github.com/olbauday/FPL-Core-Insights",
+  "training_rows": 7560,
+  "ridge_penalty": 562.34,
+  "shrink_minutes": 360.0,
+  "match_minutes": 82.06,
+  "position_rates": {
+    "DEF": {
+      "total_points": 3.79986,
+      "bps": 13.98101,
+      "expected_goals": 0.05716,
+      "expected_assists": 0.05791,
+      "defensive_contribution": 8.61518,
+      "expected_goals_conceded": 1.40347,
+      "saves": 0.0,
+      "creativity": 9.27434,
+      "threat": 7.01102
+    },
+    "FWD": {
+      "total_points": 4.99848,
+      "bps": 18.20493,
+      "expected_goals": 0.40887,
+      "expected_assists": 0.06033,
+      "defensive_contribution": 4.79284,
+      "expected_goals_conceded": 1.43472,
+      "saves": 0.0,
+      "creativity": 11.83398,
+      "threat": 30.3475
+    },
+    "GKP": {
+      "total_points": 3.37393,
+      "bps": 14.32999,
+      "expected_goals": 0.00021,
+      "expected_assists": 0.00184,
+      "defensive_contribution": 2.57914,
+      "expected_goals_conceded": 1.39535,
+      "saves": 2.78178,
+      "creativity": 0.42187,
+      "threat": 0.05395
+    },
+    "MID": {
+      "total_points": 4.38976,
+      "bps": 18.08861,
+      "expected_goals": 0.15308,
+      "expected_assists": 0.12615,
+      "defensive_contribution": 8.57658,
+      "expected_goals_conceded": 1.38561,
+      "saves": 0.0,
+      "creativity": 20.18059,
+      "threat": 14.98436
+    }
+  },
+  "positions": {
+    "DEF": {
+      "intercept": 2.5529,
+      "home": 0.42208,
+      "difficulty": -0.77929,
+      "features": {
+        "total_points": 0.1084,
+        "bps": 0.01111,
+        "expected_goals": 0.17735,
+        "expected_assists": 1.81228,
+        "defensive_contribution": 0.09728,
+        "expected_goals_conceded": -0.96859,
+        "creativity": -0.00391,
+        "threat": 0.03436,
+        "recent_share": 0.50873
+      }
+    },
+    "FWD": {
+      "intercept": 2.28741,
+      "home": 0.35097,
+      "difficulty": -0.41558,
+      "features": {
+        "total_points": 0.09985,
+        "bps": 0.00682,
+        "expected_goals": 1.72214,
+        "expected_assists": 2.89865,
+        "defensive_contribution": 0.05127,
+        "expected_goals_conceded": -0.92136,
+        "creativity": 0.01264,
+        "threat": 0.01437,
+        "recent_share": 0.76626
+      }
+    },
+    "GKP": {
+      "intercept": 4.07313,
+      "home": 0.26574,
+      "difficulty": -0.63133,
+      "features": {
+        "total_points": 0.05723,
+        "bps": -0.0108,
+        "expected_goals_conceded": -0.90043,
+        "saves": -0.03883,
+        "recent_share": 0.54404
+      }
+    },
+    "MID": {
+      "intercept": 2.44613,
+      "home": 0.2599,
+      "difficulty": -0.55148,
+      "features": {
+        "total_points": 0.04075,
+        "bps": -0.00981,
+        "expected_goals": 2.67858,
+        "expected_assists": 0.95697,
+        "defensive_contribution": 0.07609,
+        "expected_goals_conceded": -0.95964,
+        "creativity": 0.02811,
+        "threat": 0.00827,
+        "recent_share": 0.91974
+      }
+    }
+  },
+  "minutes_reliability": 0.9161,
+  "validation": {
+    "season": "2026-2027",
+    "gameweeks": [
+      5,
+      16
+    ],
+    "regulars": {
+      "rows": 2923,
+      "previous": {
+        "mae": 2.3,
+        "rmse": 2.999,
+        "bias": 0.355,
+        "top30_actual": 4.23
+      },
+      "calibrated": {
+        "mae": 2.14,
+        "rmse": 2.921,
+        "bias": -0.04,
+        "top30_actual": 4.61
+      },
+      "mae_reduction_95": [
+        0.122,
+        0.201
+      ]
+    },
+    "all with minutes": {
+      "rows": 5396,
+      "previous": {
+        "mae": 2.092,
+        "rmse": 3.407,
+        "bias": 0.652,
+        "top30_actual": 3.2
+      },
+      "calibrated": {
+        "mae": 1.621,
+        "rmse": 2.5,
+        "bias": -0.031,
+        "top30_actual": 4.61
+      }
+    },
+    "under 180 minutes": {
+      "rows": 1236,
+      "previous": {
+        "mae": 1.984,
+        "rmse": 3.944,
+        "bias": 1.19,
+        "top30_actual": 1.18
+      },
+      "calibrated": {
+        "mae": 1.052,
+        "rmse": 1.861,
+        "bias": 0.03,
+        "top30_actual": 1.6
+      }
+    },
+    "by_position": {
+      "DEF": {
+        "previous_mae": 2.344,
+        "calibrated_mae": 2.235,
+        "calibrated_bias": -0.05
+      },
+      "FWD": {
+        "previous_mae": 2.762,
+        "calibrated_mae": 2.448,
+        "calibrated_bias": -0.253
+      },
+      "GKP": {
+        "previous_mae": 2.291,
+        "calibrated_mae": 2.167,
+        "calibrated_bias": -0.161
+      },
+      "MID": {
+        "previous_mae": 2.169,
+        "calibrated_mae": 1.99,
+        "calibrated_bias": 0.035
+      }
+    }
+  }
+}

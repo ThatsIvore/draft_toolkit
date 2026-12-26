@@ -8,13 +8,10 @@ from .baseline import baseline_lookup, capture_performance_baseline
 from .changefeed import build_change_feed, capture_decision_state
 from .config import Settings
 from .diff import diff_ownership
-from .external_match_evidence import build_api_football_shadow, public_shadow_summary
 from .fixtures import attach_fixture_matrix, build_team_fixture_matrix, planning_gameweeks
 from .h2h import build_h2h_matchup, build_h2h_outlook
 from .injury_stash import build_injury_stash_dashboard
 from .intelligence import attach_intelligence
-from .reviewed_ratings import reviewed_ratings
-from .fotmob_ratings import collect_fotmob
 from .league_activity import completed_player_points, public_transfer_reviews
 from .lineup import fallback_lineup, normalize_lineup
 from .normalize import choose_league_id, normalize_ownership
@@ -23,9 +20,9 @@ from .outcomes import build_outcome_diagnostics, gameweek_phase
 from .optimizer import recommend_lineup
 from .planner import build_schedule_planner
 from .report import build_report, current_gameweek
+from .projection_model import load_projection_model, season_stats_by_code
 from .recent_match_evidence import (
     build_recent_match_evidence,
-    completed_gameweeks,
     evidence_freshness,
     fetch_completed_event_live,
     player_id_map_by_code,
@@ -34,6 +31,7 @@ from .state import compact_ownership_state, decorate_change_manager_names
 from .storage import newest_snapshot, read_json, timestamp_slug, write_json
 from .swap_points import attach_projected_gains
 from .transfer_intel import attach_transfer_intel
+from .underlying_stats import collect_underlying_stats
 from .waivers import attach_locked_analysis, attach_replacement_analysis
 
 
@@ -74,7 +72,6 @@ def collect(settings: Settings, client: DraftApiClient | None = None, fantasy_cl
     state_path = root / "state" / "ownership.json"
     decision_state_path = root / "state" / "decision.json"
     manager_history_path = root / "state" / "manager-decisions.json"
-    external_shadow_path = root / "state" / "external-match-evidence.json"
     public_report_path = Path("public/data/latest.json")
     baseline_path = root / "state" / "performance-baseline.json"
     draft_path = root / "draft" / "league-draft.json"
@@ -150,31 +147,16 @@ def collect(settings: Settings, client: DraftApiClient | None = None, fantasy_cl
         event_player_id_map=player_id_map_by_code(fantasy_bootstrap, bootstrap),
     )
 
-    draft_id_by_code = {
-        int(element["code"]): int(element["id"])
+    season_stats = season_stats_by_code(fantasy_bootstrap)
+    code_by_draft_id = {
+        int(element["id"]): int(element["code"])
         for element in bootstrap.get("elements") or []
-        if isinstance(element, dict)
-        and element.get("code") is not None
-        and element.get("id") is not None
+        if isinstance(element, dict) and element.get("id") is not None and element.get("code") is not None
     }
-    official_scores_by_code: dict[int, float] = {}
-    for code, draft_player_id in draft_id_by_code.items():
-        evidence = recent_evidence.get(draft_player_id)
-        if not isinstance(evidence, dict) or evidence.get("grade") is None:
-            continue
-        try:
-            official_scores_by_code[code] = float(evidence["score"])
-        except (KeyError, TypeError, ValueError):
-            continue
-    external_shadow = build_api_football_shadow(
-        provider=settings.external_stats_provider,
-        api_key=settings.api_football_key,
-        bootstrap=fantasy_bootstrap,
-        fixtures=fixtures,
-        completed_gameweeks=completed_gameweeks(fantasy_bootstrap),
-        official_scores_by_code=official_scores_by_code,
-    )
-    write_json(external_shadow_path, external_shadow)
+    ownership = [
+        {**player, "_season_stats": season_stats.get(code_by_draft_id.get(player["player_id"]))}
+        for player in ownership
+    ]
 
     if baseline_path.exists():
         performance_baseline_rows = read_json(baseline_path)
@@ -192,14 +174,14 @@ def collect(settings: Settings, client: DraftApiClient | None = None, fantasy_cl
         current_gameweek=season_gw,
         recent_match_evidence=recent_evidence,
     )
-    rating_rows = None
-    rating_collection = {"status": "disabled"}
-    if settings.fotmob_ratings_enabled:
-        rating_rows, rating_collection = collect_fotmob(bootstrap, fixtures, completed_gameweeks(fantasy_bootstrap))
-    ratings, ratings_summary = reviewed_ratings(bootstrap, completed_gameweeks(fantasy_bootstrap), rows=rating_rows)
-    ratings_summary["collection"] = rating_collection
+    underlying, underlying_summary = collect_underlying_stats(
+        fantasy_bootstrap,
+        [gameweek for gameweek, _ in recent_payloads],
+        player_id_map_by_code(fantasy_bootstrap, bootstrap),
+    )
     for player in ownership:
-        player["intelligence"]["external_ratings"] = ratings.get(player["player_id"], [])
+        if player["player_id"] in underlying:
+            player["intelligence"]["underlying_stats"] = underlying[player["player_id"]]
     scoring_ownership = [
         {**{key: value for key, value in player.items() if not key.startswith("_")}, "fixtures": player.get("_scoring_fixtures", [])}
         for player in ownership
@@ -243,7 +225,7 @@ def collect(settings: Settings, client: DraftApiClient | None = None, fantasy_cl
     )
     report["snapshot"] = str(snapshot_path)
     report["intelligence_model"] = {
-        "version": "v0.6.2",
+        "version": "v0.6.3",
         "description": "Heuristic model with tied percentile ranks, completed-match role opportunities and durable production priors, capped position-relative grades from final official Gameweeks, live-match stabilization, floor/upside and conservative waiver guardrails.",
         "performance_baseline_players": len(performance_baseline_rows),
         "recent_match_evidence": {
@@ -252,8 +234,11 @@ def collect(settings: Settings, client: DraftApiClient | None = None, fantasy_cl
             "completed_gameweeks": [gameweek for gameweek, _ in recent_payloads],
             "freshness": evidence_freshness(fantasy_bootstrap, recent_payloads, scoring_gw, recent_status),
         },
-        "external_match_evidence": public_shadow_summary(external_shadow),
-        "reviewed_external_ratings": ratings_summary,
+        "projection": {
+            "model": load_projection_model()["version"],
+            "players": sum(1 for player in ownership if (player.get("intelligence") or {}).get("projection")),
+        },
+        "underlying_stats": underlying_summary,
     }
 
     scoring_phase = gameweek_phase(fixtures, scoring_gw)

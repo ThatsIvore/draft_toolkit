@@ -131,3 +131,18 @@ def test_calibration_skips_unfinished_and_ineligible_rounds():
     diagnostics = build_outcome_diagnostics(None, _report("LIVE", points=4), "LIVE")
     assert diagnostics["calibration"]["rows"] == []
     assert diagnostics["calibration"]["summary"]["mean_projection_bias"] is None
+
+
+def test_projection_check_scores_both_formulas_and_skips_older_rounds():
+    from fpl_toolkit.outcomes import _projection_check
+
+    rows = [
+        {"projection_model": None, "deadline_projected": 90, "deadline_actual": 40, "previous_model_projected": None},
+        {"projection_model": "calibrated-v1-x", "deadline_projected": 42, "deadline_actual": 40, "previous_model_projected": 50},
+        {"projection_model": "calibrated-v1-x", "deadline_projected": 44, "deadline_actual": 50, "previous_model_projected": 52},
+    ]
+    assert _projection_check(rows) == {
+        "rounds": 2, "calibrated": {"mean_bias": -2.0, "mean_absolute_error": 4.0},
+        "previous": {"mean_bias": 6.0, "mean_absolute_error": 6.0},
+    }
+    assert _projection_check([])["calibrated"]["mean_absolute_error"] is None

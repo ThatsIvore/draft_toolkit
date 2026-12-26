@@ -6,6 +6,7 @@ import re
 from typing import Any
 
 from .transfer_intel import transfer_blocks_acquisition, transfer_blocks_selection
+from .projection_model import build_projection
 from .recent_match_evidence import _percentiles
 
 
@@ -531,6 +532,7 @@ def attach_intelligence(
             "usage_score": round(_clamp(usage), 1), "sample_confidence": round(sample_confidence, 1), "role_evidence": role_evidence(sample_confidence),
             "floor_score": round(_clamp(floor), 1), "upside_score": round(_clamp(upside), 1),
             "points_per_90": round(_points_rate(row, prior, current_gameweek), 2), "attack_returns_per_90": round(_attacking_rate(row, prior, current_gameweek), 2),
+            "projection": build_projection(row.get("_season_stats"), str(row.get("position")), recent, current_gameweek),
             "historical_prior_active": bool(prior and current_gameweek not in (None, 0)),
             "recent_match_evidence": recent,
             "return_projection": return_projection(row, expected_return_gw, prior, current_gameweek, recent),
