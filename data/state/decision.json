@@ -1,6 +1,6 @@
 {
   "schema_version": 4,
-  "captured_at": "2026-12-26T08:05:21.910462+00:00",
+  "captured_at": "2026-12-26T10:00:43.403961+00:00",
   "gameweek": 17,
   "scoring_gameweek": 16,
   "scoring_phase": "FINAL",
@@ -21270,7 +21270,7 @@
       "17": {
         "baseline": {
           "model": "v0.3",
-          "captured_at": "2026-12-26T08:05:21.910462+00:00",
+          "captured_at": "2026-12-26T10:00:43.403961+00:00",
           "captured_phase": "SCHEDULED",
           "calibration_eligible": true,
           "exclusion_reason": null,
@@ -21379,7 +21379,7 @@
         },
         "challenger": {
           "model": "v0.3",
-          "captured_at": "2026-12-26T08:05:21.910462+00:00",
+          "captured_at": "2026-12-26T10:00:43.403961+00:00",
           "captured_phase": "SCHEDULED",
           "calibration_eligible": true,
           "exclusion_reason": null,

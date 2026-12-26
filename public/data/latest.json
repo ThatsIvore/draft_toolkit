@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T08:05:21.910462+00:00",
+  "generated_at": "2026-12-26T10:00:43.403961+00:00",
   "league_id": "58312",
   "league_name": "SD13 Þeir síðustu urðu fyrstir",
   "current_gameweek": 16,
@@ -159147,7 +159147,7 @@
       "17": {
         "baseline": {
           "model": "v0.3",
-          "captured_at": "2026-12-26T08:05:21.910462+00:00",
+          "captured_at": "2026-12-26T10:00:43.403961+00:00",
           "captured_phase": "SCHEDULED",
           "calibration_eligible": true,
           "exclusion_reason": null,
@@ -159256,7 +159256,7 @@
         },
         "challenger": {
           "model": "v0.3",
-          "captured_at": "2026-12-26T08:05:21.910462+00:00",
+          "captured_at": "2026-12-26T10:00:43.403961+00:00",
           "captured_phase": "SCHEDULED",
           "calibration_eligible": true,
           "exclusion_reason": null,
