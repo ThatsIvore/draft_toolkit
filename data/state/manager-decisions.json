@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T10:46:52.431355+00:00",
+  "updated_at": "2026-12-26T12:05:33.398163+00:00",
   "managers": {
     "307364": {
       "transactions": [
@@ -5542,6 +5542,46 @@
             "incoming_starts": 0,
             "excess_points_per_player_week": null
           }
+        },
+        {
+          "evaluation_version": 1,
+          "eligible": true,
+          "expected_gains": {
+            "18": -0.2,
+            "19": 0.4,
+            "20": -1.0,
+            "21": -0.9
+          },
+          "observations": {},
+          "fingerprint": "2026-12-26T12:05:33.398163+00:00:18:554:515",
+          "captured_at": "2026-12-26T12:05:33.398163+00:00",
+          "gameweek": 18,
+          "adds": [
+            {
+              "player_id": 554,
+              "player": "Tzolis",
+              "position": "MID",
+              "roster_score": 69.2
+            }
+          ],
+          "drops": [
+            {
+              "player_id": 515,
+              "player": "Maddison",
+              "position": "MID",
+              "roster_score": 57.7
+            }
+          ],
+          "value_delta": 11.5,
+          "outcome": {
+            "status": "pending",
+            "observed_gameweeks": 0,
+            "target_gameweeks": 4,
+            "points_gain": null,
+            "incoming_started_points": null,
+            "incoming_starts": 0,
+            "excess_points_per_player_week": null
+          }
         }
       ],
       "lineups": {
@@ -10713,6 +10753,94 @@
       "to_team": "Free pool",
       "captured_at": "2026-12-26T10:46:52.431355+00:00",
       "gameweek": 17,
+      "source": "ownership snapshot"
+    },
+    {
+      "type": "status_change",
+      "player_id": 5,
+      "player": "J.Timber",
+      "club": "ARS",
+      "from_team": "Free pool",
+      "to_team": "Free pool",
+      "captured_at": "2026-12-26T12:05:33.398163+00:00",
+      "gameweek": 18,
+      "source": "ownership snapshot"
+    },
+    {
+      "type": "status_change",
+      "player_id": 316,
+      "player": "Emersonn",
+      "club": "IPS",
+      "from_team": "Free pool",
+      "to_team": "Free pool",
+      "captured_at": "2026-12-26T12:05:33.398163+00:00",
+      "gameweek": 18,
+      "source": "ownership snapshot"
+    },
+    {
+      "type": "status_change",
+      "player_id": 338,
+      "player": "Ampadu",
+      "club": "LEE",
+      "from_team": "Free pool",
+      "to_team": "Free pool",
+      "captured_at": "2026-12-26T12:05:33.398163+00:00",
+      "gameweek": 18,
+      "source": "ownership snapshot"
+    },
+    {
+      "type": "status_change",
+      "player_id": 397,
+      "player": "Semenyo",
+      "club": "MCI",
+      "from_team": "Free pool",
+      "to_team": "Free pool",
+      "captured_at": "2026-12-26T12:05:33.398163+00:00",
+      "gameweek": 18,
+      "source": "ownership snapshot"
+    },
+    {
+      "type": "status_change",
+      "player_id": 502,
+      "player": "Robertson",
+      "club": "TOT",
+      "from_team": "Free pool",
+      "to_team": "Free pool",
+      "captured_at": "2026-12-26T12:05:33.398163+00:00",
+      "gameweek": 18,
+      "source": "ownership snapshot"
+    },
+    {
+      "type": "drop",
+      "player_id": 515,
+      "player": "Maddison",
+      "club": "TOT",
+      "from_team": "Weapon X",
+      "to_team": "Free pool",
+      "captured_at": "2026-12-26T12:05:33.398163+00:00",
+      "gameweek": 18,
+      "source": "ownership snapshot"
+    },
+    {
+      "type": "status_change",
+      "player_id": 533,
+      "player": "Mukiele",
+      "club": "SUN",
+      "from_team": "Free pool",
+      "to_team": "Free pool",
+      "captured_at": "2026-12-26T12:05:33.398163+00:00",
+      "gameweek": 18,
+      "source": "ownership snapshot"
+    },
+    {
+      "type": "add",
+      "player_id": 554,
+      "player": "Tzolis",
+      "club": "ARS",
+      "from_team": "Free pool",
+      "to_team": "Weapon X",
+      "captured_at": "2026-12-26T12:05:33.398163+00:00",
+      "gameweek": 18,
       "source": "ownership snapshot"
     }
   ]
