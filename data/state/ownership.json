@@ -637,19 +637,6 @@
     "news_added": null
   },
   {
-    "player_id": 45,
-    "player": "McGinn",
-    "club": "AVL",
-    "team_id": 2,
-    "position": "MID",
-    "status": "a",
-    "owner_raw": null,
-    "owner_entry_id": null,
-    "chance_next_round": null,
-    "news": "",
-    "news_added": null
-  },
-  {
     "player_id": 21,
     "player": "Nørgaard",
     "club": "EVE",
@@ -7709,6 +7696,19 @@
     "news_added": "2026-10-19T22:30:08.861525Z"
   },
   {
+    "player_id": 338,
+    "player": "Ampadu",
+    "club": "LEE",
+    "team_id": 13,
+    "position": "MID",
+    "status": "l",
+    "owner_raw": null,
+    "owner_entry_id": null,
+    "chance_next_round": 0,
+    "news": "Suspended until 29 Dec",
+    "news_added": "2026-12-19T17:00:06.985867Z"
+  },
+  {
     "player_id": 397,
     "player": "Semenyo",
     "club": "MCI",
@@ -7792,6 +7792,19 @@
     "club": "LIV",
     "team_id": 14,
     "position": "GKP",
+    "status": "o",
+    "owner_raw": 334397,
+    "owner_entry_id": 334397,
+    "chance_next_round": null,
+    "news": "",
+    "news_added": null
+  },
+  {
+    "player_id": 45,
+    "player": "McGinn",
+    "club": "AVL",
+    "team_id": 2,
+    "position": "MID",
     "status": "o",
     "owner_raw": 334397,
     "owner_entry_id": 334397,
@@ -7928,19 +7941,6 @@
     "chance_next_round": 100,
     "news": "",
     "news_added": "2026-09-20T19:30:08.247780Z"
-  },
-  {
-    "player_id": 338,
-    "player": "Ampadu",
-    "club": "LEE",
-    "team_id": 13,
-    "position": "MID",
-    "status": "o",
-    "owner_raw": 334397,
-    "owner_entry_id": 334397,
-    "chance_next_round": 0,
-    "news": "Suspended until 29 Dec",
-    "news_added": "2026-12-19T17:00:06.985867Z"
   },
   {
     "player_id": 31,

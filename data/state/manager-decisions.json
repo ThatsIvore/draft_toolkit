@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25T23:32:02.292713+00:00",
+  "updated_at": "2026-12-26T00:05:29.131837+00:00",
   "managers": {
     "307364": {
       "transactions": [
@@ -1912,14 +1912,15 @@
           ],
           "value_delta": 20.2,
           "outcome": {
-            "status": "pending",
+            "status": "stopped",
             "observed_gameweeks": 3,
             "target_gameweeks": 4,
             "points_gain": 9.0,
             "incoming_started_points": 12.0,
             "incoming_starts": 6,
             "excess_points_per_player_week": 0.8
-          }
+          },
+          "ended_gameweek": 17
         },
         {
           "evaluation_version": 1,
@@ -1974,6 +1975,46 @@
             "incoming_started_points": 4.0,
             "incoming_starts": 2,
             "excess_points_per_player_week": 0.65
+          }
+        },
+        {
+          "evaluation_version": 1,
+          "eligible": true,
+          "expected_gains": {
+            "17": 3.9,
+            "18": 0.0,
+            "19": 0.3,
+            "20": 0.6
+          },
+          "observations": {},
+          "fingerprint": "2026-12-26T00:05:29.131837+00:00:17:45:338",
+          "captured_at": "2026-12-26T00:05:29.131837+00:00",
+          "gameweek": 17,
+          "adds": [
+            {
+              "player_id": 45,
+              "player": "McGinn",
+              "position": "MID",
+              "roster_score": 75.5
+            }
+          ],
+          "drops": [
+            {
+              "player_id": 338,
+              "player": "Ampadu",
+              "position": "MID",
+              "roster_score": 35.2
+            }
+          ],
+          "value_delta": 40.3,
+          "outcome": {
+            "status": "pending",
+            "observed_gameweeks": 0,
+            "target_gameweeks": 4,
+            "points_gain": null,
+            "incoming_started_points": null,
+            "incoming_starts": 0,
+            "excess_points_per_player_week": null
           }
         }
       ],
@@ -10586,6 +10627,28 @@
       "from_team": "Weapon X",
       "to_team": "Free pool",
       "captured_at": "2026-12-25T23:32:02.292713+00:00",
+      "gameweek": 17,
+      "source": "ownership snapshot"
+    },
+    {
+      "type": "add",
+      "player_id": 45,
+      "player": "McGinn",
+      "club": "AVL",
+      "from_team": "Free pool",
+      "to_team": "My own Wirtz enemy",
+      "captured_at": "2026-12-26T00:05:29.131837+00:00",
+      "gameweek": 17,
+      "source": "ownership snapshot"
+    },
+    {
+      "type": "drop",
+      "player_id": 338,
+      "player": "Ampadu",
+      "club": "LEE",
+      "from_team": "My own Wirtz enemy",
+      "to_team": "Free pool",
+      "captured_at": "2026-12-26T00:05:29.131837+00:00",
       "gameweek": 17,
       "source": "ownership snapshot"
     }

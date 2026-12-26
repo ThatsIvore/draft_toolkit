@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-25T23:32:02.292713+00:00",
+  "generated_at": "2026-12-26T00:05:29.131837+00:00",
   "league_id": "58312",
   "league_name": "SD13 Þeir síðustu urðu fyrstir",
   "current_gameweek": 16,
   "planning_horizon": 4,
   "summary": {
     "my_squad_count": 15,
-    "available_count": 490,
-    "locked_count": 4,
+    "available_count": 489,
+    "locked_count": 5,
     "tracked_players": 686,
     "ownership_changes": 2,
     "injured_or_doubtful_count": 109
@@ -13051,225 +13051,6 @@
           "Expected minutes are below 65.",
           "Kelleher is due back in GW18; a short absence does not justify a drop."
         ]
-      }
-    },
-    {
-      "player_id": 45,
-      "player": "McGinn",
-      "club": "AVL",
-      "team_id": 2,
-      "team_code": 7,
-      "position": "MID",
-      "status": "a",
-      "chance_next_round": null,
-      "news": "",
-      "news_added": null,
-      "event_points": 2,
-      "total_points": 58,
-      "minutes": 1241,
-      "starts": 14,
-      "goals_scored": 2,
-      "assists": 5,
-      "clean_sheets": 4,
-      "bonus": 5,
-      "expected_goal_involvements": "5.93",
-      "form": "2.6",
-      "points_per_game": "3.6",
-      "expected_points_next": null,
-      "fixtures": [
-        {
-          "gameweek": 17,
-          "matches": [
-            {
-              "opponent_id": 13,
-              "opponent": "LEE",
-              "venue": "H",
-              "difficulty": 3,
-              "kickoff_time": "2026-12-26T12:30:00Z",
-              "started": false,
-              "finished": false
-            }
-          ]
-        },
-        {
-          "gameweek": 18,
-          "matches": [
-            {
-              "opponent_id": 14,
-              "opponent": "LIV",
-              "venue": "H",
-              "difficulty": 4,
-              "kickoff_time": "2026-12-30T20:15:00Z",
-              "started": false,
-              "finished": false
-            }
-          ]
-        },
-        {
-          "gameweek": 19,
-          "matches": [
-            {
-              "opponent_id": 3,
-              "opponent": "BOU",
-              "venue": "A",
-              "difficulty": 3,
-              "kickoff_time": "2027-01-02T17:30:00Z",
-              "started": false,
-              "finished": false
-            }
-          ]
-        },
-        {
-          "gameweek": 20,
-          "matches": [
-            {
-              "opponent_id": 9,
-              "opponent": "EVE",
-              "venue": "A",
-              "difficulty": 3,
-              "kickoff_time": "2027-01-05T19:30:00Z",
-              "started": false,
-              "finished": false
-            }
-          ]
-        }
-      ],
-      "intelligence": {
-        "model": "v0.6.2",
-        "baseline_score": 65.6,
-        "fixture_score": 54.6,
-        "future_fixture_score": 52.0,
-        "availability_score": 100.0,
-        "post_return_fixture_score": null,
-        "stash_fixture_score": 52.0,
-        "start_probability": 93.0,
-        "expected_minutes": 82.8,
-        "usage_score": 92.5,
-        "sample_confidence": 74.5,
-        "role_evidence": "HIGH",
-        "floor_score": 82.9,
-        "upside_score": 70.1,
-        "points_per_90": 4.23,
-        "attack_returns_per_90": 0.46,
-        "historical_prior_active": true,
-        "recent_match_evidence": {
-          "version": "v1",
-          "status": "available",
-          "score": 70.2,
-          "grade": "B",
-          "adjustment": 2.02,
-          "confidence": 100.0,
-          "completed_gameweeks": 4,
-          "appearances": 4,
-          "minutes": 344,
-          "starts": 4,
-          "gameweeks": [
-            {
-              "gameweek": 16,
-              "minutes": 87,
-              "starts": 1,
-              "points": 2,
-              "bonus": 0,
-              "bps": 5,
-              "xg": 0.08,
-              "xa": 0.02,
-              "xgi": 0.1,
-              "defensive_contribution": 6,
-              "played": true,
-              "grade_score": 51.4,
-              "grade": "C"
-            },
-            {
-              "gameweek": 15,
-              "minutes": 90,
-              "starts": 1,
-              "points": 6,
-              "bonus": 0,
-              "bps": 36,
-              "xg": 0.01,
-              "xa": 0.75,
-              "xgi": 0.76,
-              "defensive_contribution": 9,
-              "played": true,
-              "grade_score": 88.5,
-              "grade": "A"
-            },
-            {
-              "gameweek": 14,
-              "minutes": 77,
-              "starts": 1,
-              "points": 2,
-              "bonus": 0,
-              "bps": 18,
-              "xg": 0.03,
-              "xa": 0.16,
-              "xgi": 0.19,
-              "defensive_contribution": 10,
-              "played": true,
-              "grade_score": 66.2,
-              "grade": "B"
-            },
-            {
-              "gameweek": 13,
-              "minutes": 90,
-              "starts": 1,
-              "points": 2,
-              "bonus": 0,
-              "bps": 14,
-              "xg": 0.0,
-              "xa": 0.12,
-              "xgi": 0.12,
-              "defensive_contribution": 7,
-              "played": true,
-              "grade_score": 58.3,
-              "grade": "C"
-            }
-          ]
-        },
-        "return_projection": null,
-        "injury_return_signal": "fit",
-        "expected_return": null,
-        "expected_return_gameweek": null,
-        "health_trend": "stable",
-        "roster_score": 75.5,
-        "stash_score": 68.4,
-        "recommendation": "WATCH",
-        "recommendation_reason": "Interesting value, but not yet a clear claim signal.",
-        "external_ratings": []
-      },
-      "replacement": {
-        "model": "v0.6.0",
-        "drop_player_id": 12,
-        "drop_player": "Saka",
-        "drop_club": "ARS",
-        "position": "MID",
-        "roster_delta": 26.8,
-        "immediate_delta": 50.7,
-        "future_delta": 7.2,
-        "floor_delta": 35.2,
-        "upside_delta": -1.6,
-        "combined_delta": 27.7,
-        "confidence": "HIGH",
-        "preseason_guardrail": false,
-        "true_stash_candidate": false,
-        "action": "CONSIDER",
-        "comparison_action": "SWAP NOW",
-        "policy_revision": "20261225.1",
-        "reason": "Production baseline 65.6 versus 81.4: more than 5 points lower. Saka is due back in GW18; a short absence does not justify a drop.",
-        "priority_checks_failed": [
-          "Production baseline 65.6 versus 81.4: more than 5 points lower.",
-          "Saka is due back in GW18; a short absence does not justify a drop."
-        ],
-        "projected_points_gain": {
-          "gameweeks": [
-            17,
-            18,
-            19,
-            20
-          ],
-          "next": -0.7,
-          "window": -0.4
-        }
       }
     },
     {
@@ -109369,6 +109150,225 @@
       "locked": true
     },
     {
+      "player_id": 338,
+      "player": "Ampadu",
+      "club": "LEE",
+      "team_id": 13,
+      "team_code": 2,
+      "position": "MID",
+      "status": "l",
+      "chance_next_round": 0,
+      "news": "Suspended until 29 Dec",
+      "news_added": "2026-12-19T17:00:06.985867Z",
+      "event_points": 2,
+      "total_points": 57,
+      "minutes": 1440,
+      "starts": 16,
+      "goals_scored": 0,
+      "assists": 3,
+      "clean_sheets": 7,
+      "bonus": 0,
+      "expected_goal_involvements": "1.82",
+      "form": "3.8",
+      "points_per_game": "3.6",
+      "expected_points_next": null,
+      "fixtures": [
+        {
+          "gameweek": 17,
+          "matches": [
+            {
+              "opponent_id": 2,
+              "opponent": "AVL",
+              "venue": "A",
+              "difficulty": 3,
+              "kickoff_time": "2026-12-26T12:30:00Z",
+              "started": false,
+              "finished": false
+            }
+          ]
+        },
+        {
+          "gameweek": 18,
+          "matches": [
+            {
+              "opponent_id": 11,
+              "opponent": "HUL",
+              "venue": "A",
+              "difficulty": 3,
+              "kickoff_time": "2026-12-29T19:30:00Z",
+              "started": false,
+              "finished": false
+            }
+          ]
+        },
+        {
+          "gameweek": 19,
+          "matches": [
+            {
+              "opponent_id": 9,
+              "opponent": "EVE",
+              "venue": "H",
+              "difficulty": 3,
+              "kickoff_time": "2027-01-01T20:00:00Z",
+              "started": false,
+              "finished": false
+            }
+          ]
+        },
+        {
+          "gameweek": 20,
+          "matches": [
+            {
+              "opponent_id": 15,
+              "opponent": "MCI",
+              "venue": "H",
+              "difficulty": 4,
+              "kickoff_time": "2027-01-06T20:15:00Z",
+              "started": false,
+              "finished": false
+            }
+          ]
+        }
+      ],
+      "intelligence": {
+        "model": "v0.6.2",
+        "baseline_score": 56.9,
+        "fixture_score": 56.4,
+        "future_fixture_score": 54.6,
+        "availability_score": 0.0,
+        "post_return_fixture_score": 54.6,
+        "stash_fixture_score": 54.6,
+        "start_probability": 0.0,
+        "expected_minutes": 0.0,
+        "usage_score": 0.0,
+        "sample_confidence": 83.0,
+        "role_evidence": "HIGH",
+        "floor_score": 35.7,
+        "upside_score": 43.5,
+        "points_per_90": 3.61,
+        "attack_returns_per_90": 0.16,
+        "historical_prior_active": true,
+        "recent_match_evidence": {
+          "version": "v1",
+          "status": "available",
+          "score": 71.3,
+          "grade": "B",
+          "adjustment": 2.13,
+          "confidence": 100.0,
+          "completed_gameweeks": 4,
+          "appearances": 4,
+          "minutes": 360,
+          "starts": 4,
+          "gameweeks": [
+            {
+              "gameweek": 16,
+              "minutes": 90,
+              "starts": 1,
+              "points": 2,
+              "bonus": 0,
+              "bps": 13,
+              "xg": 0.02,
+              "xa": 0.22,
+              "xgi": 0.24,
+              "defensive_contribution": 7,
+              "played": true,
+              "grade_score": 60.3,
+              "grade": "B"
+            },
+            {
+              "gameweek": 15,
+              "minutes": 90,
+              "starts": 1,
+              "points": 5,
+              "bonus": 0,
+              "bps": 14,
+              "xg": 0.0,
+              "xa": 0.11,
+              "xgi": 0.11,
+              "defensive_contribution": 13,
+              "played": true,
+              "grade_score": 74.3,
+              "grade": "B"
+            },
+            {
+              "gameweek": 14,
+              "minutes": 90,
+              "starts": 1,
+              "points": 2,
+              "bonus": 0,
+              "bps": 16,
+              "xg": 0.0,
+              "xa": 0.05,
+              "xgi": 0.05,
+              "defensive_contribution": 8,
+              "played": true,
+              "grade_score": 61.2,
+              "grade": "B"
+            },
+            {
+              "gameweek": 13,
+              "minutes": 90,
+              "starts": 1,
+              "points": 4,
+              "bonus": 0,
+              "bps": 11,
+              "xg": 0.04,
+              "xa": 0.03,
+              "xgi": 0.07,
+              "defensive_contribution": 18,
+              "played": true,
+              "grade_score": 72.6,
+              "grade": "B"
+            }
+          ]
+        },
+        "return_projection": {
+          "gameweek": 18,
+          "availability": 100.0,
+          "fit_minutes": 89.7
+        },
+        "injury_return_signal": "out",
+        "expected_return": "2026-12-29",
+        "expected_return_gameweek": 18,
+        "health_trend": "stable",
+        "roster_score": 35.2,
+        "stash_score": 42.2,
+        "recommendation": "PASS",
+        "recommendation_reason": "Current value does not justify using a roster spot.",
+        "external_ratings": []
+      },
+      "replacement": {
+        "model": "v0.6.0",
+        "drop_player_id": 12,
+        "drop_player": "Saka",
+        "drop_club": "ARS",
+        "position": "MID",
+        "roster_delta": -13.5,
+        "immediate_delta": -8.0,
+        "future_delta": -19.0,
+        "floor_delta": -12.0,
+        "upside_delta": -28.2,
+        "combined_delta": -14.4,
+        "confidence": "HIGH",
+        "preseason_guardrail": false,
+        "true_stash_candidate": true,
+        "action": "HOLD / WATCH",
+        "comparison_action": "KEEP ROSTER",
+        "policy_revision": "20261225.1",
+        "reason": "Locked until after the GW17 deadline. Overall improvement is below the priority threshold of 20 heuristic points. The move reduces the projected floor. The move reduces four-Gameweek roster value. Production baseline 56.9 versus 81.4: more than 5 points lower. Incoming player is not fully available. Expected minutes are below 65. Saka is due back in GW18; a short absence does not justify a drop.",
+        "priority_checks_failed": [
+          "Overall improvement is below the priority threshold of 20 heuristic points.",
+          "The move reduces the projected floor.",
+          "The move reduces four-Gameweek roster value.",
+          "Production baseline 56.9 versus 81.4: more than 5 points lower.",
+          "Incoming player is not fully available.",
+          "Expected minutes are below 65.",
+          "Saka is due back in GW18; a short absence does not justify a drop."
+        ]
+      },
+      "locked": true
+    },
+    {
       "player_id": 397,
       "player": "Semenyo",
       "club": "MCI",
@@ -110024,6 +110024,28 @@
     }
   ],
   "league_activity": [
+    {
+      "type": "drop",
+      "player_id": 338,
+      "player": "Ampadu",
+      "club": "LEE",
+      "from_team": "My own Wirtz enemy",
+      "to_team": "Free pool",
+      "captured_at": "2026-12-26T00:05:29.131837+00:00",
+      "gameweek": 17,
+      "source": "ownership snapshot"
+    },
+    {
+      "type": "add",
+      "player_id": 45,
+      "player": "McGinn",
+      "club": "AVL",
+      "from_team": "Free pool",
+      "to_team": "My own Wirtz enemy",
+      "captured_at": "2026-12-26T00:05:29.131837+00:00",
+      "gameweek": 17,
+      "source": "ownership snapshot"
+    },
     {
       "type": "drop",
       "player_id": 502,
@@ -131651,6 +131673,195 @@
       }
     },
     {
+      "player_id": 338,
+      "player": "Ampadu",
+      "club": "LEE",
+      "team_id": 13,
+      "team_code": 2,
+      "position": "MID",
+      "status": "l",
+      "chance_next_round": 0,
+      "news": "Suspended until 29 Dec",
+      "news_added": "2026-12-19T17:00:06.985867Z",
+      "event_points": 2,
+      "total_points": 57,
+      "minutes": 1440,
+      "starts": 16,
+      "goals_scored": 0,
+      "assists": 3,
+      "clean_sheets": 7,
+      "bonus": 0,
+      "expected_goal_involvements": "1.82",
+      "form": "3.8",
+      "points_per_game": "3.6",
+      "expected_points_next": null,
+      "fixtures": [
+        {
+          "gameweek": 17,
+          "matches": [
+            {
+              "opponent_id": 2,
+              "opponent": "AVL",
+              "venue": "A",
+              "difficulty": 3,
+              "kickoff_time": "2026-12-26T12:30:00Z",
+              "started": false,
+              "finished": false
+            }
+          ]
+        },
+        {
+          "gameweek": 18,
+          "matches": [
+            {
+              "opponent_id": 11,
+              "opponent": "HUL",
+              "venue": "A",
+              "difficulty": 3,
+              "kickoff_time": "2026-12-29T19:30:00Z",
+              "started": false,
+              "finished": false
+            }
+          ]
+        },
+        {
+          "gameweek": 19,
+          "matches": [
+            {
+              "opponent_id": 9,
+              "opponent": "EVE",
+              "venue": "H",
+              "difficulty": 3,
+              "kickoff_time": "2027-01-01T20:00:00Z",
+              "started": false,
+              "finished": false
+            }
+          ]
+        },
+        {
+          "gameweek": 20,
+          "matches": [
+            {
+              "opponent_id": 15,
+              "opponent": "MCI",
+              "venue": "H",
+              "difficulty": 4,
+              "kickoff_time": "2027-01-06T20:15:00Z",
+              "started": false,
+              "finished": false
+            }
+          ]
+        }
+      ],
+      "intelligence": {
+        "model": "v0.6.2",
+        "baseline_score": 56.9,
+        "fixture_score": 56.4,
+        "future_fixture_score": 54.6,
+        "availability_score": 0.0,
+        "post_return_fixture_score": 54.6,
+        "stash_fixture_score": 54.6,
+        "start_probability": 0.0,
+        "expected_minutes": 0.0,
+        "usage_score": 0.0,
+        "sample_confidence": 83.0,
+        "role_evidence": "HIGH",
+        "floor_score": 35.7,
+        "upside_score": 43.5,
+        "points_per_90": 3.61,
+        "attack_returns_per_90": 0.16,
+        "historical_prior_active": true,
+        "recent_match_evidence": {
+          "version": "v1",
+          "status": "available",
+          "score": 71.3,
+          "grade": "B",
+          "adjustment": 2.13,
+          "confidence": 100.0,
+          "completed_gameweeks": 4,
+          "appearances": 4,
+          "minutes": 360,
+          "starts": 4,
+          "gameweeks": [
+            {
+              "gameweek": 16,
+              "minutes": 90,
+              "starts": 1,
+              "points": 2,
+              "bonus": 0,
+              "bps": 13,
+              "xg": 0.02,
+              "xa": 0.22,
+              "xgi": 0.24,
+              "defensive_contribution": 7,
+              "played": true,
+              "grade_score": 60.3,
+              "grade": "B"
+            },
+            {
+              "gameweek": 15,
+              "minutes": 90,
+              "starts": 1,
+              "points": 5,
+              "bonus": 0,
+              "bps": 14,
+              "xg": 0.0,
+              "xa": 0.11,
+              "xgi": 0.11,
+              "defensive_contribution": 13,
+              "played": true,
+              "grade_score": 74.3,
+              "grade": "B"
+            },
+            {
+              "gameweek": 14,
+              "minutes": 90,
+              "starts": 1,
+              "points": 2,
+              "bonus": 0,
+              "bps": 16,
+              "xg": 0.0,
+              "xa": 0.05,
+              "xgi": 0.05,
+              "defensive_contribution": 8,
+              "played": true,
+              "grade_score": 61.2,
+              "grade": "B"
+            },
+            {
+              "gameweek": 13,
+              "minutes": 90,
+              "starts": 1,
+              "points": 4,
+              "bonus": 0,
+              "bps": 11,
+              "xg": 0.04,
+              "xa": 0.03,
+              "xgi": 0.07,
+              "defensive_contribution": 18,
+              "played": true,
+              "grade_score": 72.6,
+              "grade": "B"
+            }
+          ]
+        },
+        "return_projection": {
+          "gameweek": 18,
+          "availability": 100.0,
+          "fit_minutes": 89.7
+        },
+        "injury_return_signal": "out",
+        "expected_return": "2026-12-29",
+        "expected_return_gameweek": 18,
+        "health_trend": "stable",
+        "roster_score": 35.2,
+        "stash_score": 42.2,
+        "recommendation": "PASS",
+        "recommendation_reason": "Current value does not justify using a roster spot.",
+        "external_ratings": []
+      }
+    },
+    {
       "player_id": 356,
       "player": "Virgil",
       "club": "LIV",
@@ -132015,195 +132226,6 @@
         "health_trend": "stable",
         "roster_score": 38.6,
         "stash_score": 43.1,
-        "recommendation": "WATCH",
-        "recommendation_reason": "Owned by another manager; monitor for a future drop or status change.",
-        "external_ratings": []
-      }
-    },
-    {
-      "player_id": 338,
-      "player": "Ampadu",
-      "club": "LEE",
-      "team_id": 13,
-      "team_code": 2,
-      "position": "MID",
-      "status": "o",
-      "chance_next_round": 0,
-      "news": "Suspended until 29 Dec",
-      "news_added": "2026-12-19T17:00:06.985867Z",
-      "event_points": 2,
-      "total_points": 57,
-      "minutes": 1440,
-      "starts": 16,
-      "goals_scored": 0,
-      "assists": 3,
-      "clean_sheets": 7,
-      "bonus": 0,
-      "expected_goal_involvements": "1.82",
-      "form": "3.8",
-      "points_per_game": "3.6",
-      "expected_points_next": null,
-      "fixtures": [
-        {
-          "gameweek": 17,
-          "matches": [
-            {
-              "opponent_id": 2,
-              "opponent": "AVL",
-              "venue": "A",
-              "difficulty": 3,
-              "kickoff_time": "2026-12-26T12:30:00Z",
-              "started": false,
-              "finished": false
-            }
-          ]
-        },
-        {
-          "gameweek": 18,
-          "matches": [
-            {
-              "opponent_id": 11,
-              "opponent": "HUL",
-              "venue": "A",
-              "difficulty": 3,
-              "kickoff_time": "2026-12-29T19:30:00Z",
-              "started": false,
-              "finished": false
-            }
-          ]
-        },
-        {
-          "gameweek": 19,
-          "matches": [
-            {
-              "opponent_id": 9,
-              "opponent": "EVE",
-              "venue": "H",
-              "difficulty": 3,
-              "kickoff_time": "2027-01-01T20:00:00Z",
-              "started": false,
-              "finished": false
-            }
-          ]
-        },
-        {
-          "gameweek": 20,
-          "matches": [
-            {
-              "opponent_id": 15,
-              "opponent": "MCI",
-              "venue": "H",
-              "difficulty": 4,
-              "kickoff_time": "2027-01-06T20:15:00Z",
-              "started": false,
-              "finished": false
-            }
-          ]
-        }
-      ],
-      "intelligence": {
-        "model": "v0.6.2",
-        "baseline_score": 56.9,
-        "fixture_score": 56.4,
-        "future_fixture_score": 54.6,
-        "availability_score": 0.0,
-        "post_return_fixture_score": 54.6,
-        "stash_fixture_score": 54.6,
-        "start_probability": 0.0,
-        "expected_minutes": 0.0,
-        "usage_score": 0.0,
-        "sample_confidence": 83.0,
-        "role_evidence": "HIGH",
-        "floor_score": 35.7,
-        "upside_score": 43.5,
-        "points_per_90": 3.61,
-        "attack_returns_per_90": 0.16,
-        "historical_prior_active": true,
-        "recent_match_evidence": {
-          "version": "v1",
-          "status": "available",
-          "score": 71.3,
-          "grade": "B",
-          "adjustment": 2.13,
-          "confidence": 100.0,
-          "completed_gameweeks": 4,
-          "appearances": 4,
-          "minutes": 360,
-          "starts": 4,
-          "gameweeks": [
-            {
-              "gameweek": 16,
-              "minutes": 90,
-              "starts": 1,
-              "points": 2,
-              "bonus": 0,
-              "bps": 13,
-              "xg": 0.02,
-              "xa": 0.22,
-              "xgi": 0.24,
-              "defensive_contribution": 7,
-              "played": true,
-              "grade_score": 60.3,
-              "grade": "B"
-            },
-            {
-              "gameweek": 15,
-              "minutes": 90,
-              "starts": 1,
-              "points": 5,
-              "bonus": 0,
-              "bps": 14,
-              "xg": 0.0,
-              "xa": 0.11,
-              "xgi": 0.11,
-              "defensive_contribution": 13,
-              "played": true,
-              "grade_score": 74.3,
-              "grade": "B"
-            },
-            {
-              "gameweek": 14,
-              "minutes": 90,
-              "starts": 1,
-              "points": 2,
-              "bonus": 0,
-              "bps": 16,
-              "xg": 0.0,
-              "xa": 0.05,
-              "xgi": 0.05,
-              "defensive_contribution": 8,
-              "played": true,
-              "grade_score": 61.2,
-              "grade": "B"
-            },
-            {
-              "gameweek": 13,
-              "minutes": 90,
-              "starts": 1,
-              "points": 4,
-              "bonus": 0,
-              "bps": 11,
-              "xg": 0.04,
-              "xa": 0.03,
-              "xgi": 0.07,
-              "defensive_contribution": 18,
-              "played": true,
-              "grade_score": 72.6,
-              "grade": "B"
-            }
-          ]
-        },
-        "return_projection": {
-          "gameweek": 18,
-          "availability": 100.0,
-          "fit_minutes": 89.7
-        },
-        "injury_return_signal": "out",
-        "expected_return": "2026-12-29",
-        "expected_return_gameweek": 18,
-        "health_trend": "stable",
-        "roster_score": 35.2,
-        "stash_score": 42.2,
         "recommendation": "WATCH",
         "recommendation_reason": "Owned by another manager; monitor for a future drop or status change.",
         "external_ratings": []
@@ -134959,11 +134981,32 @@
     }
   },
   "league_activity_summary": {
-    "retained": 303,
+    "retained": 305,
     "new_this_collection": 2,
     "limit": 500
   },
   "transfer_reviews": [
+    {
+      "team_name": "My own Wirtz enemy",
+      "captured_at": "2026-12-26T00:05:29.131837+00:00",
+      "gameweek": 17,
+      "adds": [
+        "McGinn"
+      ],
+      "drops": [
+        "Ampadu"
+      ],
+      "decision_value": 40.3,
+      "outcome": {
+        "status": "pending",
+        "observed_gameweeks": 0,
+        "target_gameweeks": 4,
+        "points_gain": null,
+        "incoming_started_points": null,
+        "incoming_starts": 0,
+        "excess_points_per_player_week": null
+      }
+    },
     {
       "team_name": "Weapon X",
       "captured_at": "2026-12-25T23:32:02.292713+00:00",
@@ -135246,7 +135289,7 @@
       ],
       "decision_value": 20.2,
       "outcome": {
-        "status": "pending",
+        "status": "stopped",
         "observed_gameweeks": 3,
         "target_gameweeks": 4,
         "points_gain": 9.0,
@@ -159104,7 +159147,7 @@
       "17": {
         "baseline": {
           "model": "v0.3",
-          "captured_at": "2026-12-25T23:32:02.292713+00:00",
+          "captured_at": "2026-12-26T00:05:29.131837+00:00",
           "captured_phase": "SCHEDULED",
           "calibration_eligible": true,
           "exclusion_reason": null,
@@ -159213,7 +159256,7 @@
         },
         "challenger": {
           "model": "v0.3",
-          "captured_at": "2026-12-25T23:32:02.292713+00:00",
+          "captured_at": "2026-12-26T00:05:29.131837+00:00",
           "captured_phase": "SCHEDULED",
           "calibration_eligible": true,
           "exclusion_reason": null,
@@ -161306,6 +161349,25 @@
       {
         "kind": "opponent_drop",
         "priority": "watch",
+        "title": "Ampadu entered the free pool",
+        "detail": "A league roster released this player.",
+        "badge": "NEW FREE AGENT",
+        "player_id": 338,
+        "player": "Ampadu",
+        "club": "LEE",
+        "team_code": null,
+        "position": null,
+        "event_id": "733f5cbc62952690",
+        "stream": "free_pool:player:338",
+        "decision_gameweek": 17,
+        "first_seen": "2026-12-26T00:05:29.131837+00:00",
+        "last_seen": "2026-12-26T00:05:29.131837+00:00",
+        "occurrences": 1,
+        "status": "active"
+      },
+      {
+        "kind": "opponent_drop",
+        "priority": "watch",
         "title": "Robertson entered the free pool",
         "detail": "A league roster released this player.",
         "badge": "NEW FREE AGENT",
@@ -161430,25 +161492,6 @@
         "position": "FWD",
         "event_id": "c7aefe052ec94e7c",
         "stream": "waiver:player:491",
-        "decision_gameweek": 17,
-        "first_seen": "2026-12-25T13:49:46.982154+00:00",
-        "last_seen": "2026-12-25T13:49:46.982154+00:00",
-        "occurrences": 1,
-        "status": "active"
-      },
-      {
-        "kind": "waiver_change",
-        "priority": "watch",
-        "title": "Núñez: HOLD / WATCH → CONSIDER",
-        "detail": "Waiver recommendation changed since the previous collection. Best comparison: drop Saka. Combined delta +3.2.",
-        "badge": "WAIVER ↑",
-        "player_id": 309,
-        "player": "Núñez",
-        "club": "IPS",
-        "team_code": 40,
-        "position": "MID",
-        "event_id": "698e7dce36261ba7",
-        "stream": "waiver:player:309",
         "decision_gameweek": 17,
         "first_seen": "2026-12-25T13:49:46.982154+00:00",
         "last_seen": "2026-12-25T13:49:46.982154+00:00",
@@ -163765,8 +163808,8 @@
       }
     ],
     "new_item_ids": [
-      "3c5b70e8ee0ba0f8",
-      "f6d3122f1ece7cd5"
+      "733f5cbc62952690",
+      "7728c47e9406f24b"
     ],
     "changed_player_ids": [
       54,
@@ -163792,12 +163835,12 @@
       304,
       305,
       306,
-      309,
       315,
       316,
       328,
       331,
       335,
+      338,
       377,
       448,
       464,
