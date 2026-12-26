@@ -320,9 +320,9 @@
     "status": "a",
     "owner_raw": null,
     "owner_entry_id": null,
-    "chance_next_round": 100,
-    "news": "",
-    "news_added": "2026-11-29T15:30:06.231871Z"
+    "chance_next_round": 25,
+    "news": "Muscular injury - 25% chance of playing",
+    "news_added": "2026-12-26T20:30:06.863910Z"
   },
   {
     "player_id": 418,
@@ -580,9 +580,9 @@
     "status": "a",
     "owner_raw": null,
     "owner_entry_id": null,
-    "chance_next_round": 100,
-    "news": "",
-    "news_added": "2026-10-24T14:30:09.610430Z"
+    "chance_next_round": 0,
+    "news": "Ineligible to face parent club - Expected back 1 Jan",
+    "news_added": "2026-12-26T22:30:05.992933Z"
   },
   {
     "player_id": 508,
@@ -1919,8 +1919,8 @@
     "status": "a",
     "owner_raw": null,
     "owner_entry_id": null,
-    "chance_next_round": 0,
-    "news": "Suspended until 30 Dec",
+    "chance_next_round": 100,
+    "news": "",
     "news_added": "2026-12-19T15:30:06.535492Z"
   },
   {
@@ -5247,9 +5247,9 @@
     "status": "a",
     "owner_raw": null,
     "owner_entry_id": null,
-    "chance_next_round": 100,
-    "news": "",
-    "news_added": "2026-08-31T09:30:08.306145Z"
+    "chance_next_round": 75,
+    "news": "Unspecified injury - 75% chance of playing",
+    "news_added": "2026-12-26T20:30:06.695036Z"
   },
   {
     "player_id": 451,
@@ -7740,6 +7740,45 @@
     "club": "SUN",
     "team_id": 20,
     "position": "MID",
+    "status": "a",
+    "owner_raw": null,
+    "owner_entry_id": null,
+    "chance_next_round": null,
+    "news": "",
+    "news_added": null
+  },
+  {
+    "player_id": 687,
+    "player": "Mills",
+    "club": "LEE",
+    "team_id": 13,
+    "position": "MID",
+    "status": "a",
+    "owner_raw": null,
+    "owner_entry_id": null,
+    "chance_next_round": null,
+    "news": "",
+    "news_added": null
+  },
+  {
+    "player_id": 688,
+    "player": "Wright",
+    "club": "LIV",
+    "team_id": 14,
+    "position": "FWD",
+    "status": "a",
+    "owner_raw": null,
+    "owner_entry_id": null,
+    "chance_next_round": null,
+    "news": "",
+    "news_added": null
+  },
+  {
+    "player_id": 689,
+    "player": "Knightbridge",
+    "club": "TOT",
+    "team_id": 19,
+    "position": "GKP",
     "status": "a",
     "owner_raw": null,
     "owner_entry_id": null,
