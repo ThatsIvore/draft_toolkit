@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T10:00:43.403961+00:00",
+  "updated_at": "2026-12-26T10:46:52.431355+00:00",
   "managers": {
     "307364": {
       "transactions": [
@@ -3255,13 +3255,54 @@
           ],
           "value_delta": 17.7,
           "outcome": {
-            "status": "pending",
+            "status": "stopped",
             "observed_gameweeks": 2,
             "target_gameweeks": 4,
             "points_gain": 5.0,
             "incoming_started_points": 10.0,
             "incoming_starts": 2,
             "excess_points_per_player_week": 0.1
+          },
+          "ended_gameweek": 17
+        },
+        {
+          "evaluation_version": 1,
+          "eligible": true,
+          "expected_gains": {
+            "17": 0.0,
+            "18": -0.7,
+            "19": 0.0,
+            "20": 0.1
+          },
+          "observations": {},
+          "fingerprint": "2026-12-26T10:46:52.431355+00:00:17:113:533",
+          "captured_at": "2026-12-26T10:46:52.431355+00:00",
+          "gameweek": 17,
+          "adds": [
+            {
+              "player_id": 113,
+              "player": "F.Kadıoğlu",
+              "position": "DEF",
+              "roster_score": 86.1
+            }
+          ],
+          "drops": [
+            {
+              "player_id": 533,
+              "player": "Mukiele",
+              "position": "DEF",
+              "roster_score": 82.4
+            }
+          ],
+          "value_delta": 3.7,
+          "outcome": {
+            "status": "pending",
+            "observed_gameweeks": 0,
+            "target_gameweeks": 4,
+            "points_gain": null,
+            "incoming_started_points": null,
+            "incoming_starts": 0,
+            "excess_points_per_player_week": null
           }
         }
       ],
@@ -10649,6 +10690,28 @@
       "from_team": "My own Wirtz enemy",
       "to_team": "Free pool",
       "captured_at": "2026-12-26T00:05:29.131837+00:00",
+      "gameweek": 17,
+      "source": "ownership snapshot"
+    },
+    {
+      "type": "add",
+      "player_id": 113,
+      "player": "F.Kadıoğlu",
+      "club": "BHA",
+      "from_team": "Free pool",
+      "to_team": "FC FC",
+      "captured_at": "2026-12-26T10:46:52.431355+00:00",
+      "gameweek": 17,
+      "source": "ownership snapshot"
+    },
+    {
+      "type": "drop",
+      "player_id": 533,
+      "player": "Mukiele",
+      "club": "SUN",
+      "from_team": "FC FC",
+      "to_team": "Free pool",
+      "captured_at": "2026-12-26T10:46:52.431355+00:00",
       "gameweek": 17,
       "source": "ownership snapshot"
     }
