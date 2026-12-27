@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T00:05:45.086755+00:00",
+  "generated_at": "2026-12-27T04:05:26.250753+00:00",
   "league_id": "58312",
   "league_name": "SD13 Þeir síðustu urðu fyrstir",
   "current_gameweek": 17,
@@ -442,7 +442,7 @@
       "assists": 1,
       "clean_sheets": 5,
       "bonus": 2,
-      "expected_goal_involvements": "5.03",
+      "expected_goal_involvements": "5.06",
       "form": "1.7",
       "points_per_game": "2.4",
       "expected_points_next": null,
@@ -523,7 +523,7 @@
         "attack_returns_per_90": 0.32,
         "projection": {
           "model": "calibrated-v1-2025-2026",
-          "base": 3.955,
+          "base": 3.972,
           "home": 0.351,
           "difficulty": -0.416,
           "match_minutes": 82.06,
@@ -933,7 +933,7 @@
         "attack_returns_per_90": 0.6,
         "projection": {
           "model": "calibrated-v1-2025-2026",
-          "base": 4.063,
+          "base": 4.062,
           "home": 0.26,
           "difficulty": -0.551,
           "match_minutes": 82.06,
@@ -1329,7 +1329,7 @@
         "sample_confidence": 83.0,
         "role_evidence": "HIGH",
         "floor_score": 97.2,
-        "upside_score": 86.7,
+        "upside_score": 86.6,
         "points_per_90": 5.54,
         "attack_returns_per_90": 0.18,
         "projection": {
@@ -2149,12 +2149,12 @@
         "sample_confidence": 87.2,
         "role_evidence": "HIGH",
         "floor_score": 92.9,
-        "upside_score": 78.9,
+        "upside_score": 78.8,
         "points_per_90": 4.44,
         "attack_returns_per_90": 0.16,
         "projection": {
           "model": "calibrated-v1-2025-2026",
-          "base": 3.434,
+          "base": 3.43,
           "home": 0.422,
           "difficulty": -0.779,
           "match_minutes": 82.06,
@@ -2241,7 +2241,7 @@
         "expected_return_gameweek": null,
         "health_trend": "stable",
         "roster_score": 85.9,
-        "stash_score": 78.2,
+        "stash_score": 78.1,
         "recommendation": "HOLD",
         "recommendation_reason": "Strong medium-term value relative to the current pool.",
         "underlying_stats": {
@@ -2764,7 +2764,7 @@
         "sample_confidence": 85.0,
         "role_evidence": "HIGH",
         "floor_score": 95.7,
-        "upside_score": 85.8,
+        "upside_score": 85.7,
         "points_per_90": 6.31,
         "attack_returns_per_90": 0.17,
         "projection": {
@@ -2856,7 +2856,7 @@
         "expected_return_gameweek": null,
         "health_trend": "stable",
         "roster_score": 87.2,
-        "stash_score": 83.4,
+        "stash_score": 83.3,
         "recommendation": "HOLD",
         "recommendation_reason": "Strong medium-term value relative to the current pool.",
         "underlying_stats": {
@@ -3176,7 +3176,7 @@
         "sample_confidence": 74.5,
         "role_evidence": "HIGH",
         "floor_score": 80.3,
-        "upside_score": 72.7,
+        "upside_score": 72.6,
         "points_per_90": 4.36,
         "attack_returns_per_90": 0.11,
         "projection": {
@@ -3268,7 +3268,7 @@
         "expected_return_gameweek": null,
         "health_trend": "stable",
         "roster_score": 72.5,
-        "stash_score": 69.8,
+        "stash_score": 69.7,
         "recommendation": "WATCH",
         "recommendation_reason": "Interesting value, but not yet a clear claim signal.",
         "underlying_stats": {
@@ -3293,9 +3293,9 @@
         "position": "DEF",
         "roster_delta": 22.3,
         "immediate_delta": 31.9,
-        "future_delta": 20.9,
+        "future_delta": 20.8,
         "floor_delta": 30.1,
-        "upside_delta": 21.3,
+        "upside_delta": 21.2,
         "combined_delta": 25.5,
         "confidence": "HIGH",
         "preseason_guardrail": false,
@@ -4440,7 +4440,7 @@
             21
           ],
           "next": -0.1,
-          "window": -1.9
+          "window": -2.0
         }
       }
     },
@@ -4463,7 +4463,7 @@
       "assists": 0,
       "clean_sheets": 6,
       "bonus": 0,
-      "expected_goal_involvements": "1.73",
+      "expected_goal_involvements": "1.47",
       "form": "3.0",
       "points_per_game": "2.8",
       "expected_points_next": null,
@@ -4539,12 +4539,12 @@
         "sample_confidence": 82.8,
         "role_evidence": "HIGH",
         "floor_score": 76.9,
-        "upside_score": 61.5,
+        "upside_score": 61.0,
         "points_per_90": 3.33,
         "attack_returns_per_90": 0.05,
         "projection": {
           "model": "calibrated-v1-2025-2026",
-          "base": 2.762,
+          "base": 2.752,
           "home": 0.422,
           "difficulty": -0.779,
           "match_minutes": 82.06,
@@ -4631,7 +4631,7 @@
         "expected_return_gameweek": null,
         "health_trend": "stable",
         "roster_score": 73.6,
-        "stash_score": 65.0,
+        "stash_score": 64.9,
         "recommendation": "WATCH",
         "recommendation_reason": "Interesting value, but not yet a clear claim signal.",
         "underlying_stats": {
@@ -4656,9 +4656,9 @@
         "position": "DEF",
         "roster_delta": 23.4,
         "immediate_delta": 42.1,
-        "future_delta": 16.1,
+        "future_delta": 16.0,
         "floor_delta": 26.7,
-        "upside_delta": 10.1,
+        "upside_delta": 9.6,
         "combined_delta": 25.9,
         "confidence": "HIGH",
         "preseason_guardrail": false,
@@ -4678,7 +4678,7 @@
             21
           ],
           "next": 0.2,
-          "window": -0.5
+          "window": -0.6
         }
       }
     },
@@ -6382,12 +6382,12 @@
         "sample_confidence": 67.9,
         "role_evidence": "MEDIUM",
         "floor_score": 80.6,
-        "upside_score": 65.9,
+        "upside_score": 65.8,
         "points_per_90": 3.96,
         "attack_returns_per_90": 0.06,
         "projection": {
           "model": "calibrated-v1-2025-2026",
-          "base": 3.483,
+          "base": 3.477,
           "home": 0.422,
           "difficulty": -0.779,
           "match_minutes": 82.06,
@@ -6501,7 +6501,7 @@
         "immediate_delta": 45.6,
         "future_delta": 18.8,
         "floor_delta": 30.4,
-        "upside_delta": 14.5,
+        "upside_delta": 14.4,
         "combined_delta": 29.2,
         "confidence": "MEDIUM",
         "preseason_guardrail": false,
@@ -6522,7 +6522,7 @@
             21
           ],
           "next": 1.7,
-          "window": 1.6
+          "window": 1.5
         }
       }
     },
@@ -7294,7 +7294,7 @@
         "sample_confidence": 66.8,
         "role_evidence": "MEDIUM",
         "floor_score": 37.5,
-        "upside_score": 46.9,
+        "upside_score": 46.8,
         "points_per_90": 4.0,
         "attack_returns_per_90": 0.08,
         "projection": {
@@ -7386,7 +7386,7 @@
         "expected_return_gameweek": null,
         "health_trend": "stable",
         "roster_score": 37.8,
-        "stash_score": 39.8,
+        "stash_score": 39.7,
         "recommendation": "PASS",
         "recommendation_reason": "Current value does not justify using a roster spot."
       },
@@ -7398,9 +7398,9 @@
         "position": "DEF",
         "roster_delta": -12.4,
         "immediate_delta": -14.6,
-        "future_delta": -9.1,
+        "future_delta": -9.2,
         "floor_delta": -12.7,
-        "upside_delta": -4.5,
+        "upside_delta": -4.6,
         "combined_delta": -11.6,
         "confidence": "MEDIUM",
         "preseason_guardrail": false,
@@ -8669,7 +8669,7 @@
         "sample_confidence": 50.0,
         "role_evidence": "MEDIUM",
         "floor_score": 31.0,
-        "upside_score": 43.8,
+        "upside_score": 43.7,
         "points_per_90": 3.11,
         "attack_returns_per_90": 0.13,
         "projection": {
@@ -8788,7 +8788,7 @@
         "immediate_delta": -11.4,
         "future_delta": -17.5,
         "floor_delta": -19.2,
-        "upside_delta": -7.6,
+        "upside_delta": -7.7,
         "combined_delta": -15.3,
         "confidence": "MEDIUM",
         "preseason_guardrail": false,
@@ -8903,7 +8903,7 @@
         "sample_confidence": 74.2,
         "role_evidence": "HIGH",
         "floor_score": 64.8,
-        "upside_score": 59.5,
+        "upside_score": 59.4,
         "points_per_90": 2.24,
         "attack_returns_per_90": 0.14,
         "projection": {
@@ -9022,7 +9022,7 @@
         "immediate_delta": 35.4,
         "future_delta": 6.4,
         "floor_delta": 14.6,
-        "upside_delta": 8.1,
+        "upside_delta": 8.0,
         "combined_delta": 17.2,
         "confidence": "HIGH",
         "preseason_guardrail": false,
@@ -10056,7 +10056,7 @@
         "sample_confidence": 80.4,
         "role_evidence": "HIGH",
         "floor_score": 72.0,
-        "upside_score": 68.5,
+        "upside_score": 68.4,
         "points_per_90": 4.0,
         "attack_returns_per_90": 0.1,
         "projection": {
@@ -10175,7 +10175,7 @@
         "immediate_delta": 24.6,
         "future_delta": 15.3,
         "floor_delta": 21.8,
-        "upside_delta": 17.1,
+        "upside_delta": 17.0,
         "combined_delta": 18.9,
         "confidence": "HIGH",
         "preseason_guardrail": false,
@@ -10295,7 +10295,7 @@
         "sample_confidence": 68.0,
         "role_evidence": "MEDIUM",
         "floor_score": 70.1,
-        "upside_score": 61.2,
+        "upside_score": 61.1,
         "points_per_90": 2.79,
         "attack_returns_per_90": 0.15,
         "projection": {
@@ -10414,7 +10414,7 @@
         "immediate_delta": 41.3,
         "future_delta": 9.7,
         "floor_delta": 19.9,
-        "upside_delta": 9.8,
+        "upside_delta": 9.7,
         "combined_delta": 21.6,
         "confidence": "MEDIUM",
         "preseason_guardrail": false,
@@ -10435,7 +10435,7 @@
             21
           ],
           "next": 1.1,
-          "window": -0.2
+          "window": -0.3
         }
       }
     },
@@ -10988,7 +10988,7 @@
         "sample_confidence": 75.0,
         "role_evidence": "HIGH",
         "floor_score": 80.2,
-        "upside_score": 69.2,
+        "upside_score": 69.1,
         "points_per_90": 4.28,
         "attack_returns_per_90": 0.09,
         "projection": {
@@ -11107,7 +11107,7 @@
         "immediate_delta": 35.0,
         "future_delta": 19.1,
         "floor_delta": 30.0,
-        "upside_delta": 17.8,
+        "upside_delta": 17.7,
         "combined_delta": 26.0,
         "confidence": "HIGH",
         "preseason_guardrail": false,
@@ -12607,7 +12607,7 @@
         "attack_returns_per_90": 0.45,
         "projection": {
           "model": "calibrated-v1-2025-2026",
-          "base": 3.362,
+          "base": 3.36,
           "home": 0.26,
           "difficulty": -0.551,
           "match_minutes": 82.06,
@@ -13315,7 +13315,7 @@
         "attack_returns_per_90": 0.04,
         "projection": {
           "model": "calibrated-v1-2025-2026",
-          "base": 2.723,
+          "base": 2.711,
           "home": 0.422,
           "difficulty": -0.779,
           "match_minutes": 82.06,
@@ -14119,7 +14119,7 @@
             21
           ],
           "next": 0.0,
-          "window": -0.7
+          "window": -0.8
         }
       }
     },
@@ -14440,7 +14440,7 @@
         "sample_confidence": 63.6,
         "role_evidence": "MEDIUM",
         "floor_score": 75.0,
-        "upside_score": 60.2,
+        "upside_score": 60.1,
         "points_per_90": 3.28,
         "attack_returns_per_90": 0.07,
         "projection": {
@@ -14559,7 +14559,7 @@
         "immediate_delta": 42.0,
         "future_delta": 11.5,
         "floor_delta": 24.8,
-        "upside_delta": 8.8,
+        "upside_delta": 8.7,
         "combined_delta": 23.3,
         "confidence": "MEDIUM",
         "preseason_guardrail": false,
@@ -16703,7 +16703,7 @@
       "assists": 1,
       "clean_sheets": 4,
       "bonus": 1,
-      "expected_goal_involvements": "2.27",
+      "expected_goal_involvements": "2.26",
       "form": "0.7",
       "points_per_game": "1.9",
       "expected_points_next": null,
@@ -16784,7 +16784,7 @@
         "attack_returns_per_90": 0.24,
         "projection": {
           "model": "calibrated-v1-2025-2026",
-          "base": 3.562,
+          "base": 3.555,
           "home": 0.26,
           "difficulty": -0.551,
           "match_minutes": 82.06,
@@ -17244,7 +17244,7 @@
         "sample_confidence": 70.4,
         "role_evidence": "HIGH",
         "floor_score": 57.1,
-        "upside_score": 61.9,
+        "upside_score": 61.8,
         "points_per_90": 3.23,
         "attack_returns_per_90": 0.08,
         "projection": {
@@ -17350,7 +17350,7 @@
         "immediate_delta": 15.8,
         "future_delta": 5.5,
         "floor_delta": 6.9,
-        "upside_delta": 10.5,
+        "upside_delta": 10.4,
         "combined_delta": 9.0,
         "confidence": "MEDIUM",
         "preseason_guardrail": false,
@@ -17705,7 +17705,7 @@
         "sample_confidence": 70.2,
         "role_evidence": "HIGH",
         "floor_score": 75.3,
-        "upside_score": 73.9,
+        "upside_score": 73.8,
         "points_per_90": 4.16,
         "attack_returns_per_90": 0.16,
         "projection": {
@@ -17824,7 +17824,7 @@
         "immediate_delta": 30.3,
         "future_delta": 18.7,
         "floor_delta": 25.1,
-        "upside_delta": 22.5,
+        "upside_delta": 22.4,
         "combined_delta": 23.0,
         "confidence": "HIGH",
         "preseason_guardrail": false,
@@ -18322,7 +18322,7 @@
             21
           ],
           "next": 0.0,
-          "window": -2.1
+          "window": -2.2
         }
       }
     },
@@ -18421,7 +18421,7 @@
         "sample_confidence": 49.1,
         "role_evidence": "MEDIUM",
         "floor_score": 87.6,
-        "upside_score": 77.2,
+        "upside_score": 77.1,
         "points_per_90": 5.02,
         "attack_returns_per_90": 0.2,
         "projection": {
@@ -18540,7 +18540,7 @@
         "immediate_delta": 43.7,
         "future_delta": 22.1,
         "floor_delta": 37.4,
-        "upside_delta": 25.8,
+        "upside_delta": 25.7,
         "combined_delta": 32.0,
         "confidence": "MEDIUM",
         "preseason_guardrail": false,
@@ -18560,7 +18560,7 @@
             21
           ],
           "next": 0.8,
-          "window": 0.3
+          "window": 0.2
         }
       }
     },
@@ -19344,7 +19344,7 @@
         "sample_confidence": 68.0,
         "role_evidence": "MEDIUM",
         "floor_score": 74.8,
-        "upside_score": 63.1,
+        "upside_score": 63.0,
         "points_per_90": 3.23,
         "attack_returns_per_90": 0.09,
         "projection": {
@@ -19436,7 +19436,7 @@
         "expected_return_gameweek": null,
         "health_trend": "stable",
         "roster_score": 69.2,
-        "stash_score": 64.2,
+        "stash_score": 64.1,
         "recommendation": "WATCH",
         "recommendation_reason": "Interesting value, but not yet a clear claim signal.",
         "underlying_stats": {
@@ -19461,10 +19461,10 @@
         "position": "DEF",
         "roster_delta": 19.0,
         "immediate_delta": 41.0,
-        "future_delta": 15.3,
+        "future_delta": 15.2,
         "floor_delta": 24.6,
-        "upside_delta": 11.7,
-        "combined_delta": 24.0,
+        "upside_delta": 11.6,
+        "combined_delta": 23.9,
         "confidence": "MEDIUM",
         "preseason_guardrail": false,
         "true_stash_candidate": false,
@@ -19484,7 +19484,7 @@
             21
           ],
           "next": -0.2,
-          "window": -1.4
+          "window": -1.5
         }
       }
     },
@@ -20025,7 +20025,7 @@
         "sample_confidence": 31.5,
         "role_evidence": "LOW",
         "floor_score": 68.2,
-        "upside_score": 83.8,
+        "upside_score": 83.7,
         "points_per_90": 5.27,
         "attack_returns_per_90": 0.22,
         "projection": {
@@ -20144,7 +20144,7 @@
         "immediate_delta": 25.7,
         "future_delta": 20.7,
         "floor_delta": 18.0,
-        "upside_delta": 32.4,
+        "upside_delta": 32.3,
         "combined_delta": 21.5,
         "confidence": "LOW",
         "preseason_guardrail": false,
@@ -20270,7 +20270,7 @@
         "attack_returns_per_90": 0.05,
         "projection": {
           "model": "calibrated-v1-2025-2026",
-          "base": 3.049,
+          "base": 3.047,
           "home": 0.422,
           "difficulty": -0.779,
           "match_minutes": 82.06,
@@ -20652,17 +20652,17 @@
       "chance_next_round": 100,
       "news": "",
       "news_added": "2026-10-24T19:00:10.113555Z",
-      "event_points": 11,
-      "total_points": 56,
+      "event_points": 10,
+      "total_points": 55,
       "minutes": 638,
       "starts": 8,
       "goals_scored": 5,
       "assists": 0,
       "clean_sheets": 4,
-      "bonus": 10,
-      "expected_goal_involvements": "3.62",
-      "form": "6.7",
-      "points_per_game": "4.7",
+      "bonus": 9,
+      "expected_goal_involvements": "3.78",
+      "form": "6.5",
+      "points_per_game": "4.6",
       "expected_points_next": null,
       "fixtures": [
         {
@@ -20724,7 +20724,7 @@
       ],
       "intelligence": {
         "model": "v0.6.2",
-        "baseline_score": 45.8,
+        "baseline_score": 44.0,
         "fixture_score": 47.0,
         "future_fixture_score": 50.5,
         "availability_score": 100.0,
@@ -20735,13 +20735,13 @@
         "usage_score": 70.2,
         "sample_confidence": 19.9,
         "role_evidence": "LOW",
-        "floor_score": 67.3,
-        "upside_score": 66.2,
-        "points_per_90": 4.26,
-        "attack_returns_per_90": 0.43,
+        "floor_score": 66.1,
+        "upside_score": 65.3,
+        "points_per_90": 4.19,
+        "attack_returns_per_90": 0.44,
         "projection": {
           "model": "calibrated-v1-2025-2026",
-          "base": 4.241,
+          "base": 4.3,
           "home": 0.26,
           "difficulty": -0.551,
           "match_minutes": 82.06,
@@ -20827,8 +20827,8 @@
         "expected_return": null,
         "expected_return_gameweek": null,
         "health_trend": "stable",
-        "roster_score": 62.1,
-        "stash_score": 58.6,
+        "roster_score": 61.4,
+        "stash_score": 57.8,
         "recommendation": "PASS",
         "recommendation_reason": "Current value does not justify using a roster spot.",
         "underlying_stats": {
@@ -20851,24 +20851,24 @@
         "drop_player": "Saka",
         "drop_club": "ARS",
         "position": "MID",
-        "roster_delta": 14.1,
-        "immediate_delta": 38.1,
-        "future_delta": -1.9,
-        "floor_delta": 19.3,
-        "upside_delta": -5.2,
-        "combined_delta": 16.1,
+        "roster_delta": 13.4,
+        "immediate_delta": 37.8,
+        "future_delta": -2.7,
+        "floor_delta": 18.1,
+        "upside_delta": -6.1,
+        "combined_delta": 15.4,
         "confidence": "LOW",
         "preseason_guardrail": false,
         "true_stash_candidate": false,
         "action": "CONSIDER",
         "comparison_action": "CONSIDER",
         "policy_revision": "20261225.1",
-        "reason": "Overall improvement is below the priority threshold of 20 heuristic points. Comparison evidence is not HIGH. The move reduces four-Gameweek roster value. Production baseline 45.8 versus 82.2: more than 5 points lower. Expected minutes are below 65. Saka is due back in GW19; a short absence does not justify a drop.",
+        "reason": "Overall improvement is below the priority threshold of 20 heuristic points. Comparison evidence is not HIGH. The move reduces four-Gameweek roster value. Production baseline 44.0 versus 82.2: more than 5 points lower. Expected minutes are below 65. Saka is due back in GW19; a short absence does not justify a drop.",
         "priority_checks_failed": [
           "Overall improvement is below the priority threshold of 20 heuristic points.",
           "Comparison evidence is not HIGH.",
           "The move reduces four-Gameweek roster value.",
-          "Production baseline 45.8 versus 82.2: more than 5 points lower.",
+          "Production baseline 44.0 versus 82.2: more than 5 points lower.",
           "Expected minutes are below 65.",
           "Saka is due back in GW19; a short absence does not justify a drop."
         ],
@@ -20979,7 +20979,7 @@
         "sample_confidence": 60.7,
         "role_evidence": "MEDIUM",
         "floor_score": 54.1,
-        "upside_score": 61.5,
+        "upside_score": 61.4,
         "points_per_90": 2.63,
         "attack_returns_per_90": 0.15,
         "projection": {
@@ -21098,7 +21098,7 @@
         "immediate_delta": 18.3,
         "future_delta": 3.8,
         "floor_delta": 3.9,
-        "upside_delta": 10.1,
+        "upside_delta": 10.0,
         "combined_delta": 8.3,
         "confidence": "MEDIUM",
         "preseason_guardrail": false,
@@ -21670,7 +21670,7 @@
         "sample_confidence": 84.9,
         "role_evidence": "HIGH",
         "floor_score": 64.6,
-        "upside_score": 61.9,
+        "upside_score": 62.0,
         "points_per_90": 3.44,
         "attack_returns_per_90": 0.05,
         "projection": {
@@ -21789,7 +21789,7 @@
         "immediate_delta": 17.7,
         "future_delta": 10.7,
         "floor_delta": 14.4,
-        "upside_delta": 10.5,
+        "upside_delta": 10.6,
         "combined_delta": 12.9,
         "confidence": "HIGH",
         "preseason_guardrail": false,
@@ -22824,7 +22824,7 @@
       ],
       "intelligence": {
         "model": "v0.6.2",
-        "baseline_score": 41.4,
+        "baseline_score": 41.5,
         "fixture_score": 64.8,
         "future_fixture_score": 57.3,
         "availability_score": 100.0,
@@ -22841,7 +22841,7 @@
         "attack_returns_per_90": 0.2,
         "projection": {
           "model": "calibrated-v1-2025-2026",
-          "base": 3.076,
+          "base": 3.074,
           "home": 0.26,
           "difficulty": -0.551,
           "match_minutes": 82.06,
@@ -22963,11 +22963,11 @@
         "action": "CONSIDER",
         "comparison_action": "SWAP NOW",
         "policy_revision": "20261225.1",
-        "reason": "Overall improvement is below the priority threshold of 20 heuristic points. The move reduces four-Gameweek roster value. Production baseline 41.4 versus 82.2: more than 5 points lower. Expected minutes are below 65. Saka is due back in GW19; a short absence does not justify a drop.",
+        "reason": "Overall improvement is below the priority threshold of 20 heuristic points. The move reduces four-Gameweek roster value. Production baseline 41.5 versus 82.2: more than 5 points lower. Expected minutes are below 65. Saka is due back in GW19; a short absence does not justify a drop.",
         "priority_checks_failed": [
           "Overall improvement is below the priority threshold of 20 heuristic points.",
           "The move reduces four-Gameweek roster value.",
-          "Production baseline 41.4 versus 82.2: more than 5 points lower.",
+          "Production baseline 41.5 versus 82.2: more than 5 points lower.",
           "Expected minutes are below 65.",
           "Saka is due back in GW19; a short absence does not justify a drop."
         ],
@@ -23772,7 +23772,7 @@
         "sample_confidence": 77.7,
         "role_evidence": "HIGH",
         "floor_score": 38.3,
-        "upside_score": 55.7,
+        "upside_score": 55.6,
         "points_per_90": 4.24,
         "attack_returns_per_90": 0.24,
         "projection": {
@@ -23864,7 +23864,7 @@
         "expected_return_gameweek": null,
         "health_trend": "stable",
         "roster_score": 36.4,
-        "stash_score": 41.6,
+        "stash_score": 41.5,
         "recommendation": "PASS",
         "recommendation_reason": "Current value does not justify using a roster spot.",
         "underlying_stats": {
@@ -23889,9 +23889,9 @@
         "position": "DEF",
         "roster_delta": -13.8,
         "immediate_delta": -16.5,
-        "future_delta": -7.3,
+        "future_delta": -7.4,
         "floor_delta": -11.9,
-        "upside_delta": 4.3,
+        "upside_delta": 4.2,
         "combined_delta": -11.2,
         "confidence": "HIGH",
         "preseason_guardrail": false,
@@ -24480,7 +24480,7 @@
         "sample_confidence": 73.3,
         "role_evidence": "HIGH",
         "floor_score": 32.1,
-        "upside_score": 43.8,
+        "upside_score": 43.7,
         "points_per_90": 3.54,
         "attack_returns_per_90": 0.11,
         "projection": {
@@ -24572,7 +24572,7 @@
         "expected_return_gameweek": null,
         "health_trend": "stable",
         "roster_score": 33.3,
-        "stash_score": 33.3,
+        "stash_score": 33.2,
         "recommendation": "PASS",
         "recommendation_reason": "Current value does not justify using a roster spot."
       },
@@ -24584,9 +24584,9 @@
         "position": "DEF",
         "roster_delta": -16.9,
         "immediate_delta": -16.5,
-        "future_delta": -15.6,
+        "future_delta": -15.7,
         "floor_delta": -18.1,
-        "upside_delta": -7.6,
+        "upside_delta": -7.7,
         "combined_delta": -15.8,
         "confidence": "HIGH",
         "preseason_guardrail": false,
@@ -25565,7 +25565,7 @@
             21
           ],
           "next": 1.1,
-          "window": 2.3
+          "window": 2.2
         }
       }
     },
@@ -25664,7 +25664,7 @@
         "sample_confidence": 67.1,
         "role_evidence": "MEDIUM",
         "floor_score": 71.6,
-        "upside_score": 66.8,
+        "upside_score": 66.7,
         "points_per_90": 3.27,
         "attack_returns_per_90": 0.11,
         "projection": {
@@ -25756,7 +25756,7 @@
         "expected_return_gameweek": null,
         "health_trend": "stable",
         "roster_score": 67.6,
-        "stash_score": 65.2,
+        "stash_score": 65.1,
         "recommendation": "WATCH",
         "recommendation_reason": "Interesting value, but not yet a clear claim signal.",
         "underlying_stats": {
@@ -25781,10 +25781,10 @@
         "position": "DEF",
         "roster_delta": 17.4,
         "immediate_delta": 36.0,
-        "future_delta": 16.3,
+        "future_delta": 16.2,
         "floor_delta": 21.4,
-        "upside_delta": 15.4,
-        "combined_delta": 22.3,
+        "upside_delta": 15.3,
+        "combined_delta": 22.2,
         "confidence": "MEDIUM",
         "preseason_guardrail": false,
         "true_stash_candidate": false,
@@ -25908,7 +25908,7 @@
         "attack_returns_per_90": 0.32,
         "projection": {
           "model": "calibrated-v1-2025-2026",
-          "base": 3.255,
+          "base": 3.249,
           "home": 0.26,
           "difficulty": -0.551,
           "match_minutes": 82.06,
@@ -26614,7 +26614,7 @@
         "attack_returns_per_90": 0.04,
         "projection": {
           "model": "calibrated-v1-2025-2026",
-          "base": 3.547,
+          "base": 3.539,
           "home": 0.26,
           "difficulty": -0.551,
           "match_minutes": 82.06,
@@ -26848,7 +26848,7 @@
         "sample_confidence": 78.8,
         "role_evidence": "HIGH",
         "floor_score": 92.6,
-        "upside_score": 77.0,
+        "upside_score": 76.9,
         "points_per_90": 4.59,
         "attack_returns_per_90": 0.16,
         "projection": {
@@ -26967,7 +26967,7 @@
         "immediate_delta": 46.3,
         "future_delta": 25.8,
         "floor_delta": 42.4,
-        "upside_delta": 25.6,
+        "upside_delta": 25.5,
         "combined_delta": 35.4,
         "confidence": "HIGH",
         "preseason_guardrail": false,
@@ -26988,7 +26988,7 @@
             21
           ],
           "next": 0.9,
-          "window": 1.0
+          "window": 0.9
         }
       }
     },
@@ -27700,7 +27700,7 @@
             21
           ],
           "next": 0.4,
-          "window": 1.0
+          "window": 0.9
         }
       }
     },
@@ -29094,7 +29094,7 @@
             21
           ],
           "next": 0.2,
-          "window": -0.1
+          "window": -0.2
         }
       }
     },
@@ -29181,7 +29181,7 @@
       ],
       "intelligence": {
         "model": "v0.6.2",
-        "baseline_score": 57.3,
+        "baseline_score": 57.5,
         "fixture_score": 59.5,
         "future_fixture_score": 49.5,
         "availability_score": 100.0,
@@ -29192,8 +29192,8 @@
         "usage_score": 37.8,
         "sample_confidence": 75.2,
         "role_evidence": "HIGH",
-        "floor_score": 65.5,
-        "upside_score": 63.8,
+        "floor_score": 65.6,
+        "upside_score": 63.9,
         "points_per_90": 4.24,
         "attack_returns_per_90": 0.28,
         "projection": {
@@ -29285,7 +29285,7 @@
         "expected_return_gameweek": null,
         "health_trend": "stable",
         "roster_score": 62.9,
-        "stash_score": 57.3,
+        "stash_score": 57.4,
         "recommendation": "PASS",
         "recommendation_reason": "Current value does not justify using a roster spot.",
         "underlying_stats": {
@@ -29310,21 +29310,21 @@
         "position": "MID",
         "roster_delta": 14.9,
         "immediate_delta": 29.5,
-        "future_delta": -3.2,
-        "floor_delta": 17.5,
-        "upside_delta": -7.6,
-        "combined_delta": 13.4,
+        "future_delta": -3.1,
+        "floor_delta": 17.6,
+        "upside_delta": -7.5,
+        "combined_delta": 13.5,
         "confidence": "HIGH",
         "preseason_guardrail": false,
         "true_stash_candidate": false,
         "action": "CONSIDER",
         "comparison_action": "SWAP NOW",
         "policy_revision": "20261225.1",
-        "reason": "Overall improvement is below the priority threshold of 20 heuristic points. The move reduces four-Gameweek roster value. Production baseline 57.3 versus 82.2: more than 5 points lower. Expected minutes are below 65. Saka is due back in GW19; a short absence does not justify a drop.",
+        "reason": "Overall improvement is below the priority threshold of 20 heuristic points. The move reduces four-Gameweek roster value. Production baseline 57.5 versus 82.2: more than 5 points lower. Expected minutes are below 65. Saka is due back in GW19; a short absence does not justify a drop.",
         "priority_checks_failed": [
           "Overall improvement is below the priority threshold of 20 heuristic points.",
           "The move reduces four-Gameweek roster value.",
-          "Production baseline 57.3 versus 82.2: more than 5 points lower.",
+          "Production baseline 57.5 versus 82.2: more than 5 points lower.",
           "Expected minutes are below 65.",
           "Saka is due back in GW19; a short absence does not justify a drop."
         ],
@@ -29796,7 +29796,7 @@
             21
           ],
           "next": 1.2,
-          "window": 2.3
+          "window": 2.2
         }
       }
     },
@@ -30991,7 +30991,7 @@
             21
           ],
           "next": 0.6,
-          "window": -1.3
+          "window": -1.4
         }
       }
     },
@@ -32717,7 +32717,7 @@
         "sample_confidence": 78.8,
         "role_evidence": "HIGH",
         "floor_score": 74.5,
-        "upside_score": 66.8,
+        "upside_score": 66.7,
         "points_per_90": 3.23,
         "attack_returns_per_90": 0.15,
         "projection": {
@@ -32836,7 +32836,7 @@
         "immediate_delta": 37.3,
         "future_delta": 15.3,
         "floor_delta": 24.3,
-        "upside_delta": 15.4,
+        "upside_delta": 15.3,
         "combined_delta": 23.5,
         "confidence": "HIGH",
         "preseason_guardrail": false,
@@ -32955,7 +32955,7 @@
         "sample_confidence": 70.4,
         "role_evidence": "HIGH",
         "floor_score": 65.5,
-        "upside_score": 58.3,
+        "upside_score": 58.2,
         "points_per_90": 2.27,
         "attack_returns_per_90": 0.12,
         "projection": {
@@ -33074,7 +33074,7 @@
         "immediate_delta": 36.8,
         "future_delta": 6.6,
         "floor_delta": 15.3,
-        "upside_delta": 6.9,
+        "upside_delta": 6.8,
         "combined_delta": 17.8,
         "confidence": "HIGH",
         "preseason_guardrail": false,
@@ -33815,7 +33815,7 @@
             21
           ],
           "next": 0.2,
-          "window": -0.9
+          "window": -1.0
         }
       }
     },
@@ -34736,7 +34736,7 @@
             21
           ],
           "next": 0.0,
-          "window": -1.5
+          "window": -1.6
         }
       }
     },
@@ -34835,7 +34835,7 @@
         "sample_confidence": 69.0,
         "role_evidence": "MEDIUM",
         "floor_score": 65.7,
-        "upside_score": 69.9,
+        "upside_score": 69.8,
         "points_per_90": 4.15,
         "attack_returns_per_90": 0.11,
         "projection": {
@@ -34927,7 +34927,7 @@
         "expected_return_gameweek": null,
         "health_trend": "stable",
         "roster_score": 64.3,
-        "stash_score": 61.3,
+        "stash_score": 61.2,
         "recommendation": "PASS",
         "recommendation_reason": "Current value does not justify using a roster spot.",
         "underlying_stats": {
@@ -34952,9 +34952,9 @@
         "position": "DEF",
         "roster_delta": 14.1,
         "immediate_delta": 20.4,
-        "future_delta": 12.4,
+        "future_delta": 12.3,
         "floor_delta": 15.5,
-        "upside_delta": 18.5,
+        "upside_delta": 18.4,
         "combined_delta": 16.0,
         "confidence": "MEDIUM",
         "preseason_guardrail": false,
@@ -35076,7 +35076,7 @@
         "sample_confidence": 50.0,
         "role_evidence": "MEDIUM",
         "floor_score": 60.1,
-        "upside_score": 55.7,
+        "upside_score": 55.6,
         "points_per_90": 2.62,
         "attack_returns_per_90": 0.1,
         "projection": {
@@ -35195,7 +35195,7 @@
         "immediate_delta": 28.9,
         "future_delta": 2.3,
         "floor_delta": 9.9,
-        "upside_delta": 4.3,
+        "upside_delta": 4.2,
         "combined_delta": 12.1,
         "confidence": "MEDIUM",
         "preseason_guardrail": false,
@@ -35758,7 +35758,7 @@
         "sample_confidence": 78.8,
         "role_evidence": "HIGH",
         "floor_score": 74.9,
-        "upside_score": 72.9,
+        "upside_score": 72.8,
         "points_per_90": 4.45,
         "attack_returns_per_90": 0.13,
         "projection": {
@@ -35877,7 +35877,7 @@
         "immediate_delta": 20.2,
         "future_delta": 16.4,
         "floor_delta": 24.7,
-        "upside_delta": 21.5,
+        "upside_delta": 21.4,
         "combined_delta": 19.2,
         "confidence": "HIGH",
         "preseason_guardrail": false,
@@ -36155,7 +36155,7 @@
       "assists": 3,
       "clean_sheets": 6,
       "bonus": 2,
-      "expected_goal_involvements": "5.19",
+      "expected_goal_involvements": "5.22",
       "form": "2.3",
       "points_per_game": "3.9",
       "expected_points_next": null,
@@ -36236,7 +36236,7 @@
         "attack_returns_per_90": 0.46,
         "projection": {
           "model": "calibrated-v1-2025-2026",
-          "base": 4.169,
+          "base": 4.164,
           "home": 0.26,
           "difficulty": -0.551,
           "match_minutes": 82.06,
@@ -36471,7 +36471,7 @@
         "sample_confidence": 69.2,
         "role_evidence": "MEDIUM",
         "floor_score": 80.8,
-        "upside_score": 67.5,
+        "upside_score": 67.4,
         "points_per_90": 3.85,
         "attack_returns_per_90": 0.06,
         "projection": {
@@ -36590,7 +36590,7 @@
         "immediate_delta": 46.1,
         "future_delta": 20.8,
         "floor_delta": 30.6,
-        "upside_delta": 16.1,
+        "upside_delta": 16.0,
         "combined_delta": 29.7,
         "confidence": "MEDIUM",
         "preseason_guardrail": false,
@@ -36611,7 +36611,7 @@
             21
           ],
           "next": 1.0,
-          "window": 2.7
+          "window": 2.6
         }
       }
     },
@@ -37159,7 +37159,7 @@
         "sample_confidence": 74.7,
         "role_evidence": "HIGH",
         "floor_score": 66.5,
-        "upside_score": 68.5,
+        "upside_score": 68.4,
         "points_per_90": 4.22,
         "attack_returns_per_90": 0.11,
         "projection": {
@@ -37251,7 +37251,7 @@
         "expected_return_gameweek": null,
         "health_trend": "stable",
         "roster_score": 61.8,
-        "stash_score": 58.8,
+        "stash_score": 58.7,
         "recommendation": "PASS",
         "recommendation_reason": "Current value does not justify using a roster spot."
       },
@@ -37263,9 +37263,9 @@
         "position": "DEF",
         "roster_delta": 11.6,
         "immediate_delta": 16.8,
-        "future_delta": 9.9,
+        "future_delta": 9.8,
         "floor_delta": 16.3,
-        "upside_delta": 17.1,
+        "upside_delta": 17.0,
         "combined_delta": 13.8,
         "confidence": "HIGH",
         "preseason_guardrail": false,
@@ -37528,7 +37528,7 @@
             21
           ],
           "next": 0.0,
-          "window": -1.9
+          "window": -2.0
         }
       }
     },
@@ -38228,7 +38228,7 @@
             21
           ],
           "next": 0.0,
-          "window": -0.6
+          "window": -0.7
         }
       }
     },
@@ -38327,7 +38327,7 @@
         "sample_confidence": 67.0,
         "role_evidence": "MEDIUM",
         "floor_score": 58.3,
-        "upside_score": 57.5,
+        "upside_score": 57.4,
         "points_per_90": 2.67,
         "attack_returns_per_90": 0.07,
         "projection": {
@@ -38446,7 +38446,7 @@
         "immediate_delta": 22.2,
         "future_delta": 4.8,
         "floor_delta": 8.1,
-        "upside_delta": 6.1,
+        "upside_delta": 6.0,
         "combined_delta": 10.6,
         "confidence": "MEDIUM",
         "preseason_guardrail": false,
@@ -38789,7 +38789,7 @@
         "sample_confidence": 45.7,
         "role_evidence": "MEDIUM",
         "floor_score": 66.0,
-        "upside_score": 64.8,
+        "upside_score": 64.7,
         "points_per_90": 4.25,
         "attack_returns_per_90": 0.06,
         "projection": {
@@ -38908,7 +38908,7 @@
         "immediate_delta": 25.1,
         "future_delta": 9.3,
         "floor_delta": 15.8,
-        "upside_delta": 13.4,
+        "upside_delta": 13.3,
         "combined_delta": 16.0,
         "confidence": "MEDIUM",
         "preseason_guardrail": false,
@@ -39170,7 +39170,7 @@
             21
           ],
           "next": 0.5,
-          "window": 0.0
+          "window": -0.1
         }
       }
     },
@@ -39933,7 +39933,7 @@
         "sample_confidence": 51.9,
         "role_evidence": "MEDIUM",
         "floor_score": 57.9,
-        "upside_score": 63.5,
+        "upside_score": 63.4,
         "points_per_90": 4.72,
         "attack_returns_per_90": 0.15,
         "projection": {
@@ -40052,8 +40052,8 @@
         "immediate_delta": 6.8,
         "future_delta": 1.9,
         "floor_delta": 7.7,
-        "upside_delta": 12.1,
-        "combined_delta": 5.7,
+        "upside_delta": 12.0,
+        "combined_delta": 5.6,
         "confidence": "MEDIUM",
         "preseason_guardrail": false,
         "true_stash_candidate": true,
@@ -40653,7 +40653,7 @@
         "attack_returns_per_90": 0.25,
         "projection": {
           "model": "calibrated-v1-2025-2026",
-          "base": 3.536,
+          "base": 3.529,
           "home": 0.26,
           "difficulty": -0.551,
           "match_minutes": 82.06,
@@ -40789,7 +40789,7 @@
             21
           ],
           "next": 1.3,
-          "window": 1.4
+          "window": 1.3
         }
       }
     },
@@ -41509,7 +41509,7 @@
             21
           ],
           "next": 0.8,
-          "window": 2.1
+          "window": 2.0
         }
       }
     },
@@ -43413,7 +43413,7 @@
             21
           ],
           "next": 0.4,
-          "window": -1.4
+          "window": -1.5
         }
       }
     },
@@ -43512,7 +43512,7 @@
         "sample_confidence": 72.9,
         "role_evidence": "HIGH",
         "floor_score": 61.8,
-        "upside_score": 59.1,
+        "upside_score": 59.0,
         "points_per_90": 4.26,
         "attack_returns_per_90": 0.12,
         "projection": {
@@ -43604,7 +43604,7 @@
         "expected_return_gameweek": null,
         "health_trend": "stable",
         "roster_score": 57.2,
-        "stash_score": 52.1,
+        "stash_score": 52.0,
         "recommendation": "PASS",
         "recommendation_reason": "Current value does not justify using a roster spot.",
         "underlying_stats": {
@@ -43629,9 +43629,9 @@
         "position": "DEF",
         "roster_delta": 7.0,
         "immediate_delta": 11.2,
-        "future_delta": 3.2,
+        "future_delta": 3.1,
         "floor_delta": 11.6,
-        "upside_delta": 7.7,
+        "upside_delta": 7.6,
         "combined_delta": 8.1,
         "confidence": "MEDIUM",
         "preseason_guardrail": false,
@@ -43753,7 +43753,7 @@
         "sample_confidence": 71.5,
         "role_evidence": "HIGH",
         "floor_score": 45.7,
-        "upside_score": 49.2,
+        "upside_score": 49.1,
         "points_per_90": 3.1,
         "attack_returns_per_90": 0.15,
         "projection": {
@@ -43872,7 +43872,7 @@
         "immediate_delta": 0.4,
         "future_delta": -9.8,
         "floor_delta": -4.5,
-        "upside_delta": -2.2,
+        "upside_delta": -2.3,
         "combined_delta": -4.6,
         "confidence": "LOW",
         "preseason_guardrail": false,
@@ -44565,7 +44565,7 @@
         "expected_return_gameweek": null,
         "health_trend": "stable",
         "roster_score": 66.8,
-        "stash_score": 64.3,
+        "stash_score": 64.2,
         "recommendation": "WATCH",
         "recommendation_reason": "Interesting value, but not yet a clear claim signal.",
         "underlying_stats": {
@@ -44590,7 +44590,7 @@
         "position": "DEF",
         "roster_delta": 16.6,
         "immediate_delta": 37.0,
-        "future_delta": 15.4,
+        "future_delta": 15.3,
         "floor_delta": 20.1,
         "upside_delta": 15.2,
         "combined_delta": 21.9,
@@ -44953,7 +44953,7 @@
         "sample_confidence": 70.2,
         "role_evidence": "HIGH",
         "floor_score": 75.0,
-        "upside_score": 67.5,
+        "upside_score": 67.4,
         "points_per_90": 3.12,
         "attack_returns_per_90": 0.18,
         "projection": {
@@ -45045,7 +45045,7 @@
         "expected_return_gameweek": null,
         "health_trend": "stable",
         "roster_score": 70.7,
-        "stash_score": 64.5,
+        "stash_score": 64.4,
         "recommendation": "WATCH",
         "recommendation_reason": "Interesting value, but not yet a clear claim signal.",
         "underlying_stats": {
@@ -45070,9 +45070,9 @@
         "position": "DEF",
         "roster_delta": 20.5,
         "immediate_delta": 42.8,
-        "future_delta": 15.6,
+        "future_delta": 15.5,
         "floor_delta": 24.8,
-        "upside_delta": 16.1,
+        "upside_delta": 16.0,
         "combined_delta": 25.4,
         "confidence": "HIGH",
         "preseason_guardrail": false,
@@ -45092,7 +45092,7 @@
             21
           ],
           "next": 0.5,
-          "window": 1.9
+          "window": 1.8
         }
       }
     },
@@ -45805,7 +45805,7 @@
             21
           ],
           "next": 1.2,
-          "window": 2.1
+          "window": 2.0
         }
       }
     },
@@ -45828,7 +45828,7 @@
       "assists": 4,
       "clean_sheets": 1,
       "bonus": 6,
-      "expected_goal_involvements": "4.02",
+      "expected_goal_involvements": "4.07",
       "form": "4.2",
       "points_per_game": "4.0",
       "expected_points_next": null,
@@ -45909,7 +45909,7 @@
         "attack_returns_per_90": 0.54,
         "projection": {
           "model": "calibrated-v1-2025-2026",
-          "base": 4.241,
+          "base": 4.245,
           "home": 0.26,
           "difficulty": -0.551,
           "match_minutes": 82.06,
@@ -46503,7 +46503,7 @@
             21
           ],
           "next": 0.6,
-          "window": -2.1
+          "window": -2.2
         }
       }
     },
@@ -47296,7 +47296,7 @@
         "attack_returns_per_90": 0.12,
         "projection": {
           "model": "calibrated-v1-2025-2026",
-          "base": 3.718,
+          "base": 3.732,
           "home": 0.26,
           "difficulty": -0.551,
           "match_minutes": 82.06,
@@ -47754,7 +47754,7 @@
         "sample_confidence": 84.8,
         "role_evidence": "HIGH",
         "floor_score": 39.4,
-        "upside_score": 45.5,
+        "upside_score": 45.4,
         "points_per_90": 3.94,
         "attack_returns_per_90": 0.1,
         "projection": {
@@ -47860,7 +47860,7 @@
         "immediate_delta": -14.7,
         "future_delta": -10.8,
         "floor_delta": -10.8,
-        "upside_delta": -5.9,
+        "upside_delta": -6.0,
         "combined_delta": -11.5,
         "confidence": "HIGH",
         "preseason_guardrail": false,
@@ -48676,7 +48676,7 @@
         "sample_confidence": 83.7,
         "role_evidence": "HIGH",
         "floor_score": 74.6,
-        "upside_score": 77.7,
+        "upside_score": 77.6,
         "points_per_90": 5.28,
         "attack_returns_per_90": 0.13,
         "projection": {
@@ -48795,7 +48795,7 @@
         "immediate_delta": 19.8,
         "future_delta": 18.6,
         "floor_delta": 24.4,
-        "upside_delta": 26.3,
+        "upside_delta": 26.2,
         "combined_delta": 20.6,
         "confidence": "HIGH",
         "preseason_guardrail": false,
@@ -49595,7 +49595,7 @@
         "sample_confidence": 69.6,
         "role_evidence": "MEDIUM",
         "floor_score": 66.2,
-        "upside_score": 72.8,
+        "upside_score": 72.7,
         "points_per_90": 3.98,
         "attack_returns_per_90": 0.11,
         "projection": {
@@ -49701,7 +49701,7 @@
         "immediate_delta": 22.2,
         "future_delta": 17.6,
         "floor_delta": 16.0,
-        "upside_delta": 21.4,
+        "upside_delta": 21.3,
         "combined_delta": 18.6,
         "confidence": "MEDIUM",
         "preseason_guardrail": false,
@@ -49747,7 +49747,7 @@
       "assists": 3,
       "clean_sheets": 4,
       "bonus": 2,
-      "expected_goal_involvements": "2.94",
+      "expected_goal_involvements": "2.98",
       "form": "1.3",
       "points_per_game": "3.8",
       "expected_points_next": null,
@@ -49828,7 +49828,7 @@
         "attack_returns_per_90": 0.53,
         "projection": {
           "model": "calibrated-v1-2025-2026",
-          "base": 3.237,
+          "base": 3.243,
           "home": 0.26,
           "difficulty": -0.551,
           "match_minutes": 82.06,
@@ -50904,7 +50904,7 @@
       "assists": 1,
       "clean_sheets": 4,
       "bonus": 3,
-      "expected_goal_involvements": "2.83",
+      "expected_goal_involvements": "2.86",
       "form": "1.5",
       "points_per_game": "3.0",
       "expected_points_next": null,
@@ -50980,12 +50980,12 @@
         "sample_confidence": 69.4,
         "role_evidence": "MEDIUM",
         "floor_score": 79.6,
-        "upside_score": 69.1,
+        "upside_score": 69.0,
         "points_per_90": 3.87,
         "attack_returns_per_90": 0.17,
         "projection": {
           "model": "calibrated-v1-2025-2026",
-          "base": 3.539,
+          "base": 3.558,
           "home": 0.422,
           "difficulty": -0.779,
           "match_minutes": 82.06,
@@ -51099,7 +51099,7 @@
         "immediate_delta": 40.5,
         "future_delta": 16.6,
         "floor_delta": 29.4,
-        "upside_delta": 17.7,
+        "upside_delta": 17.6,
         "combined_delta": 26.0,
         "confidence": "MEDIUM",
         "preseason_guardrail": false,
@@ -51120,7 +51120,7 @@
             21
           ],
           "next": 0.2,
-          "window": 0.5
+          "window": 0.4
         }
       }
     },
@@ -51219,7 +51219,7 @@
         "sample_confidence": 65.1,
         "role_evidence": "MEDIUM",
         "floor_score": 37.5,
-        "upside_score": 50.6,
+        "upside_score": 50.5,
         "points_per_90": 4.4,
         "attack_returns_per_90": 0.1,
         "projection": {
@@ -51338,8 +51338,8 @@
         "immediate_delta": -13.8,
         "future_delta": -9.4,
         "floor_delta": -12.7,
-        "upside_delta": -0.8,
-        "combined_delta": -10.8,
+        "upside_delta": -0.9,
+        "combined_delta": -10.9,
         "confidence": "MEDIUM",
         "preseason_guardrail": false,
         "true_stash_candidate": true,
@@ -52634,7 +52634,7 @@
         "sample_confidence": 71.7,
         "role_evidence": "HIGH",
         "floor_score": 56.9,
-        "upside_score": 67.3,
+        "upside_score": 67.2,
         "points_per_90": 3.2,
         "attack_returns_per_90": 0.1,
         "projection": {
@@ -52740,7 +52740,7 @@
         "immediate_delta": 19.5,
         "future_delta": 10.9,
         "floor_delta": 6.7,
-        "upside_delta": 15.9,
+        "upside_delta": 15.8,
         "combined_delta": 12.6,
         "confidence": "HIGH",
         "preseason_guardrail": false,
@@ -52861,7 +52861,7 @@
         "sample_confidence": 68.4,
         "role_evidence": "MEDIUM",
         "floor_score": 86.8,
-        "upside_score": 65.0,
+        "upside_score": 65.1,
         "points_per_90": 4.36,
         "attack_returns_per_90": 0.05,
         "projection": {
@@ -52953,7 +52953,7 @@
         "expected_return_gameweek": null,
         "health_trend": "stable",
         "roster_score": 79.6,
-        "stash_score": 68.6,
+        "stash_score": 68.7,
         "recommendation": "CLAIM",
         "recommendation_reason": "High immediate roster value and usable availability.",
         "underlying_stats": {
@@ -52978,9 +52978,9 @@
         "position": "DEF",
         "roster_delta": 29.4,
         "immediate_delta": 47.2,
-        "future_delta": 19.7,
+        "future_delta": 19.8,
         "floor_delta": 36.6,
-        "upside_delta": 13.6,
+        "upside_delta": 13.7,
         "combined_delta": 31.6,
         "confidence": "MEDIUM",
         "preseason_guardrail": false,
@@ -53087,7 +53087,7 @@
       ],
       "intelligence": {
         "model": "v0.6.2",
-        "baseline_score": 32.4,
+        "baseline_score": 32.5,
         "fixture_score": 56.4,
         "future_fixture_score": 54.6,
         "availability_score": 0.0,
@@ -53098,8 +53098,8 @@
         "usage_score": 0.0,
         "sample_confidence": 5.9,
         "role_evidence": "LOW",
-        "floor_score": 21.7,
-        "upside_score": 31.6,
+        "floor_score": 21.8,
+        "upside_score": 31.7,
         "points_per_90": 4.25,
         "attack_returns_per_90": 0.0,
         "projection": {
@@ -53202,10 +53202,10 @@
         "drop_club": "ARS",
         "position": "MID",
         "roster_delta": -21.9,
-        "immediate_delta": -10.5,
+        "immediate_delta": -10.4,
         "future_delta": -33.8,
-        "floor_delta": -26.3,
-        "upside_delta": -39.8,
+        "floor_delta": -26.2,
+        "upside_delta": -39.7,
         "combined_delta": -23.6,
         "confidence": "LOW",
         "preseason_guardrail": false,
@@ -53213,13 +53213,13 @@
         "action": "HOLD / WATCH",
         "comparison_action": "KEEP ROSTER",
         "policy_revision": "20261225.1",
-        "reason": "Overall improvement is below the priority threshold of 20 heuristic points. Comparison evidence is not HIGH. The move reduces the projected floor. The move reduces four-Gameweek roster value. Production baseline 32.4 versus 82.2: more than 5 points lower. Incoming player is not fully available. Expected minutes are below 65. Saka is due back in GW19; a short absence does not justify a drop.",
+        "reason": "Overall improvement is below the priority threshold of 20 heuristic points. Comparison evidence is not HIGH. The move reduces the projected floor. The move reduces four-Gameweek roster value. Production baseline 32.5 versus 82.2: more than 5 points lower. Incoming player is not fully available. Expected minutes are below 65. Saka is due back in GW19; a short absence does not justify a drop.",
         "priority_checks_failed": [
           "Overall improvement is below the priority threshold of 20 heuristic points.",
           "Comparison evidence is not HIGH.",
           "The move reduces the projected floor.",
           "The move reduces four-Gameweek roster value.",
-          "Production baseline 32.4 versus 82.2: more than 5 points lower.",
+          "Production baseline 32.5 versus 82.2: more than 5 points lower.",
           "Incoming player is not fully available.",
           "Expected minutes are below 65.",
           "Saka is due back in GW19; a short absence does not justify a drop."
@@ -53326,7 +53326,7 @@
         "attack_returns_per_90": 0.05,
         "projection": {
           "model": "calibrated-v1-2025-2026",
-          "base": 3.157,
+          "base": 3.155,
           "home": 0.26,
           "difficulty": -0.551,
           "match_minutes": 82.06,
@@ -53555,7 +53555,7 @@
         "sample_confidence": 69.3,
         "role_evidence": "MEDIUM",
         "floor_score": 75.7,
-        "upside_score": 81.1,
+        "upside_score": 81.0,
         "points_per_90": 4.51,
         "attack_returns_per_90": 0.23,
         "projection": {
@@ -53674,7 +53674,7 @@
         "immediate_delta": 30.9,
         "future_delta": 23.2,
         "floor_delta": 25.5,
-        "upside_delta": 29.7,
+        "upside_delta": 29.6,
         "combined_delta": 26.2,
         "confidence": "MEDIUM",
         "preseason_guardrail": false,
@@ -53934,7 +53934,7 @@
             21
           ],
           "next": 1.1,
-          "window": 2.7
+          "window": 2.6
         }
       }
     },
@@ -54272,7 +54272,7 @@
         "sample_confidence": 79.6,
         "role_evidence": "HIGH",
         "floor_score": 78.3,
-        "upside_score": 79.7,
+        "upside_score": 79.6,
         "points_per_90": 4.41,
         "attack_returns_per_90": 0.15,
         "projection": {
@@ -54391,7 +54391,7 @@
         "immediate_delta": 37.8,
         "future_delta": 24.2,
         "floor_delta": 28.1,
-        "upside_delta": 28.3,
+        "upside_delta": 28.2,
         "combined_delta": 29.1,
         "confidence": "HIGH",
         "preseason_guardrail": false,
@@ -54412,7 +54412,7 @@
             21
           ],
           "next": 0.4,
-          "window": -1.1
+          "window": -1.2
         }
       }
     },
@@ -54511,7 +54511,7 @@
         "sample_confidence": 60.0,
         "role_evidence": "MEDIUM",
         "floor_score": 70.3,
-        "upside_score": 82.2,
+        "upside_score": 82.1,
         "points_per_90": 5.56,
         "attack_returns_per_90": 0.2,
         "projection": {
@@ -54603,7 +54603,7 @@
         "expected_return_gameweek": null,
         "health_trend": "stable",
         "roster_score": 66.2,
-        "stash_score": 67.1,
+        "stash_score": 67.0,
         "recommendation": "WATCH",
         "recommendation_reason": "Interesting value, but not yet a clear claim signal."
       },
@@ -54615,9 +54615,9 @@
         "position": "DEF",
         "roster_delta": 16.0,
         "immediate_delta": 18.2,
-        "future_delta": 18.2,
+        "future_delta": 18.1,
         "floor_delta": 20.1,
-        "upside_delta": 30.8,
+        "upside_delta": 30.7,
         "combined_delta": 19.0,
         "confidence": "MEDIUM",
         "preseason_guardrail": false,
@@ -55205,7 +55205,7 @@
         "attack_returns_per_90": 0.24,
         "projection": {
           "model": "calibrated-v1-2025-2026",
-          "base": 3.193,
+          "base": 3.186,
           "home": 0.26,
           "difficulty": -0.551,
           "match_minutes": 82.06,
@@ -55344,7 +55344,7 @@
             21
           ],
           "next": 0.0,
-          "window": -0.9
+          "window": -1.0
         }
       }
     },
@@ -55804,7 +55804,7 @@
             21
           ],
           "next": -0.2,
-          "window": -2.1
+          "window": -2.2
         }
       }
     },
@@ -56124,7 +56124,7 @@
         "sample_confidence": 36.3,
         "role_evidence": "LOW",
         "floor_score": 67.8,
-        "upside_score": 69.5,
+        "upside_score": 69.4,
         "points_per_90": 4.4,
         "attack_returns_per_90": 0.07,
         "projection": {
@@ -56243,7 +56243,7 @@
         "immediate_delta": 28.0,
         "future_delta": 14.3,
         "floor_delta": 17.6,
-        "upside_delta": 18.1,
+        "upside_delta": 18.0,
         "combined_delta": 18.9,
         "confidence": "LOW",
         "preseason_guardrail": false,
@@ -56745,7 +56745,7 @@
             21
           ],
           "next": -0.3,
-          "window": -2.5
+          "window": -2.6
         }
       }
     },
@@ -57316,7 +57316,7 @@
         "sample_confidence": 61.4,
         "role_evidence": "MEDIUM",
         "floor_score": 26.6,
-        "upside_score": 52.6,
+        "upside_score": 52.5,
         "points_per_90": 2.84,
         "attack_returns_per_90": 0.13,
         "projection": {
@@ -57439,7 +57439,7 @@
         "immediate_delta": -14.1,
         "future_delta": -4.3,
         "floor_delta": -23.6,
-        "upside_delta": 1.2,
+        "upside_delta": 1.1,
         "combined_delta": -13.2,
         "confidence": "MEDIUM",
         "preseason_guardrail": false,
@@ -57478,7 +57478,7 @@
       "assists": 4,
       "clean_sheets": 6,
       "bonus": 5,
-      "expected_goal_involvements": "3.31",
+      "expected_goal_involvements": "3.32",
       "form": "3.8",
       "points_per_game": "3.3",
       "expected_points_next": null,
@@ -57559,7 +57559,7 @@
         "attack_returns_per_90": 0.37,
         "projection": {
           "model": "calibrated-v1-2025-2026",
-          "base": 4.18,
+          "base": 4.196,
           "home": 0.26,
           "difficulty": -0.551,
           "match_minutes": 82.06,
@@ -57695,7 +57695,7 @@
             21
           ],
           "next": 0.7,
-          "window": 1.6
+          "window": 1.5
         }
       }
     },
@@ -57933,7 +57933,7 @@
             21
           ],
           "next": 0.7,
-          "window": 0.6
+          "window": 0.5
         }
       }
     },
@@ -59880,7 +59880,7 @@
         "sample_confidence": 67.2,
         "role_evidence": "MEDIUM",
         "floor_score": 77.4,
-        "upside_score": 71.3,
+        "upside_score": 71.2,
         "points_per_90": 4.34,
         "attack_returns_per_90": 0.11,
         "projection": {
@@ -59972,7 +59972,7 @@
         "expected_return_gameweek": null,
         "health_trend": "stable",
         "roster_score": 72.0,
-        "stash_score": 68.0,
+        "stash_score": 67.9,
         "recommendation": "WATCH",
         "recommendation_reason": "Interesting value, but not yet a clear claim signal.",
         "underlying_stats": {
@@ -59997,9 +59997,9 @@
         "position": "DEF",
         "roster_delta": 21.8,
         "immediate_delta": 33.2,
-        "future_delta": 19.1,
+        "future_delta": 19.0,
         "floor_delta": 27.2,
-        "upside_delta": 19.9,
+        "upside_delta": 19.8,
         "combined_delta": 24.8,
         "confidence": "MEDIUM",
         "preseason_guardrail": false,
@@ -60561,12 +60561,12 @@
         "sample_confidence": 78.8,
         "role_evidence": "HIGH",
         "floor_score": 82.8,
-        "upside_score": 69.5,
+        "upside_score": 69.4,
         "points_per_90": 3.52,
         "attack_returns_per_90": 0.13,
         "projection": {
           "model": "calibrated-v1-2025-2026",
-          "base": 3.243,
+          "base": 3.242,
           "home": 0.422,
           "difficulty": -0.779,
           "match_minutes": 82.06,
@@ -60680,7 +60680,7 @@
         "immediate_delta": 47.5,
         "future_delta": 20.7,
         "floor_delta": 32.6,
-        "upside_delta": 18.1,
+        "upside_delta": 18.0,
         "combined_delta": 31.2,
         "confidence": "HIGH",
         "preseason_guardrail": false,
@@ -60703,7 +60703,7 @@
             21
           ],
           "next": 1.8,
-          "window": 1.9
+          "window": 1.8
         }
       }
     },
@@ -61041,7 +61041,7 @@
         "attack_returns_per_90": 0.09,
         "projection": {
           "model": "calibrated-v1-2025-2026",
-          "base": 3.077,
+          "base": 3.075,
           "home": 0.26,
           "difficulty": -0.551,
           "match_minutes": 82.06,
@@ -61735,7 +61735,7 @@
         "sample_confidence": 78.8,
         "role_evidence": "HIGH",
         "floor_score": 68.8,
-        "upside_score": 75.7,
+        "upside_score": 75.6,
         "points_per_90": 4.07,
         "attack_returns_per_90": 0.19,
         "projection": {
@@ -61827,7 +61827,7 @@
         "expected_return_gameweek": null,
         "health_trend": "stable",
         "roster_score": 66.1,
-        "stash_score": 65.6,
+        "stash_score": 65.5,
         "recommendation": "WATCH",
         "recommendation_reason": "Interesting value, but not yet a clear claim signal.",
         "underlying_stats": {
@@ -61852,10 +61852,10 @@
         "position": "DEF",
         "roster_delta": 15.9,
         "immediate_delta": 24.6,
-        "future_delta": 16.7,
+        "future_delta": 16.6,
         "floor_delta": 18.6,
-        "upside_delta": 24.3,
-        "combined_delta": 19.5,
+        "upside_delta": 24.2,
+        "combined_delta": 19.4,
         "confidence": "HIGH",
         "preseason_guardrail": false,
         "true_stash_candidate": false,
@@ -63731,7 +63731,7 @@
             21
           ],
           "next": 0.2,
-          "window": -1.0
+          "window": -1.1
         }
       }
     },
@@ -64046,7 +64046,7 @@
       ],
       "intelligence": {
         "model": "v0.6.2",
-        "baseline_score": 51.9,
+        "baseline_score": 52.1,
         "fixture_score": 53.4,
         "future_fixture_score": 60.0,
         "availability_score": 0.0,
@@ -64057,8 +64057,8 @@
         "usage_score": 0.0,
         "sample_confidence": 55.9,
         "role_evidence": "MEDIUM",
-        "floor_score": 33.2,
-        "upside_score": 50.8,
+        "floor_score": 33.3,
+        "upside_score": 50.9,
         "points_per_90": 4.21,
         "attack_returns_per_90": 0.27,
         "projection": {
@@ -64154,7 +64154,7 @@
         "expected_return_gameweek": 21,
         "health_trend": "stable",
         "roster_score": 32.7,
-        "stash_score": 43.7,
+        "stash_score": 43.8,
         "recommendation": "PASS",
         "recommendation_reason": "Current value does not justify using a roster spot."
       },
@@ -64165,24 +64165,24 @@
         "drop_club": "ARS",
         "position": "MID",
         "roster_delta": -15.3,
-        "immediate_delta": -8.4,
-        "future_delta": -16.8,
-        "floor_delta": -14.8,
-        "upside_delta": -20.6,
-        "combined_delta": -14.3,
+        "immediate_delta": -8.3,
+        "future_delta": -16.7,
+        "floor_delta": -14.7,
+        "upside_delta": -20.5,
+        "combined_delta": -14.2,
         "confidence": "MEDIUM",
         "preseason_guardrail": false,
         "true_stash_candidate": true,
         "action": "HOLD / WATCH",
         "comparison_action": "KEEP ROSTER",
         "policy_revision": "20261225.1",
-        "reason": "Overall improvement is below the priority threshold of 20 heuristic points. Comparison evidence is not HIGH. The move reduces the projected floor. The move reduces four-Gameweek roster value. Production baseline 51.9 versus 82.2: more than 5 points lower. Incoming player is not fully available. Expected minutes are below 65. Saka is due back in GW19; a short absence does not justify a drop.",
+        "reason": "Overall improvement is below the priority threshold of 20 heuristic points. Comparison evidence is not HIGH. The move reduces the projected floor. The move reduces four-Gameweek roster value. Production baseline 52.1 versus 82.2: more than 5 points lower. Incoming player is not fully available. Expected minutes are below 65. Saka is due back in GW19; a short absence does not justify a drop.",
         "priority_checks_failed": [
           "Overall improvement is below the priority threshold of 20 heuristic points.",
           "Comparison evidence is not HIGH.",
           "The move reduces the projected floor.",
           "The move reduces four-Gameweek roster value.",
-          "Production baseline 51.9 versus 82.2: more than 5 points lower.",
+          "Production baseline 52.1 versus 82.2: more than 5 points lower.",
           "Incoming player is not fully available.",
           "Expected minutes are below 65.",
           "Saka is due back in GW19; a short absence does not justify a drop."
@@ -64506,7 +64506,7 @@
       ],
       "intelligence": {
         "model": "v0.6.2",
-        "baseline_score": 66.1,
+        "baseline_score": 66.3,
         "fixture_score": 72.0,
         "future_fixture_score": 68.0,
         "availability_score": 100.0,
@@ -64517,8 +64517,8 @@
         "usage_score": 33.0,
         "sample_confidence": 92.5,
         "role_evidence": "HIGH",
-        "floor_score": 68.5,
-        "upside_score": 66.5,
+        "floor_score": 68.6,
+        "upside_score": 66.6,
         "points_per_90": 4.22,
         "attack_returns_per_90": 0.16,
         "projection": {
@@ -64609,8 +64609,8 @@
         "expected_return": null,
         "expected_return_gameweek": null,
         "health_trend": "stable",
-        "roster_score": 68.0,
-        "stash_score": 65.5,
+        "roster_score": 68.1,
+        "stash_score": 65.6,
         "recommendation": "WATCH",
         "recommendation_reason": "Interesting value, but not yet a clear claim signal.",
         "underlying_stats": {
@@ -64633,22 +64633,22 @@
         "drop_player": "Saka",
         "drop_club": "ARS",
         "position": "MID",
-        "roster_delta": 20.0,
+        "roster_delta": 20.1,
         "immediate_delta": 31.7,
-        "future_delta": 5.0,
-        "floor_delta": 20.5,
-        "upside_delta": -4.9,
-        "combined_delta": 17.8,
+        "future_delta": 5.1,
+        "floor_delta": 20.6,
+        "upside_delta": -4.8,
+        "combined_delta": 17.9,
         "confidence": "HIGH",
         "preseason_guardrail": false,
         "true_stash_candidate": false,
         "action": "CONSIDER",
         "comparison_action": "SWAP NOW",
         "policy_revision": "20261225.1",
-        "reason": "Overall improvement is below the priority threshold of 20 heuristic points. Production baseline 66.1 versus 82.2: more than 5 points lower. Expected minutes are below 65. Saka is due back in GW19; a short absence does not justify a drop.",
+        "reason": "Overall improvement is below the priority threshold of 20 heuristic points. Production baseline 66.3 versus 82.2: more than 5 points lower. Expected minutes are below 65. Saka is due back in GW19; a short absence does not justify a drop.",
         "priority_checks_failed": [
           "Overall improvement is below the priority threshold of 20 heuristic points.",
-          "Production baseline 66.1 versus 82.2: more than 5 points lower.",
+          "Production baseline 66.3 versus 82.2: more than 5 points lower.",
           "Expected minutes are below 65.",
           "Saka is due back in GW19; a short absence does not justify a drop."
         ],
@@ -64759,7 +64759,7 @@
         "sample_confidence": 74.1,
         "role_evidence": "HIGH",
         "floor_score": 67.0,
-        "upside_score": 71.1,
+        "upside_score": 71.0,
         "points_per_90": 3.35,
         "attack_returns_per_90": 0.14,
         "projection": {
@@ -64878,7 +64878,7 @@
         "immediate_delta": 33.0,
         "future_delta": 16.7,
         "floor_delta": 16.8,
-        "upside_delta": 19.7,
+        "upside_delta": 19.6,
         "combined_delta": 21.4,
         "confidence": "HIGH",
         "preseason_guardrail": false,
@@ -66520,7 +66520,7 @@
             21
           ],
           "next": 1.4,
-          "window": 3.4
+          "window": 3.3
         }
       }
     },
@@ -66619,12 +66619,12 @@
         "sample_confidence": 57.8,
         "role_evidence": "MEDIUM",
         "floor_score": 60.1,
-        "upside_score": 57.9,
+        "upside_score": 57.8,
         "points_per_90": 3.24,
         "attack_returns_per_90": 0.06,
         "projection": {
           "model": "calibrated-v1-2025-2026",
-          "base": 3.426,
+          "base": 3.456,
           "home": 0.422,
           "difficulty": -0.779,
           "match_minutes": 82.06,
@@ -66738,7 +66738,7 @@
         "immediate_delta": 20.5,
         "future_delta": 4.1,
         "floor_delta": 9.9,
-        "upside_delta": 6.5,
+        "upside_delta": 6.4,
         "combined_delta": 10.0,
         "confidence": "MEDIUM",
         "preseason_guardrail": false,
@@ -67222,7 +67222,7 @@
             21
           ],
           "next": 0.6,
-          "window": -0.5
+          "window": -0.6
         }
       }
     },
@@ -67460,7 +67460,7 @@
             21
           ],
           "next": 0.7,
-          "window": -0.7
+          "window": -0.8
         }
       }
     },
@@ -67483,7 +67483,7 @@
       "assists": 0,
       "clean_sheets": 2,
       "bonus": 2,
-      "expected_goal_involvements": "1.51",
+      "expected_goal_involvements": "1.52",
       "form": "1.3",
       "points_per_game": "2.1",
       "expected_points_next": null,
@@ -67564,7 +67564,7 @@
         "attack_returns_per_90": 0.41,
         "projection": {
           "model": "calibrated-v1-2025-2026",
-          "base": 4.04,
+          "base": 4.037,
           "home": 0.26,
           "difficulty": -0.551,
           "match_minutes": 82.06,
@@ -67650,8 +67650,8 @@
         "expected_return": null,
         "expected_return_gameweek": null,
         "health_trend": "stable",
-        "roster_score": 73.8,
-        "stash_score": 69.4,
+        "roster_score": 73.9,
+        "stash_score": 69.5,
         "recommendation": "WATCH",
         "recommendation_reason": "Interesting value, but not yet a clear claim signal.",
         "underlying_stats": {
@@ -67674,12 +67674,12 @@
         "drop_player": "Saka",
         "drop_club": "ARS",
         "position": "MID",
-        "roster_delta": 25.8,
+        "roster_delta": 25.9,
         "immediate_delta": 43.8,
-        "future_delta": 8.9,
+        "future_delta": 9.0,
         "floor_delta": 30.0,
         "upside_delta": 6.1,
-        "combined_delta": 25.9,
+        "combined_delta": 26.0,
         "confidence": "MEDIUM",
         "preseason_guardrail": false,
         "true_stash_candidate": false,
@@ -68027,7 +68027,7 @@
         "attack_returns_per_90": 0.04,
         "projection": {
           "model": "calibrated-v1-2025-2026",
-          "base": 3.409,
+          "base": 3.423,
           "home": 0.422,
           "difficulty": -0.779,
           "match_minutes": 82.06,
@@ -68161,7 +68161,7 @@
             21
           ],
           "next": 0.3,
-          "window": 1.1
+          "window": 1.0
         }
       }
     },
@@ -68494,7 +68494,7 @@
         "sample_confidence": 60.0,
         "role_evidence": "MEDIUM",
         "floor_score": 33.4,
-        "upside_score": 54.7,
+        "upside_score": 54.6,
         "points_per_90": 4.07,
         "attack_returns_per_90": 0.16,
         "projection": {
@@ -68600,7 +68600,7 @@
         "immediate_delta": -13.8,
         "future_delta": -7.9,
         "floor_delta": -16.8,
-        "upside_delta": 3.3,
+        "upside_delta": 3.2,
         "combined_delta": -11.4,
         "confidence": "MEDIUM",
         "preseason_guardrail": false,
@@ -70013,7 +70013,7 @@
             21
           ],
           "next": 0.5,
-          "window": -1.7
+          "window": -1.8
         }
       }
     },
@@ -70355,7 +70355,7 @@
         "sample_confidence": 49.8,
         "role_evidence": "MEDIUM",
         "floor_score": 62.6,
-        "upside_score": 61.2,
+        "upside_score": 61.1,
         "points_per_90": 2.41,
         "attack_returns_per_90": 0.1,
         "projection": {
@@ -70474,7 +70474,7 @@
         "immediate_delta": 40.7,
         "future_delta": 11.9,
         "floor_delta": 12.4,
-        "upside_delta": 9.8,
+        "upside_delta": 9.7,
         "combined_delta": 20.2,
         "confidence": "MEDIUM",
         "preseason_guardrail": false,
@@ -70495,7 +70495,7 @@
             21
           ],
           "next": 0.2,
-          "window": -0.8
+          "window": -0.9
         }
       }
     },
@@ -70761,7 +70761,7 @@
       "assists": 0,
       "clean_sheets": 5,
       "bonus": 0,
-      "expected_goal_involvements": "5.06",
+      "expected_goal_involvements": "5.09",
       "form": "2.0",
       "points_per_game": "2.6",
       "expected_points_next": null,
@@ -70842,7 +70842,7 @@
         "attack_returns_per_90": 0.21,
         "projection": {
           "model": "calibrated-v1-2025-2026",
-          "base": 3.654,
+          "base": 3.646,
           "home": 0.26,
           "difficulty": -0.551,
           "match_minutes": 82.06,
@@ -71968,7 +71968,7 @@
         "sample_confidence": 56.9,
         "role_evidence": "MEDIUM",
         "floor_score": 28.3,
-        "upside_score": 47.4,
+        "upside_score": 47.3,
         "points_per_90": 3.42,
         "attack_returns_per_90": 0.17,
         "projection": {
@@ -72074,7 +72074,7 @@
         "immediate_delta": -17.8,
         "future_delta": -15.5,
         "floor_delta": -21.9,
-        "upside_delta": -4.0,
+        "upside_delta": -4.1,
         "combined_delta": -17.3,
         "confidence": "MEDIUM",
         "preseason_guardrail": false,
@@ -73375,7 +73375,7 @@
         "attack_returns_per_90": 0.3,
         "projection": {
           "model": "calibrated-v1-2025-2026",
-          "base": 3.844,
+          "base": 3.831,
           "home": 0.26,
           "difficulty": -0.551,
           "match_minutes": 82.06,
@@ -74316,7 +74316,7 @@
       ],
       "intelligence": {
         "model": "v0.6.2",
-        "baseline_score": 44.2,
+        "baseline_score": 44.3,
         "fixture_score": 47.0,
         "future_fixture_score": 50.5,
         "availability_score": 0.0,
@@ -74327,8 +74327,8 @@
         "usage_score": 0.0,
         "sample_confidence": 38.7,
         "role_evidence": "LOW",
-        "floor_score": 28.9,
-        "upside_score": 42.7,
+        "floor_score": 29.0,
+        "upside_score": 42.8,
         "points_per_90": 4.22,
         "attack_returns_per_90": 0.31,
         "projection": {
@@ -74420,7 +74420,7 @@
         "expected_return_gameweek": null,
         "health_trend": "stable",
         "roster_score": 28.3,
-        "stash_score": 31.6,
+        "stash_score": 31.7,
         "recommendation": "PASS",
         "recommendation_reason": "Current value does not justify using a roster spot."
       },
@@ -74432,23 +74432,23 @@
         "position": "MID",
         "roster_delta": -19.7,
         "immediate_delta": -11.0,
-        "future_delta": -28.9,
-        "floor_delta": -19.1,
-        "upside_delta": -28.7,
-        "combined_delta": -20.0,
+        "future_delta": -28.8,
+        "floor_delta": -19.0,
+        "upside_delta": -28.6,
+        "combined_delta": -19.9,
         "confidence": "LOW",
         "preseason_guardrail": false,
         "true_stash_candidate": true,
         "action": "HOLD / WATCH",
         "comparison_action": "KEEP ROSTER",
         "policy_revision": "20261225.1",
-        "reason": "Overall improvement is below the priority threshold of 20 heuristic points. Comparison evidence is not HIGH. The move reduces the projected floor. The move reduces four-Gameweek roster value. Production baseline 44.2 versus 82.2: more than 5 points lower. Incoming player is not fully available. Expected minutes are below 65. Saka is due back in GW19; a short absence does not justify a drop.",
+        "reason": "Overall improvement is below the priority threshold of 20 heuristic points. Comparison evidence is not HIGH. The move reduces the projected floor. The move reduces four-Gameweek roster value. Production baseline 44.3 versus 82.2: more than 5 points lower. Incoming player is not fully available. Expected minutes are below 65. Saka is due back in GW19; a short absence does not justify a drop.",
         "priority_checks_failed": [
           "Overall improvement is below the priority threshold of 20 heuristic points.",
           "Comparison evidence is not HIGH.",
           "The move reduces the projected floor.",
           "The move reduces four-Gameweek roster value.",
-          "Production baseline 44.2 versus 82.2: more than 5 points lower.",
+          "Production baseline 44.3 versus 82.2: more than 5 points lower.",
           "Incoming player is not fully available.",
           "Expected minutes are below 65.",
           "Saka is due back in GW19; a short absence does not justify a drop."
@@ -74555,7 +74555,7 @@
         "attack_returns_per_90": 0.29,
         "projection": {
           "model": "calibrated-v1-2025-2026",
-          "base": 3.216,
+          "base": 3.215,
           "home": 0.26,
           "difficulty": -0.551,
           "match_minutes": 82.06,
@@ -74792,7 +74792,7 @@
         "sample_confidence": 71.0,
         "role_evidence": "HIGH",
         "floor_score": 69.5,
-        "upside_score": 68.8,
+        "upside_score": 68.7,
         "points_per_90": 3.92,
         "attack_returns_per_90": 0.12,
         "projection": {
@@ -74911,7 +74911,7 @@
         "immediate_delta": 24.3,
         "future_delta": 13.8,
         "floor_delta": 19.3,
-        "upside_delta": 17.4,
+        "upside_delta": 17.3,
         "combined_delta": 17.7,
         "confidence": "HIGH",
         "preseason_guardrail": false,
@@ -75724,7 +75724,7 @@
       ],
       "intelligence": {
         "model": "v0.6.2",
-        "baseline_score": 55.6,
+        "baseline_score": 55.8,
         "fixture_score": 59.5,
         "future_fixture_score": 49.5,
         "availability_score": 100.0,
@@ -75735,8 +75735,8 @@
         "usage_score": 83.0,
         "sample_confidence": 60.0,
         "role_evidence": "MEDIUM",
-        "floor_score": 75.6,
-        "upside_score": 60.3,
+        "floor_score": 75.7,
+        "upside_score": 60.4,
         "points_per_90": 4.22,
         "attack_returns_per_90": 0.17,
         "projection": {
@@ -75827,8 +75827,8 @@
         "expected_return": null,
         "expected_return_gameweek": null,
         "health_trend": "stable",
-        "roster_score": 71.2,
-        "stash_score": 61.5,
+        "roster_score": 71.3,
+        "stash_score": 61.6,
         "recommendation": "WATCH",
         "recommendation_reason": "Interesting value, but not yet a clear claim signal.",
         "underlying_stats": {
@@ -75851,22 +75851,22 @@
         "drop_player": "Saka",
         "drop_club": "ARS",
         "position": "MID",
-        "roster_delta": 23.2,
+        "roster_delta": 23.3,
         "immediate_delta": 47.8,
-        "future_delta": 1.0,
-        "floor_delta": 27.6,
-        "upside_delta": -11.1,
-        "combined_delta": 22.6,
+        "future_delta": 1.1,
+        "floor_delta": 27.7,
+        "upside_delta": -11.0,
+        "combined_delta": 22.7,
         "confidence": "MEDIUM",
         "preseason_guardrail": false,
         "true_stash_candidate": false,
         "action": "CONSIDER",
         "comparison_action": "SWAP NOW",
         "policy_revision": "20261225.1",
-        "reason": "Comparison evidence is not HIGH. Production baseline 55.6 versus 82.2: more than 5 points lower. Saka is due back in GW19; a short absence does not justify a drop.",
+        "reason": "Comparison evidence is not HIGH. Production baseline 55.8 versus 82.2: more than 5 points lower. Saka is due back in GW19; a short absence does not justify a drop.",
         "priority_checks_failed": [
           "Comparison evidence is not HIGH.",
-          "Production baseline 55.6 versus 82.2: more than 5 points lower.",
+          "Production baseline 55.8 versus 82.2: more than 5 points lower.",
           "Saka is due back in GW19; a short absence does not justify a drop."
         ],
         "projected_points_gain": {
@@ -76117,7 +76117,7 @@
             21
           ],
           "next": 0.6,
-          "window": 0.2
+          "window": 0.1
         }
       }
     },
@@ -76909,7 +76909,7 @@
         "sample_confidence": 29.2,
         "role_evidence": "LOW",
         "floor_score": 21.7,
-        "upside_score": 39.0,
+        "upside_score": 38.9,
         "points_per_90": 3.15,
         "attack_returns_per_90": 0.13,
         "projection": {
@@ -77015,7 +77015,7 @@
         "immediate_delta": -21.2,
         "future_delta": -22.5,
         "floor_delta": -28.5,
-        "upside_delta": -12.4,
+        "upside_delta": -12.5,
         "combined_delta": -23.1,
         "confidence": "LOW",
         "preseason_guardrail": false,
@@ -78195,7 +78195,7 @@
             21
           ],
           "next": 0.9,
-          "window": 1.9
+          "window": 1.8
         }
       }
     },
@@ -79001,7 +79001,7 @@
         "attack_returns_per_90": 0.55,
         "projection": {
           "model": "calibrated-v1-2025-2026",
-          "base": 2.878,
+          "base": 2.871,
           "home": 0.351,
           "difficulty": -0.416,
           "match_minutes": 82.06,
@@ -79138,7 +79138,7 @@
             21
           ],
           "next": 0.0,
-          "window": -2.1
+          "window": -2.2
         }
       }
     },
@@ -80879,7 +80879,7 @@
         "attack_returns_per_90": 0.07,
         "projection": {
           "model": "calibrated-v1-2025-2026",
-          "base": 3.399,
+          "base": 3.394,
           "home": 0.26,
           "difficulty": -0.551,
           "match_minutes": 82.06,
@@ -81015,7 +81015,7 @@
             21
           ],
           "next": 1.5,
-          "window": 1.9
+          "window": 1.8
         }
       }
     },
@@ -81790,7 +81790,7 @@
       ],
       "intelligence": {
         "model": "v0.6.2",
-        "baseline_score": 41.5,
+        "baseline_score": 41.6,
         "fixture_score": 51.6,
         "future_fixture_score": 57.3,
         "availability_score": 100.0,
@@ -81801,7 +81801,7 @@
         "usage_score": 43.4,
         "sample_confidence": 37.9,
         "role_evidence": "LOW",
-        "floor_score": 58.6,
+        "floor_score": 58.7,
         "upside_score": 58.7,
         "points_per_90": 4.0,
         "attack_returns_per_90": 0.2,
@@ -81893,7 +81893,7 @@
         "expected_return": null,
         "expected_return_gameweek": null,
         "health_trend": "stable",
-        "roster_score": 56.3,
+        "roster_score": 56.4,
         "stash_score": 54.6,
         "recommendation": "PASS",
         "recommendation_reason": "Current value does not justify using a roster spot.",
@@ -81917,24 +81917,24 @@
         "drop_player": "Saka",
         "drop_club": "ARS",
         "position": "MID",
-        "roster_delta": 8.3,
-        "immediate_delta": 27.7,
+        "roster_delta": 8.4,
+        "immediate_delta": 27.8,
         "future_delta": -5.9,
-        "floor_delta": 10.6,
+        "floor_delta": 10.7,
         "upside_delta": -12.7,
-        "combined_delta": 8.8,
+        "combined_delta": 8.9,
         "confidence": "LOW",
         "preseason_guardrail": false,
         "true_stash_candidate": false,
         "action": "CONSIDER",
         "comparison_action": "CONSIDER",
         "policy_revision": "20261225.1",
-        "reason": "Overall improvement is below the priority threshold of 20 heuristic points. Comparison evidence is not HIGH. The move reduces four-Gameweek roster value. Production baseline 41.5 versus 82.2: more than 5 points lower. Expected minutes are below 65. Saka is due back in GW19; a short absence does not justify a drop.",
+        "reason": "Overall improvement is below the priority threshold of 20 heuristic points. Comparison evidence is not HIGH. The move reduces four-Gameweek roster value. Production baseline 41.6 versus 82.2: more than 5 points lower. Expected minutes are below 65. Saka is due back in GW19; a short absence does not justify a drop.",
         "priority_checks_failed": [
           "Overall improvement is below the priority threshold of 20 heuristic points.",
           "Comparison evidence is not HIGH.",
           "The move reduces four-Gameweek roster value.",
-          "Production baseline 41.5 versus 82.2: more than 5 points lower.",
+          "Production baseline 41.6 versus 82.2: more than 5 points lower.",
           "Expected minutes are below 65.",
           "Saka is due back in GW19; a short absence does not justify a drop."
         ],
@@ -82033,7 +82033,7 @@
       ],
       "intelligence": {
         "model": "v0.6.2",
-        "baseline_score": 48.7,
+        "baseline_score": 48.8,
         "fixture_score": 47.0,
         "future_fixture_score": 50.5,
         "availability_score": 0.0,
@@ -82044,8 +82044,8 @@
         "usage_score": 0.0,
         "sample_confidence": 54.0,
         "role_evidence": "MEDIUM",
-        "floor_score": 31.4,
-        "upside_score": 41.7,
+        "floor_score": 31.5,
+        "upside_score": 41.8,
         "points_per_90": 4.26,
         "attack_returns_per_90": 0.22,
         "projection": {
@@ -82136,8 +82136,8 @@
         "expected_return": null,
         "expected_return_gameweek": null,
         "health_trend": "stable",
-        "roster_score": 29.9,
-        "stash_score": 32.8,
+        "roster_score": 30.0,
+        "stash_score": 32.9,
         "recommendation": "PASS",
         "recommendation_reason": "Current value does not justify using a roster spot."
       },
@@ -82147,11 +82147,11 @@
         "drop_player": "Saka",
         "drop_club": "ARS",
         "position": "MID",
-        "roster_delta": -18.1,
+        "roster_delta": -18.0,
         "immediate_delta": -10.4,
-        "future_delta": -27.7,
-        "floor_delta": -16.6,
-        "upside_delta": -29.7,
+        "future_delta": -27.6,
+        "floor_delta": -16.5,
+        "upside_delta": -29.6,
         "combined_delta": -18.8,
         "confidence": "MEDIUM",
         "preseason_guardrail": false,
@@ -82159,13 +82159,13 @@
         "action": "HOLD / WATCH",
         "comparison_action": "KEEP ROSTER",
         "policy_revision": "20261225.1",
-        "reason": "Overall improvement is below the priority threshold of 20 heuristic points. Comparison evidence is not HIGH. The move reduces the projected floor. The move reduces four-Gameweek roster value. Production baseline 48.7 versus 82.2: more than 5 points lower. Incoming player is not fully available. Expected minutes are below 65. Saka is due back in GW19; a short absence does not justify a drop.",
+        "reason": "Overall improvement is below the priority threshold of 20 heuristic points. Comparison evidence is not HIGH. The move reduces the projected floor. The move reduces four-Gameweek roster value. Production baseline 48.8 versus 82.2: more than 5 points lower. Incoming player is not fully available. Expected minutes are below 65. Saka is due back in GW19; a short absence does not justify a drop.",
         "priority_checks_failed": [
           "Overall improvement is below the priority threshold of 20 heuristic points.",
           "Comparison evidence is not HIGH.",
           "The move reduces the projected floor.",
           "The move reduces four-Gameweek roster value.",
-          "Production baseline 48.7 versus 82.2: more than 5 points lower.",
+          "Production baseline 48.8 versus 82.2: more than 5 points lower.",
           "Incoming player is not fully available.",
           "Expected minutes are below 65.",
           "Saka is due back in GW19; a short absence does not justify a drop."
@@ -82267,7 +82267,7 @@
         "sample_confidence": 72.3,
         "role_evidence": "HIGH",
         "floor_score": 23.3,
-        "upside_score": 31.9,
+        "upside_score": 32.0,
         "points_per_90": 2.35,
         "attack_returns_per_90": 0.05,
         "projection": {
@@ -82386,8 +82386,8 @@
         "immediate_delta": -18.3,
         "future_delta": -23.0,
         "floor_delta": -26.9,
-        "upside_delta": -19.5,
-        "combined_delta": -22.1,
+        "upside_delta": -19.4,
+        "combined_delta": -22.0,
         "confidence": "HIGH",
         "preseason_guardrail": false,
         "true_stash_candidate": true,
@@ -82500,7 +82500,7 @@
         "sample_confidence": 53.1,
         "role_evidence": "MEDIUM",
         "floor_score": 21.6,
-        "upside_score": 43.9,
+        "upside_score": 43.8,
         "points_per_90": 2.71,
         "attack_returns_per_90": 0.15,
         "projection": {
@@ -82592,7 +82592,7 @@
         "expected_return_gameweek": null,
         "health_trend": "stable",
         "roster_score": 29.7,
-        "stash_score": 31.8,
+        "stash_score": 31.7,
         "recommendation": "PASS",
         "recommendation_reason": "Current value does not justify using a roster spot."
       },
@@ -82604,9 +82604,9 @@
         "position": "DEF",
         "roster_delta": -20.5,
         "immediate_delta": -15.3,
-        "future_delta": -17.1,
+        "future_delta": -17.2,
         "floor_delta": -28.6,
-        "upside_delta": -7.5,
+        "upside_delta": -7.6,
         "combined_delta": -18.5,
         "confidence": "MEDIUM",
         "preseason_guardrail": false,
@@ -82726,7 +82726,7 @@
         "attack_returns_per_90": 0.14,
         "projection": {
           "model": "calibrated-v1-2025-2026",
-          "base": 3.615,
+          "base": 3.634,
           "home": 0.26,
           "difficulty": -0.551,
           "match_minutes": 82.06,
@@ -84806,7 +84806,7 @@
         "attack_returns_per_90": 0.59,
         "projection": {
           "model": "calibrated-v1-2025-2026",
-          "base": 3.359,
+          "base": 3.337,
           "home": 0.26,
           "difficulty": -0.551,
           "match_minutes": 82.06,
@@ -85028,7 +85028,7 @@
       ],
       "intelligence": {
         "model": "v0.6.2",
-        "baseline_score": 45.4,
+        "baseline_score": 45.6,
         "fixture_score": 53.4,
         "future_fixture_score": 60.0,
         "availability_score": 100.0,
@@ -85039,8 +85039,8 @@
         "usage_score": 54.8,
         "sample_confidence": 49.5,
         "role_evidence": "MEDIUM",
-        "floor_score": 63.5,
-        "upside_score": 65.0,
+        "floor_score": 63.6,
+        "upside_score": 65.1,
         "points_per_90": 4.2,
         "attack_returns_per_90": 0.27,
         "projection": {
@@ -85131,8 +85131,8 @@
         "expected_return": null,
         "expected_return_gameweek": null,
         "health_trend": "stable",
-        "roster_score": 60.4,
-        "stash_score": 59.2,
+        "roster_score": 60.5,
+        "stash_score": 59.3,
         "recommendation": "PASS",
         "recommendation_reason": "Current value does not justify using a roster spot.",
         "underlying_stats": {
@@ -85155,24 +85155,24 @@
         "drop_player": "Saka",
         "drop_club": "ARS",
         "position": "MID",
-        "roster_delta": 12.4,
+        "roster_delta": 12.5,
         "immediate_delta": 33.4,
-        "future_delta": -1.3,
-        "floor_delta": 15.5,
-        "upside_delta": -6.4,
-        "combined_delta": 13.8,
+        "future_delta": -1.2,
+        "floor_delta": 15.6,
+        "upside_delta": -6.3,
+        "combined_delta": 13.9,
         "confidence": "MEDIUM",
         "preseason_guardrail": false,
         "true_stash_candidate": false,
         "action": "CONSIDER",
         "comparison_action": "SWAP NOW",
         "policy_revision": "20261225.1",
-        "reason": "Overall improvement is below the priority threshold of 20 heuristic points. Comparison evidence is not HIGH. The move reduces four-Gameweek roster value. Production baseline 45.4 versus 82.2: more than 5 points lower. Expected minutes are below 65. Saka is due back in GW19; a short absence does not justify a drop.",
+        "reason": "Overall improvement is below the priority threshold of 20 heuristic points. Comparison evidence is not HIGH. The move reduces four-Gameweek roster value. Production baseline 45.6 versus 82.2: more than 5 points lower. Expected minutes are below 65. Saka is due back in GW19; a short absence does not justify a drop.",
         "priority_checks_failed": [
           "Overall improvement is below the priority threshold of 20 heuristic points.",
           "Comparison evidence is not HIGH.",
           "The move reduces four-Gameweek roster value.",
-          "Production baseline 45.4 versus 82.2: more than 5 points lower.",
+          "Production baseline 45.6 versus 82.2: more than 5 points lower.",
           "Expected minutes are below 65.",
           "Saka is due back in GW19; a short absence does not justify a drop."
         ],
@@ -85207,7 +85207,7 @@
       "assists": 0,
       "clean_sheets": 0,
       "bonus": 0,
-      "expected_goal_involvements": "0.71",
+      "expected_goal_involvements": "0.72",
       "form": "0.5",
       "points_per_game": "1.0",
       "expected_points_next": null,
@@ -85288,7 +85288,7 @@
         "attack_returns_per_90": 0.29,
         "projection": {
           "model": "calibrated-v1-2025-2026",
-          "base": 3.602,
+          "base": 3.596,
           "home": 0.351,
           "difficulty": -0.416,
           "match_minutes": 82.06,
@@ -86425,7 +86425,7 @@
         "attack_returns_per_90": 0.3,
         "projection": {
           "model": "calibrated-v1-2025-2026",
-          "base": 3.119,
+          "base": 3.118,
           "home": 0.26,
           "difficulty": -0.551,
           "match_minutes": 82.06,
@@ -86663,7 +86663,7 @@
         "sample_confidence": 50.2,
         "role_evidence": "MEDIUM",
         "floor_score": 51.7,
-        "upside_score": 56.7,
+        "upside_score": 56.6,
         "points_per_90": 2.59,
         "attack_returns_per_90": 0.15,
         "projection": {
@@ -86782,7 +86782,7 @@
         "immediate_delta": 16.3,
         "future_delta": -2.0,
         "floor_delta": 1.5,
-        "upside_delta": 5.3,
+        "upside_delta": 5.2,
         "combined_delta": 4.8,
         "confidence": "LOW",
         "preseason_guardrail": false,
@@ -87148,7 +87148,7 @@
         "sample_confidence": 65.0,
         "role_evidence": "MEDIUM",
         "floor_score": 75.7,
-        "upside_score": 68.5,
+        "upside_score": 68.4,
         "points_per_90": 3.55,
         "attack_returns_per_90": 0.22,
         "projection": {
@@ -87267,7 +87267,7 @@
         "immediate_delta": 39.0,
         "future_delta": 14.2,
         "floor_delta": 25.5,
-        "upside_delta": 17.1,
+        "upside_delta": 17.0,
         "combined_delta": 24.1,
         "confidence": "MEDIUM",
         "preseason_guardrail": false,
@@ -87288,7 +87288,7 @@
             21
           ],
           "next": 0.0,
-          "window": -1.4
+          "window": -1.5
         }
       }
     },
@@ -87387,7 +87387,7 @@
         "sample_confidence": 64.0,
         "role_evidence": "MEDIUM",
         "floor_score": 70.6,
-        "upside_score": 57.5,
+        "upside_score": 57.4,
         "points_per_90": 2.78,
         "attack_returns_per_90": 0.06,
         "projection": {
@@ -87506,7 +87506,7 @@
         "immediate_delta": 40.9,
         "future_delta": 11.0,
         "floor_delta": 20.4,
-        "upside_delta": 6.1,
+        "upside_delta": 6.0,
         "combined_delta": 21.4,
         "confidence": "MEDIUM",
         "preseason_guardrail": false,
@@ -87527,7 +87527,7 @@
             21
           ],
           "next": 0.3,
-          "window": 1.3
+          "window": 1.2
         }
       }
     },
@@ -87626,7 +87626,7 @@
         "sample_confidence": 78.8,
         "role_evidence": "HIGH",
         "floor_score": 77.8,
-        "upside_score": 65.6,
+        "upside_score": 65.5,
         "points_per_90": 3.53,
         "attack_returns_per_90": 0.09,
         "projection": {
@@ -87745,7 +87745,7 @@
         "immediate_delta": 38.0,
         "future_delta": 17.3,
         "floor_delta": 27.6,
-        "upside_delta": 14.2,
+        "upside_delta": 14.1,
         "combined_delta": 25.3,
         "confidence": "HIGH",
         "preseason_guardrail": false,
@@ -87765,7 +87765,7 @@
             21
           ],
           "next": 0.1,
-          "window": 0.5
+          "window": 0.4
         }
       }
     },
@@ -87788,7 +87788,7 @@
       "assists": 0,
       "clean_sheets": 0,
       "bonus": 0,
-      "expected_goal_involvements": "0.03",
+      "expected_goal_involvements": "0.12",
       "form": "0.2",
       "points_per_game": "1.0",
       "expected_points_next": null,
@@ -87864,12 +87864,12 @@
         "sample_confidence": 1.9,
         "role_evidence": "LOW",
         "floor_score": 35.6,
-        "upside_score": 49.2,
+        "upside_score": 57.8,
         "points_per_90": 1.0,
-        "attack_returns_per_90": 0.06,
+        "attack_returns_per_90": 0.25,
         "projection": {
           "model": "calibrated-v1-2025-2026",
-          "base": 2.998,
+          "base": 3.025,
           "home": 0.422,
           "difficulty": -0.779,
           "match_minutes": 82.06,
@@ -87956,7 +87956,7 @@
         "expected_return_gameweek": null,
         "health_trend": "stable",
         "roster_score": 45.2,
-        "stash_score": 42.6,
+        "stash_score": 44.3,
         "recommendation": "PASS",
         "recommendation_reason": "Current value does not justify using a roster spot."
       },
@@ -87968,10 +87968,10 @@
         "position": "DEF",
         "roster_delta": -5.0,
         "immediate_delta": 8.9,
-        "future_delta": -6.3,
+        "future_delta": -4.6,
         "floor_delta": -14.6,
-        "upside_delta": -2.2,
-        "combined_delta": -2.9,
+        "upside_delta": 6.4,
+        "combined_delta": -1.7,
         "confidence": "LOW",
         "preseason_guardrail": false,
         "true_stash_candidate": false,
@@ -88539,7 +88539,7 @@
         "sample_confidence": 53.4,
         "role_evidence": "MEDIUM",
         "floor_score": 73.5,
-        "upside_score": 70.0,
+        "upside_score": 69.9,
         "points_per_90": 3.91,
         "attack_returns_per_90": 0.08,
         "projection": {
@@ -88658,7 +88658,7 @@
         "immediate_delta": 40.9,
         "future_delta": 20.1,
         "floor_delta": 23.3,
-        "upside_delta": 18.6,
+        "upside_delta": 18.5,
         "combined_delta": 26.6,
         "confidence": "MEDIUM",
         "preseason_guardrail": false,
@@ -88679,7 +88679,7 @@
             21
           ],
           "next": 0.5,
-          "window": 0.0
+          "window": -0.1
         }
       }
     },
@@ -91357,7 +91357,7 @@
         "sample_confidence": 45.9,
         "role_evidence": "MEDIUM",
         "floor_score": 58.4,
-        "upside_score": 58.6,
+        "upside_score": 58.5,
         "points_per_90": 3.41,
         "attack_returns_per_90": 0.06,
         "projection": {
@@ -91476,7 +91476,7 @@
         "immediate_delta": 22.8,
         "future_delta": 3.8,
         "floor_delta": 8.2,
-        "upside_delta": 7.2,
+        "upside_delta": 7.1,
         "combined_delta": 11.0,
         "confidence": "MEDIUM",
         "preseason_guardrail": false,
@@ -98219,12 +98219,12 @@
         "sample_confidence": 45.1,
         "role_evidence": "MEDIUM",
         "floor_score": 57.9,
-        "upside_score": 67.5,
+        "upside_score": 67.4,
         "points_per_90": 3.44,
         "attack_returns_per_90": 0.17,
         "projection": {
           "model": "calibrated-v1-2025-2026",
-          "base": 2.485,
+          "base": 2.479,
           "home": 0.422,
           "difficulty": -0.779,
           "match_minutes": 82.06,
@@ -98338,7 +98338,7 @@
         "immediate_delta": 20.9,
         "future_delta": 7.1,
         "floor_delta": 7.7,
-        "upside_delta": 16.1,
+        "upside_delta": 16.0,
         "combined_delta": 12.1,
         "confidence": "MEDIUM",
         "preseason_guardrail": false,
@@ -98677,7 +98677,7 @@
       ],
       "intelligence": {
         "model": "v0.6.2",
-        "baseline_score": 84.6,
+        "baseline_score": 83.8,
         "fixture_score": 57.0,
         "future_fixture_score": 65.4,
         "availability_score": 100.0,
@@ -98688,8 +98688,8 @@
         "usage_score": 89.5,
         "sample_confidence": 80.0,
         "role_evidence": "HIGH",
-        "floor_score": 91.0,
-        "upside_score": 80.5,
+        "floor_score": 90.6,
+        "upside_score": 80.1,
         "points_per_90": 3.94,
         "attack_returns_per_90": 0.0,
         "projection": {
@@ -98780,8 +98780,8 @@
         "expected_return": null,
         "expected_return_gameweek": null,
         "health_trend": "stable",
-        "roster_score": 82.3,
-        "stash_score": 79.8,
+        "roster_score": 82.0,
+        "stash_score": 79.5,
         "recommendation": "CLAIM",
         "recommendation_reason": "High immediate roster value and usable availability.",
         "underlying_stats": {
@@ -98804,12 +98804,12 @@
         "drop_player": "Roefs",
         "drop_club": "SUN",
         "position": "GKP",
-        "roster_delta": -0.9,
-        "immediate_delta": -3.1,
-        "future_delta": 4.5,
-        "floor_delta": -2.6,
-        "upside_delta": 3.3,
-        "combined_delta": -0.3,
+        "roster_delta": -1.2,
+        "immediate_delta": -3.2,
+        "future_delta": 4.2,
+        "floor_delta": -3.0,
+        "upside_delta": 2.9,
+        "combined_delta": -0.6,
         "confidence": "LOW",
         "preseason_guardrail": false,
         "true_stash_candidate": false,
@@ -99153,7 +99153,7 @@
         "sample_confidence": 72.1,
         "role_evidence": "HIGH",
         "floor_score": 84.0,
-        "upside_score": 69.2,
+        "upside_score": 69.1,
         "points_per_90": 4.23,
         "attack_returns_per_90": 0.09,
         "projection": {
@@ -99245,7 +99245,7 @@
         "expected_return_gameweek": null,
         "health_trend": "stable",
         "roster_score": 76.6,
-        "stash_score": 69.6,
+        "stash_score": 69.5,
         "recommendation": "WATCH",
         "recommendation_reason": "Interesting value, but not yet a clear claim signal.",
         "underlying_stats": {
@@ -99270,9 +99270,9 @@
         "position": "DEF",
         "roster_delta": 26.4,
         "immediate_delta": 41.4,
-        "future_delta": 20.7,
+        "future_delta": 20.6,
         "floor_delta": 33.8,
-        "upside_delta": 17.8,
+        "upside_delta": 17.7,
         "combined_delta": 29.4,
         "confidence": "HIGH",
         "preseason_guardrail": false,
@@ -100072,7 +100072,7 @@
         "attack_returns_per_90": 0.43,
         "projection": {
           "model": "calibrated-v1-2025-2026",
-          "base": 3.915,
+          "base": 3.946,
           "home": 0.26,
           "difficulty": -0.551,
           "match_minutes": 82.06,
@@ -102155,7 +102155,7 @@
         "attack_returns_per_90": 0.12,
         "projection": {
           "model": "calibrated-v1-2025-2026",
-          "base": 2.97,
+          "base": 2.964,
           "home": 0.26,
           "difficulty": -0.551,
           "match_minutes": 82.06,
@@ -105873,7 +105873,7 @@
         "sample_confidence": 17.4,
         "role_evidence": "LOW",
         "floor_score": 31.3,
-        "upside_score": 52.8,
+        "upside_score": 52.7,
         "points_per_90": 4.59,
         "attack_returns_per_90": 0.22,
         "projection": {
@@ -105992,7 +105992,7 @@
         "immediate_delta": -18.8,
         "future_delta": -14.9,
         "floor_delta": -18.9,
-        "upside_delta": 1.4,
+        "upside_delta": 1.3,
         "combined_delta": -16.3,
         "confidence": "LOW",
         "preseason_guardrail": false,
@@ -107443,7 +107443,7 @@
             21
           ],
           "next": 0.0,
-          "window": -1.2
+          "window": -1.3
         }
       }
     },
@@ -109410,7 +109410,7 @@
         "attack_returns_per_90": 0.45,
         "projection": {
           "model": "calibrated-v1-2025-2026",
-          "base": 3.44,
+          "base": 3.432,
           "home": 0.351,
           "difficulty": -0.416,
           "match_minutes": 82.06,
@@ -111103,7 +111103,7 @@
         "expected_return_gameweek": null,
         "health_trend": "stable",
         "roster_score": 70.9,
-        "stash_score": 65.7,
+        "stash_score": 65.6,
         "recommendation": "WATCH",
         "recommendation_reason": "Interesting value, but not yet a clear claim signal."
       },
@@ -111115,7 +111115,7 @@
         "position": "DEF",
         "roster_delta": 20.7,
         "immediate_delta": 40.5,
-        "future_delta": 16.8,
+        "future_delta": 16.7,
         "floor_delta": 24.9,
         "upside_delta": 18.1,
         "combined_delta": 25.3,
@@ -111138,7 +111138,7 @@
             21
           ],
           "next": 0.8,
-          "window": 0.9
+          "window": 0.8
         }
       }
     },
@@ -121833,7 +121833,7 @@
         "sample_confidence": 66.8,
         "role_evidence": "MEDIUM",
         "floor_score": 37.5,
-        "upside_score": 46.9,
+        "upside_score": 46.8,
         "points_per_90": 4.0,
         "attack_returns_per_90": 0.08,
         "projection": {
@@ -121925,7 +121925,7 @@
         "expected_return_gameweek": null,
         "health_trend": "stable",
         "roster_score": 37.8,
-        "stash_score": 39.8,
+        "stash_score": 39.7,
         "recommendation": "PASS",
         "recommendation_reason": "Current value does not justify using a roster spot."
       }
@@ -122614,7 +122614,7 @@
         "sample_confidence": 50.0,
         "role_evidence": "MEDIUM",
         "floor_score": 31.0,
-        "upside_score": 43.8,
+        "upside_score": 43.7,
         "points_per_90": 3.11,
         "attack_returns_per_90": 0.13,
         "projection": {
@@ -124197,7 +124197,7 @@
         "sample_confidence": 77.7,
         "role_evidence": "HIGH",
         "floor_score": 38.3,
-        "upside_score": 55.7,
+        "upside_score": 55.6,
         "points_per_90": 4.24,
         "attack_returns_per_90": 0.24,
         "projection": {
@@ -124289,7 +124289,7 @@
         "expected_return_gameweek": null,
         "health_trend": "stable",
         "roster_score": 36.4,
-        "stash_score": 41.6,
+        "stash_score": 41.5,
         "recommendation": "PASS",
         "recommendation_reason": "Current value does not justify using a roster spot.",
         "underlying_stats": {
@@ -124820,7 +124820,7 @@
         "sample_confidence": 73.3,
         "role_evidence": "HIGH",
         "floor_score": 32.1,
-        "upside_score": 43.8,
+        "upside_score": 43.7,
         "points_per_90": 3.54,
         "attack_returns_per_90": 0.11,
         "projection": {
@@ -124912,7 +124912,7 @@
         "expected_return_gameweek": null,
         "health_trend": "stable",
         "roster_score": 33.3,
-        "stash_score": 33.3,
+        "stash_score": 33.2,
         "recommendation": "PASS",
         "recommendation_reason": "Current value does not justify using a roster spot."
       }
@@ -126958,7 +126958,7 @@
         "sample_confidence": 51.9,
         "role_evidence": "MEDIUM",
         "floor_score": 57.9,
-        "upside_score": 63.5,
+        "upside_score": 63.4,
         "points_per_90": 4.72,
         "attack_returns_per_90": 0.15,
         "projection": {
@@ -127163,7 +127163,7 @@
         "sample_confidence": 72.9,
         "role_evidence": "HIGH",
         "floor_score": 61.8,
-        "upside_score": 59.1,
+        "upside_score": 59.0,
         "points_per_90": 4.26,
         "attack_returns_per_90": 0.12,
         "projection": {
@@ -127255,7 +127255,7 @@
         "expected_return_gameweek": null,
         "health_trend": "stable",
         "roster_score": 57.2,
-        "stash_score": 52.1,
+        "stash_score": 52.0,
         "recommendation": "PASS",
         "recommendation_reason": "Current value does not justify using a roster spot.",
         "underlying_stats": {
@@ -127368,7 +127368,7 @@
         "sample_confidence": 71.5,
         "role_evidence": "HIGH",
         "floor_score": 45.7,
-        "upside_score": 49.2,
+        "upside_score": 49.1,
         "points_per_90": 3.1,
         "attack_returns_per_90": 0.15,
         "projection": {
@@ -128367,7 +128367,7 @@
         "sample_confidence": 84.8,
         "role_evidence": "HIGH",
         "floor_score": 39.4,
-        "upside_score": 45.5,
+        "upside_score": 45.4,
         "points_per_90": 3.94,
         "attack_returns_per_90": 0.1,
         "projection": {
@@ -129135,7 +129135,7 @@
         "sample_confidence": 65.1,
         "role_evidence": "MEDIUM",
         "floor_score": 37.5,
-        "upside_score": 50.6,
+        "upside_score": 50.5,
         "points_per_90": 4.4,
         "attack_returns_per_90": 0.1,
         "projection": {
@@ -129725,7 +129725,7 @@
       ],
       "intelligence": {
         "model": "v0.6.2",
-        "baseline_score": 32.4,
+        "baseline_score": 32.5,
         "fixture_score": 56.4,
         "future_fixture_score": 54.6,
         "availability_score": 0.0,
@@ -129736,8 +129736,8 @@
         "usage_score": 0.0,
         "sample_confidence": 5.9,
         "role_evidence": "LOW",
-        "floor_score": 21.7,
-        "upside_score": 31.6,
+        "floor_score": 21.8,
+        "upside_score": 31.7,
         "points_per_90": 4.25,
         "attack_returns_per_90": 0.0,
         "projection": {
@@ -130522,7 +130522,7 @@
         "sample_confidence": 61.4,
         "role_evidence": "MEDIUM",
         "floor_score": 26.6,
-        "upside_score": 52.6,
+        "upside_score": 52.5,
         "points_per_90": 2.84,
         "attack_returns_per_90": 0.13,
         "projection": {
@@ -132289,7 +132289,7 @@
       ],
       "intelligence": {
         "model": "v0.6.2",
-        "baseline_score": 51.9,
+        "baseline_score": 52.1,
         "fixture_score": 53.4,
         "future_fixture_score": 60.0,
         "availability_score": 0.0,
@@ -132300,8 +132300,8 @@
         "usage_score": 0.0,
         "sample_confidence": 55.9,
         "role_evidence": "MEDIUM",
-        "floor_score": 33.2,
-        "upside_score": 50.8,
+        "floor_score": 33.3,
+        "upside_score": 50.9,
         "points_per_90": 4.21,
         "attack_returns_per_90": 0.27,
         "projection": {
@@ -132397,7 +132397,7 @@
         "expected_return_gameweek": 21,
         "health_trend": "stable",
         "roster_score": 32.7,
-        "stash_score": 43.7,
+        "stash_score": 43.8,
         "recommendation": "PASS",
         "recommendation_reason": "Current value does not justify using a roster spot."
       }
@@ -133457,7 +133457,7 @@
         "sample_confidence": 60.0,
         "role_evidence": "MEDIUM",
         "floor_score": 33.4,
-        "upside_score": 54.7,
+        "upside_score": 54.6,
         "points_per_90": 4.07,
         "attack_returns_per_90": 0.16,
         "projection": {
@@ -134033,7 +134033,7 @@
         "sample_confidence": 56.9,
         "role_evidence": "MEDIUM",
         "floor_score": 28.3,
-        "upside_score": 47.4,
+        "upside_score": 47.3,
         "points_per_90": 3.42,
         "attack_returns_per_90": 0.17,
         "projection": {
@@ -134418,7 +134418,7 @@
       ],
       "intelligence": {
         "model": "v0.6.2",
-        "baseline_score": 44.2,
+        "baseline_score": 44.3,
         "fixture_score": 47.0,
         "future_fixture_score": 50.5,
         "availability_score": 0.0,
@@ -134429,8 +134429,8 @@
         "usage_score": 0.0,
         "sample_confidence": 38.7,
         "role_evidence": "LOW",
-        "floor_score": 28.9,
-        "upside_score": 42.7,
+        "floor_score": 29.0,
+        "upside_score": 42.8,
         "points_per_90": 4.22,
         "attack_returns_per_90": 0.31,
         "projection": {
@@ -134522,7 +134522,7 @@
         "expected_return_gameweek": null,
         "health_trend": "stable",
         "roster_score": 28.3,
-        "stash_score": 31.6,
+        "stash_score": 31.7,
         "recommendation": "PASS",
         "recommendation_reason": "Current value does not justify using a roster spot."
       }
@@ -134814,7 +134814,7 @@
         "sample_confidence": 29.2,
         "role_evidence": "LOW",
         "floor_score": 21.7,
-        "upside_score": 39.0,
+        "upside_score": 38.9,
         "points_per_90": 3.15,
         "attack_returns_per_90": 0.13,
         "projection": {
@@ -135809,7 +135809,7 @@
       ],
       "intelligence": {
         "model": "v0.6.2",
-        "baseline_score": 48.7,
+        "baseline_score": 48.8,
         "fixture_score": 47.0,
         "future_fixture_score": 50.5,
         "availability_score": 0.0,
@@ -135820,8 +135820,8 @@
         "usage_score": 0.0,
         "sample_confidence": 54.0,
         "role_evidence": "MEDIUM",
-        "floor_score": 31.4,
-        "upside_score": 41.7,
+        "floor_score": 31.5,
+        "upside_score": 41.8,
         "points_per_90": 4.26,
         "attack_returns_per_90": 0.22,
         "projection": {
@@ -135912,8 +135912,8 @@
         "expected_return": null,
         "expected_return_gameweek": null,
         "health_trend": "stable",
-        "roster_score": 29.9,
-        "stash_score": 32.8,
+        "roster_score": 30.0,
+        "stash_score": 32.9,
         "recommendation": "PASS",
         "recommendation_reason": "Current value does not justify using a roster spot."
       }
@@ -136013,7 +136013,7 @@
         "sample_confidence": 72.3,
         "role_evidence": "HIGH",
         "floor_score": 23.3,
-        "upside_score": 31.9,
+        "upside_score": 32.0,
         "points_per_90": 2.35,
         "attack_returns_per_90": 0.05,
         "projection": {
@@ -136218,7 +136218,7 @@
         "sample_confidence": 53.1,
         "role_evidence": "MEDIUM",
         "floor_score": 21.6,
-        "upside_score": 43.9,
+        "upside_score": 43.8,
         "points_per_90": 2.71,
         "attack_returns_per_90": 0.15,
         "projection": {
@@ -136310,7 +136310,7 @@
         "expected_return_gameweek": null,
         "health_trend": "stable",
         "roster_score": 29.7,
-        "stash_score": 31.8,
+        "stash_score": 31.7,
         "recommendation": "PASS",
         "recommendation_reason": "Current value does not justify using a roster spot."
       }
@@ -139367,7 +139367,7 @@
         "sample_confidence": 17.4,
         "role_evidence": "LOW",
         "floor_score": 31.3,
-        "upside_score": 52.8,
+        "upside_score": 52.7,
         "points_per_90": 4.59,
         "attack_returns_per_90": 0.22,
         "projection": {
@@ -141327,7 +141327,7 @@
       "assists": 1,
       "clean_sheets": 5,
       "bonus": 3,
-      "expected_goal_involvements": "2.14",
+      "expected_goal_involvements": "2.13",
       "form": "1.7",
       "points_per_game": "2.9",
       "expected_points_next": null,
@@ -141403,12 +141403,12 @@
         "sample_confidence": 87.2,
         "role_evidence": "HIGH",
         "floor_score": 34.8,
-        "upside_score": 48.2,
+        "upside_score": 48.0,
         "points_per_90": 3.14,
-        "attack_returns_per_90": 0.1,
+        "attack_returns_per_90": 0.09,
         "projection": {
           "model": "calibrated-v1-2025-2026",
-          "base": 3.231,
+          "base": 3.222,
           "home": 0.422,
           "difficulty": -0.779,
           "match_minutes": 82.06,
@@ -141499,7 +141499,7 @@
         "expected_return_gameweek": 19,
         "health_trend": "stable",
         "roster_score": 36.6,
-        "stash_score": 43.6,
+        "stash_score": 43.5,
         "recommendation": "WATCH",
         "recommendation_reason": "Owned by another manager; monitor for a future drop or status change.",
         "underlying_stats": {
@@ -142013,7 +142013,7 @@
         "sample_confidence": 70.0,
         "role_evidence": "HIGH",
         "floor_score": 80.1,
-        "upside_score": 69.0,
+        "upside_score": 68.9,
         "points_per_90": 5.26,
         "attack_returns_per_90": 0.13,
         "projection": {
@@ -142411,7 +142411,7 @@
       ],
       "intelligence": {
         "model": "v0.6.2",
-        "baseline_score": 51.2,
+        "baseline_score": 51.4,
         "fixture_score": 69.0,
         "future_fixture_score": 73.4,
         "availability_score": 75.0,
@@ -142422,8 +142422,8 @@
         "usage_score": 41.8,
         "sample_confidence": 55.0,
         "role_evidence": "MEDIUM",
-        "floor_score": 58.1,
-        "upside_score": 64.6,
+        "floor_score": 58.2,
+        "upside_score": 64.7,
         "points_per_90": 4.21,
         "attack_returns_per_90": 0.56,
         "projection": {
@@ -142515,7 +142515,7 @@
         "expected_return_gameweek": null,
         "health_trend": "stable",
         "roster_score": 58.9,
-        "stash_score": 53.6,
+        "stash_score": 53.7,
         "recommendation": "WATCH",
         "recommendation_reason": "Owned by another manager; monitor for a future drop or status change.",
         "underlying_stats": {
@@ -142624,7 +142624,7 @@
         "return_fixture": null,
         "post_return_fixture_score": null,
         "stash_fixture_score": 34.7,
-        "stash_score": 52.1,
+        "stash_score": 52.0,
         "recommendation": "PASS",
         "recommendation_reason": "Current value does not justify using a roster spot.",
         "waiver_action": "CONSIDER",
@@ -142654,7 +142654,7 @@
         "recommendation_reason": "Current value does not justify using a roster spot.",
         "waiver_action": "CONSIDER",
         "drop_player": "Virgil",
-        "combined_delta": 5.7,
+        "combined_delta": 5.6,
         "confidence": "MEDIUM",
         "transfer_intel": null
       },
@@ -143005,14 +143005,14 @@
         "position": "DEF",
         "roster_value": 85.9,
         "next_start_score": 91.6,
-        "average_schedule_score": 75.9,
+        "average_schedule_score": 75.8,
         "role_evidence": "HIGH",
         "availability_now": 100.0,
         "signal": "STRONG RUN",
         "weeks": [
           {
             "gameweek": 18,
-            "schedule_score": 83.4,
+            "schedule_score": 83.3,
             "fixture": "NFO (H)",
             "difficulty": 2.0,
             "fixture_count": 1
@@ -143026,14 +143026,14 @@
           },
           {
             "gameweek": 20,
-            "schedule_score": 73.4,
+            "schedule_score": 73.3,
             "fixture": "MUN (A)",
             "difficulty": 3.0,
             "fixture_count": 1
           },
           {
             "gameweek": 21,
-            "schedule_score": 83.4,
+            "schedule_score": 83.3,
             "fixture": "FUL (H)",
             "difficulty": 2.0,
             "fixture_count": 1
@@ -145917,7 +145917,7 @@
           "sample_confidence": 83.0,
           "role_evidence": "HIGH",
           "floor_score": 97.2,
-          "upside_score": 86.7,
+          "upside_score": 86.6,
           "points_per_90": 5.54,
           "attack_returns_per_90": 0.18,
           "projection": {
@@ -146033,7 +146033,7 @@
           "expected_minutes": 90.0,
           "next_fixture": 80.0,
           "floor": 97.2,
-          "upside": 86.7,
+          "upside": 86.6,
           "sample_confidence": 83.0,
           "role_evidence": "HIGH",
           "evidence_factor": 0.983,
@@ -146135,12 +146135,12 @@
           "sample_confidence": 87.2,
           "role_evidence": "HIGH",
           "floor_score": 92.9,
-          "upside_score": 78.9,
+          "upside_score": 78.8,
           "points_per_90": 4.44,
           "attack_returns_per_90": 0.16,
           "projection": {
             "model": "calibrated-v1-2025-2026",
-            "base": 3.434,
+            "base": 3.43,
             "home": 0.422,
             "difficulty": -0.779,
             "match_minutes": 82.06,
@@ -146227,7 +146227,7 @@
           "expected_return_gameweek": null,
           "health_trend": "stable",
           "roster_score": 85.9,
-          "stash_score": 78.2,
+          "stash_score": 78.1,
           "recommendation": "HOLD",
           "recommendation_reason": "Strong medium-term value relative to the current pool.",
           "underlying_stats": {
@@ -146251,7 +146251,7 @@
           "expected_minutes": 90.0,
           "next_fixture": 80.0,
           "floor": 92.9,
-          "upside": 78.9,
+          "upside": 78.8,
           "sample_confidence": 87.2,
           "role_evidence": "HIGH",
           "evidence_factor": 0.987,
@@ -146353,7 +146353,7 @@
           "sample_confidence": 85.0,
           "role_evidence": "HIGH",
           "floor_score": 95.7,
-          "upside_score": 85.8,
+          "upside_score": 85.7,
           "points_per_90": 6.31,
           "attack_returns_per_90": 0.17,
           "projection": {
@@ -146445,7 +146445,7 @@
           "expected_return_gameweek": null,
           "health_trend": "stable",
           "roster_score": 87.2,
-          "stash_score": 83.4,
+          "stash_score": 83.3,
           "recommendation": "HOLD",
           "recommendation_reason": "Strong medium-term value relative to the current pool.",
           "underlying_stats": {
@@ -146469,7 +146469,7 @@
           "expected_minutes": 80.0,
           "next_fixture": 60.0,
           "floor": 95.7,
-          "upside": 85.8,
+          "upside": 85.7,
           "sample_confidence": 85.0,
           "role_evidence": "HIGH",
           "evidence_factor": 0.985,
@@ -146794,7 +146794,7 @@
           "attack_returns_per_90": 0.6,
           "projection": {
             "model": "calibrated-v1-2025-2026",
-            "base": 4.063,
+            "base": 4.062,
             "home": 0.26,
             "difficulty": -0.551,
             "match_minutes": 82.06,
@@ -148023,7 +148023,7 @@
         "assists": 1,
         "clean_sheets": 5,
         "bonus": 2,
-        "expected_goal_involvements": "5.03",
+        "expected_goal_involvements": "5.06",
         "form": "1.7",
         "points_per_game": "2.4",
         "expected_points_next": null,
@@ -148104,7 +148104,7 @@
           "attack_returns_per_90": 0.32,
           "projection": {
             "model": "calibrated-v1-2025-2026",
-            "base": 3.955,
+            "base": 3.972,
             "home": 0.351,
             "difficulty": -0.416,
             "match_minutes": 82.06,
@@ -148950,7 +148950,7 @@
         "expected_minutes": 90.0,
         "next_fixture": 80.0,
         "floor": 97.2,
-        "upside": 86.7,
+        "upside": 86.6,
         "sample_confidence": 83.0,
         "role_evidence": "HIGH",
         "evidence_factor": 0.983,
@@ -148998,7 +148998,7 @@
         "expected_minutes": 90.0,
         "next_fixture": 80.0,
         "floor": 92.9,
-        "upside": 78.9,
+        "upside": 78.8,
         "sample_confidence": 87.2,
         "role_evidence": "HIGH",
         "evidence_factor": 0.987,
@@ -149034,7 +149034,7 @@
         "expected_minutes": 80.0,
         "next_fixture": 60.0,
         "floor": 95.7,
-        "upside": 85.8,
+        "upside": 85.7,
         "sample_confidence": 85.0,
         "role_evidence": "HIGH",
         "evidence_factor": 0.985,
@@ -149372,7 +149372,7 @@
         "projection": {
           "total": 38.1,
           "range_low": 22.8,
-          "range_high": 53.5,
+          "range_high": 53.4,
           "players": [
             {
               "player_id": 566,
@@ -149382,7 +149382,7 @@
               "projection_model": "calibrated-v1-2025-2026",
               "previous_model_points": 3.2,
               "range_low": 2.2,
-              "range_high": 5.0,
+              "range_high": 4.9,
               "points_per_90": 3.29,
               "expected_minutes": 80.0,
               "fixture_count": 1,
@@ -150010,7 +150010,7 @@
             "sample_confidence": 83.0,
             "role_evidence": "HIGH",
             "floor_score": 97.2,
-            "upside_score": 86.7,
+            "upside_score": 86.6,
             "points_per_90": 5.54,
             "attack_returns_per_90": 0.18,
             "projection": {
@@ -150126,7 +150126,7 @@
             "expected_minutes": 90.0,
             "next_fixture": 80.0,
             "floor": 97.2,
-            "upside": 86.7,
+            "upside": 86.6,
             "sample_confidence": 83.0,
             "role_evidence": "HIGH",
             "evidence_factor": 0.983,
@@ -150228,12 +150228,12 @@
             "sample_confidence": 87.2,
             "role_evidence": "HIGH",
             "floor_score": 92.9,
-            "upside_score": 78.9,
+            "upside_score": 78.8,
             "points_per_90": 4.44,
             "attack_returns_per_90": 0.16,
             "projection": {
               "model": "calibrated-v1-2025-2026",
-              "base": 3.434,
+              "base": 3.43,
               "home": 0.422,
               "difficulty": -0.779,
               "match_minutes": 82.06,
@@ -150320,7 +150320,7 @@
             "expected_return_gameweek": null,
             "health_trend": "stable",
             "roster_score": 85.9,
-            "stash_score": 78.2,
+            "stash_score": 78.1,
             "recommendation": "HOLD",
             "recommendation_reason": "Strong medium-term value relative to the current pool.",
             "underlying_stats": {
@@ -150344,7 +150344,7 @@
             "expected_minutes": 90.0,
             "next_fixture": 80.0,
             "floor": 92.9,
-            "upside": 78.9,
+            "upside": 78.8,
             "sample_confidence": 87.2,
             "role_evidence": "HIGH",
             "evidence_factor": 0.987,
@@ -150446,7 +150446,7 @@
             "sample_confidence": 85.0,
             "role_evidence": "HIGH",
             "floor_score": 95.7,
-            "upside_score": 85.8,
+            "upside_score": 85.7,
             "points_per_90": 6.31,
             "attack_returns_per_90": 0.17,
             "projection": {
@@ -150538,7 +150538,7 @@
             "expected_return_gameweek": null,
             "health_trend": "stable",
             "roster_score": 87.2,
-            "stash_score": 83.4,
+            "stash_score": 83.3,
             "recommendation": "HOLD",
             "recommendation_reason": "Strong medium-term value relative to the current pool.",
             "underlying_stats": {
@@ -150562,7 +150562,7 @@
             "expected_minutes": 80.0,
             "next_fixture": 60.0,
             "floor": 95.7,
-            "upside": 85.8,
+            "upside": 85.7,
             "sample_confidence": 85.0,
             "role_evidence": "HIGH",
             "evidence_factor": 0.985,
@@ -150887,7 +150887,7 @@
             "attack_returns_per_90": 0.6,
             "projection": {
               "model": "calibrated-v1-2025-2026",
-              "base": 4.063,
+              "base": 4.062,
               "home": 0.26,
               "difficulty": -0.551,
               "match_minutes": 82.06,
@@ -152116,7 +152116,7 @@
           "assists": 1,
           "clean_sheets": 5,
           "bonus": 2,
-          "expected_goal_involvements": "5.03",
+          "expected_goal_involvements": "5.06",
           "form": "1.7",
           "points_per_game": "2.4",
           "expected_points_next": null,
@@ -152197,7 +152197,7 @@
             "attack_returns_per_90": 0.32,
             "projection": {
               "model": "calibrated-v1-2025-2026",
-              "base": 3.955,
+              "base": 3.972,
               "home": 0.351,
               "difficulty": -0.416,
               "match_minutes": 82.06,
@@ -153043,7 +153043,7 @@
           "expected_minutes": 90.0,
           "next_fixture": 80.0,
           "floor": 97.2,
-          "upside": 86.7,
+          "upside": 86.6,
           "sample_confidence": 83.0,
           "role_evidence": "HIGH",
           "evidence_factor": 0.983,
@@ -153091,7 +153091,7 @@
           "expected_minutes": 90.0,
           "next_fixture": 80.0,
           "floor": 92.9,
-          "upside": 78.9,
+          "upside": 78.8,
           "sample_confidence": 87.2,
           "role_evidence": "HIGH",
           "evidence_factor": 0.987,
@@ -153127,7 +153127,7 @@
           "expected_minutes": 80.0,
           "next_fixture": 60.0,
           "floor": 95.7,
-          "upside": 85.8,
+          "upside": 85.7,
           "sample_confidence": 85.0,
           "role_evidence": "HIGH",
           "evidence_factor": 0.985,
@@ -153259,7 +153259,7 @@
             "attack_returns_per_90": 0.0,
             "projection": {
               "model": "calibrated-v1-2025-2026",
-              "base": 3.131,
+              "base": 3.127,
               "home": 0.266,
               "difficulty": -0.631,
               "match_minutes": 82.06,
@@ -153472,7 +153472,7 @@
             "sample_confidence": 83.0,
             "role_evidence": "HIGH",
             "floor_score": 87.6,
-            "upside_score": 70.6,
+            "upside_score": 70.5,
             "points_per_90": 4.1,
             "attack_returns_per_90": 0.14,
             "projection": {
@@ -153588,7 +153588,7 @@
             "expected_minutes": 88.9,
             "next_fixture": 80.0,
             "floor": 87.6,
-            "upside": 70.6,
+            "upside": 70.5,
             "sample_confidence": 83.0,
             "role_evidence": "HIGH",
             "evidence_factor": 0.983,
@@ -153690,7 +153690,7 @@
             "sample_confidence": 85.0,
             "role_evidence": "HIGH",
             "floor_score": 90.9,
-            "upside_score": 72.8,
+            "upside_score": 72.7,
             "points_per_90": 4.68,
             "attack_returns_per_90": 0.07,
             "projection": {
@@ -153806,7 +153806,7 @@
             "expected_minutes": 80.0,
             "next_fixture": 60.0,
             "floor": 90.9,
-            "upside": 72.8,
+            "upside": 72.7,
             "sample_confidence": 85.0,
             "role_evidence": "HIGH",
             "evidence_factor": 0.985,
@@ -153908,7 +153908,7 @@
             "sample_confidence": 87.2,
             "role_evidence": "HIGH",
             "floor_score": 92.0,
-            "upside_score": 74.2,
+            "upside_score": 74.1,
             "points_per_90": 4.71,
             "attack_returns_per_90": 0.1,
             "projection": {
@@ -154000,7 +154000,7 @@
             "expected_return_gameweek": null,
             "health_trend": "stable",
             "roster_score": 82.7,
-            "stash_score": 75.6,
+            "stash_score": 75.5,
             "recommendation": "WATCH",
             "recommendation_reason": "Owned by another manager; monitor for a future drop or status change.",
             "underlying_stats": {
@@ -154024,7 +154024,7 @@
             "expected_minutes": 75.2,
             "next_fixture": 60.0,
             "floor": 92.0,
-            "upside": 74.2,
+            "upside": 74.1,
             "sample_confidence": 87.2,
             "role_evidence": "HIGH",
             "evidence_factor": 0.987,
@@ -154126,7 +154126,7 @@
             "sample_confidence": 65.0,
             "role_evidence": "MEDIUM",
             "floor_score": 88.7,
-            "upside_score": 76.2,
+            "upside_score": 76.3,
             "points_per_90": 5.19,
             "attack_returns_per_90": 0.05,
             "projection": {
@@ -154242,7 +154242,7 @@
             "expected_minutes": 77.7,
             "next_fixture": 60.0,
             "floor": 88.7,
-            "upside": 76.2,
+            "upside": 76.3,
             "sample_confidence": 65.0,
             "role_evidence": "MEDIUM",
             "evidence_factor": 0.965,
@@ -155003,7 +155003,7 @@
             "attack_returns_per_90": 0.21,
             "projection": {
               "model": "calibrated-v1-2025-2026",
-              "base": 3.851,
+              "base": 3.85,
               "home": 0.26,
               "difficulty": -0.551,
               "match_minutes": 82.06,
@@ -156228,17 +156228,17 @@
         "chance_next_round": null,
         "news": "",
         "news_added": null,
-        "event_points": 9,
-        "total_points": 70,
+        "event_points": 10,
+        "total_points": 71,
         "minutes": 1530,
         "starts": 17,
         "goals_scored": 0,
         "assists": 0,
         "clean_sheets": 7,
-        "bonus": 4,
+        "bonus": 5,
         "expected_goal_involvements": "0.00",
-        "form": "3.8",
-        "points_per_game": "4.1",
+        "form": "4.0",
+        "points_per_game": "4.2",
         "expected_points_next": null,
         "fixtures": [
           {
@@ -156300,7 +156300,7 @@
         ],
         "intelligence": {
           "model": "v0.6.2",
-          "baseline_score": 82.6,
+          "baseline_score": 83.4,
           "fixture_score": 47.0,
           "future_fixture_score": 50.5,
           "availability_score": 100.0,
@@ -156311,13 +156311,13 @@
           "usage_score": 96.8,
           "sample_confidence": 77.5,
           "role_evidence": "HIGH",
-          "floor_score": 92.1,
-          "upside_score": 67.0,
-          "points_per_90": 3.93,
+          "floor_score": 92.5,
+          "upside_score": 67.4,
+          "points_per_90": 3.98,
           "attack_returns_per_90": 0.0,
           "projection": {
             "model": "calibrated-v1-2025-2026",
-            "base": 3.492,
+            "base": 3.505,
             "home": 0.266,
             "difficulty": -0.631,
             "match_minutes": 82.06,
@@ -156403,8 +156403,8 @@
           "expected_return": null,
           "expected_return_gameweek": null,
           "health_trend": "stable",
-          "roster_score": 80.6,
-          "stash_score": 73.0,
+          "roster_score": 80.9,
+          "stash_score": 73.3,
           "recommendation": "WATCH",
           "recommendation_reason": "Owned by another manager; monitor for a future drop or status change.",
           "underlying_stats": {
@@ -156423,12 +156423,12 @@
         },
         "selection": {
           "role": "RESERVE GKP",
-          "start_score": 80.8,
+          "start_score": 80.9,
           "availability": 100.0,
           "expected_minutes": 87.0,
           "next_fixture": 40.0,
-          "floor": 92.1,
-          "upside": 67.0,
+          "floor": 92.5,
+          "upside": 67.4,
           "sample_confidence": 77.5,
           "role_evidence": "HIGH",
           "evidence_factor": 0.978,
@@ -156442,7 +156442,7 @@
           "expected_minutes": 80.0,
           "next_fixture": 60.0,
           "floor": 90.9,
-          "upside": 72.8,
+          "upside": 72.7,
           "sample_confidence": 85.0,
           "role_evidence": "HIGH",
           "evidence_factor": 0.985,
@@ -156466,7 +156466,7 @@
           "expected_minutes": 75.2,
           "next_fixture": 60.0,
           "floor": 92.0,
-          "upside": 74.2,
+          "upside": 74.1,
           "sample_confidence": 87.2,
           "role_evidence": "HIGH",
           "evidence_factor": 0.987,
@@ -156538,7 +156538,7 @@
           "expected_minutes": 77.7,
           "next_fixture": 60.0,
           "floor": 88.7,
-          "upside": 76.2,
+          "upside": 76.3,
           "sample_confidence": 65.0,
           "role_evidence": "MEDIUM",
           "evidence_factor": 0.965,
@@ -156581,12 +156581,12 @@
           "selection_blocked": false
         },
         "496": {
-          "start_score": 80.8,
+          "start_score": 80.9,
           "availability": 100.0,
           "expected_minutes": 87.0,
           "next_fixture": 40.0,
-          "floor": 92.1,
-          "upside": 67.0,
+          "floor": 92.5,
+          "upside": 67.4,
           "sample_confidence": 77.5,
           "role_evidence": "HIGH",
           "evidence_factor": 0.978,
@@ -156610,7 +156610,7 @@
           "expected_minutes": 88.9,
           "next_fixture": 80.0,
           "floor": 87.6,
-          "upside": 70.6,
+          "upside": 70.5,
           "sample_confidence": 83.0,
           "role_evidence": "HIGH",
           "evidence_factor": 0.983,
@@ -156719,7 +156719,7 @@
           "sample_confidence": 85.0,
           "role_evidence": "HIGH",
           "floor_score": 90.9,
-          "upside_score": 72.8,
+          "upside_score": 72.7,
           "points_per_90": 4.68,
           "attack_returns_per_90": 0.07,
           "projection": {
@@ -156929,7 +156929,7 @@
           "attack_returns_per_90": 0.21,
           "projection": {
             "model": "calibrated-v1-2025-2026",
-            "base": 3.851,
+            "base": 3.85,
             "home": 0.26,
             "difficulty": -0.551,
             "match_minutes": 82.06,
@@ -157129,7 +157129,7 @@
           "sample_confidence": 87.2,
           "role_evidence": "HIGH",
           "floor_score": 92.0,
-          "upside_score": 74.2,
+          "upside_score": 74.1,
           "points_per_90": 4.71,
           "attack_returns_per_90": 0.1,
           "projection": {
@@ -157221,7 +157221,7 @@
           "expected_return_gameweek": null,
           "health_trend": "stable",
           "roster_score": 82.7,
-          "stash_score": 75.6,
+          "stash_score": 75.5,
           "recommendation": "WATCH",
           "recommendation_reason": "Owned by another manager; monitor for a future drop or status change.",
           "underlying_stats": {
@@ -158359,7 +158359,7 @@
           "sample_confidence": 65.0,
           "role_evidence": "MEDIUM",
           "floor_score": 88.7,
-          "upside_score": 76.2,
+          "upside_score": 76.3,
           "points_per_90": 5.19,
           "attack_returns_per_90": 0.05,
           "projection": {
@@ -158774,7 +158774,7 @@
           "attack_returns_per_90": 0.0,
           "projection": {
             "model": "calibrated-v1-2025-2026",
-            "base": 3.131,
+            "base": 3.127,
             "home": 0.266,
             "difficulty": -0.631,
             "match_minutes": 82.06,
@@ -159095,17 +159095,17 @@
         "chance_next_round": null,
         "news": "",
         "news_added": null,
-        "event_points": 9,
-        "total_points": 70,
+        "event_points": 10,
+        "total_points": 71,
         "minutes": 1530,
         "starts": 17,
         "goals_scored": 0,
         "assists": 0,
         "clean_sheets": 7,
-        "bonus": 4,
+        "bonus": 5,
         "expected_goal_involvements": "0.00",
-        "form": "3.8",
-        "points_per_game": "4.1",
+        "form": "4.0",
+        "points_per_game": "4.2",
         "expected_points_next": null,
         "fixtures": [
           {
@@ -159167,7 +159167,7 @@
         ],
         "intelligence": {
           "model": "v0.6.2",
-          "baseline_score": 82.6,
+          "baseline_score": 83.4,
           "fixture_score": 47.0,
           "future_fixture_score": 50.5,
           "availability_score": 100.0,
@@ -159178,13 +159178,13 @@
           "usage_score": 96.8,
           "sample_confidence": 77.5,
           "role_evidence": "HIGH",
-          "floor_score": 92.1,
-          "upside_score": 67.0,
-          "points_per_90": 3.93,
+          "floor_score": 92.5,
+          "upside_score": 67.4,
+          "points_per_90": 3.98,
           "attack_returns_per_90": 0.0,
           "projection": {
             "model": "calibrated-v1-2025-2026",
-            "base": 3.492,
+            "base": 3.505,
             "home": 0.266,
             "difficulty": -0.631,
             "match_minutes": 82.06,
@@ -159270,8 +159270,8 @@
           "expected_return": null,
           "expected_return_gameweek": null,
           "health_trend": "stable",
-          "roster_score": 80.6,
-          "stash_score": 73.0,
+          "roster_score": 80.9,
+          "stash_score": 73.3,
           "recommendation": "WATCH",
           "recommendation_reason": "Owned by another manager; monitor for a future drop or status change.",
           "underlying_stats": {
@@ -159589,7 +159589,7 @@
           "sample_confidence": 83.0,
           "role_evidence": "HIGH",
           "floor_score": 87.6,
-          "upside_score": 70.6,
+          "upside_score": 70.5,
           "points_per_90": 4.1,
           "attack_returns_per_90": 0.14,
           "projection": {
@@ -160314,7 +160314,7 @@
           "sample_confidence": 83.0,
           "role_evidence": "HIGH",
           "floor_score": 97.2,
-          "upside_score": 86.7,
+          "upside_score": 86.6,
           "points_per_90": 5.54,
           "attack_returns_per_90": 0.18,
           "projection": {
@@ -160521,7 +160521,7 @@
           "sample_confidence": 85.0,
           "role_evidence": "HIGH",
           "floor_score": 95.7,
-          "upside_score": 85.8,
+          "upside_score": 85.7,
           "points_per_90": 6.31,
           "attack_returns_per_90": 0.17,
           "projection": {
@@ -160613,7 +160613,7 @@
           "expected_return_gameweek": null,
           "health_trend": "stable",
           "roster_score": 87.2,
-          "stash_score": 83.4,
+          "stash_score": 83.3,
           "recommendation": "HOLD",
           "recommendation_reason": "Strong medium-term value relative to the current pool.",
           "underlying_stats": {
@@ -160728,12 +160728,12 @@
           "sample_confidence": 87.2,
           "role_evidence": "HIGH",
           "floor_score": 92.9,
-          "upside_score": 78.9,
+          "upside_score": 78.8,
           "points_per_90": 4.44,
           "attack_returns_per_90": 0.16,
           "projection": {
             "model": "calibrated-v1-2025-2026",
-            "base": 3.434,
+            "base": 3.43,
             "home": 0.422,
             "difficulty": -0.779,
             "match_minutes": 82.06,
@@ -160820,7 +160820,7 @@
           "expected_return_gameweek": null,
           "health_trend": "stable",
           "roster_score": 85.9,
-          "stash_score": 78.2,
+          "stash_score": 78.1,
           "recommendation": "HOLD",
           "recommendation_reason": "Strong medium-term value relative to the current pool.",
           "underlying_stats": {
@@ -161354,7 +161354,7 @@
           "attack_returns_per_90": 0.6,
           "projection": {
             "model": "calibrated-v1-2025-2026",
-            "base": 4.063,
+            "base": 4.062,
             "home": 0.26,
             "difficulty": -0.551,
             "match_minutes": 82.06,
@@ -162310,7 +162310,7 @@
         "assists": 1,
         "clean_sheets": 5,
         "bonus": 2,
-        "expected_goal_involvements": "5.03",
+        "expected_goal_involvements": "5.06",
         "form": "1.7",
         "points_per_game": "2.4",
         "expected_points_next": null,
@@ -162391,7 +162391,7 @@
           "attack_returns_per_90": 0.32,
           "projection": {
             "model": "calibrated-v1-2025-2026",
-            "base": 3.955,
+            "base": 3.972,
             "home": 0.351,
             "difficulty": -0.416,
             "match_minutes": 82.06,
@@ -169739,7 +169739,7 @@
       "18": {
         "baseline": {
           "model": "v0.3",
-          "captured_at": "2026-12-27T00:05:45.086755+00:00",
+          "captured_at": "2026-12-27T04:05:26.250753+00:00",
           "captured_phase": "SCHEDULED",
           "calibration_eligible": true,
           "exclusion_reason": null,
@@ -169872,15 +169872,15 @@
         },
         "challenger": {
           "model": "v0.3",
-          "captured_at": "2026-12-27T00:05:45.086755+00:00",
+          "captured_at": "2026-12-27T04:05:26.250753+00:00",
           "captured_phase": "SCHEDULED",
           "calibration_eligible": true,
           "exclusion_reason": null,
           "recommended": {
             "formation": "4-4-2",
-            "projected_total": 44.5,
+            "projected_total": 44.6,
             "range_low": 26.9,
-            "range_high": 61.9,
+            "range_high": 62.0,
             "projection_model": "calibrated-v1-2025-2026",
             "previous_model_total": 53.7,
             "starters": [
@@ -169988,9 +169988,9 @@
                 "player_id": 526,
                 "player": "Solanke",
                 "position": "FWD",
-                "projected_points": 3.2,
+                "projected_points": 3.3,
                 "range_low": 1.7,
-                "range_high": 4.8,
+                "range_high": 4.9,
                 "previous_model_points": 2.7,
                 "projection_model": "calibrated-v1-2025-2026"
               }
@@ -170058,7 +170058,7 @@
               "evidence_factor": 0.955,
               "selection_blocked": false
             },
-            "projected_points": 3.2
+            "projected_points": 3.3
           },
           {
             "player_id": 82,
@@ -170132,7 +170132,7 @@
               "expected_minutes": 90.0,
               "next_fixture": 80.0,
               "floor": 97.2,
-              "upside": 86.7,
+              "upside": 86.6,
               "sample_confidence": 83.0,
               "role_evidence": "HIGH",
               "evidence_factor": 0.983,
@@ -170212,7 +170212,7 @@
               "expected_minutes": 90.0,
               "next_fixture": 80.0,
               "floor": 92.9,
-              "upside": 78.9,
+              "upside": 78.8,
               "sample_confidence": 87.2,
               "role_evidence": "HIGH",
               "evidence_factor": 0.987,
@@ -170272,7 +170272,7 @@
               "expected_minutes": 80.0,
               "next_fixture": 60.0,
               "floor": 95.7,
-              "upside": 85.8,
+              "upside": 85.7,
               "sample_confidence": 85.0,
               "role_evidence": "HIGH",
               "evidence_factor": 0.985,
@@ -170329,7 +170329,7 @@
           "formation": "5-4-1",
           "total": 38.5,
           "range_low": 23.2,
-          "range_high": 53.9,
+          "range_high": 53.8,
           "evidence": "HIGH",
           "roster_total": 38.1,
           "decision_adjustment": 0.4
@@ -170505,8 +170505,8 @@
             "draft_code": "HL",
             "draft_slot": 2,
             "team_name": "Vængir Júpíters",
-            "score": 49.2,
-            "roster_strength_score": 49.6,
+            "score": 49.1,
+            "roster_strength_score": 49.5,
             "pick_value_score": 48.3,
             "resolved_picks": 13,
             "total_picks": 15,
@@ -170564,7 +170564,7 @@
             "opponent_count": 4,
             "my_start_score": 88.5,
             "opponent_start_score": 82.7,
-            "start_score_edge": 5.8,
+            "start_score_edge": 5.9,
             "fixture_edge": -5.0,
             "projected_points_edge": 3.2,
             "my_projected_points": 16.7,
@@ -170617,7 +170617,7 @@
           "opponent_count": 4,
           "my_start_score": 88.5,
           "opponent_start_score": 82.7,
-          "start_score_edge": 5.8,
+          "start_score_edge": 5.9,
           "fixture_edge": -5.0,
           "projected_points_edge": 3.2,
           "my_projected_points": 16.7,
@@ -170650,16 +170650,16 @@
           "formation": "4-4-2",
           "total": 42.8,
           "range_low": 25.7,
-          "range_high": 59.6,
+          "range_high": 59.7,
           "evidence": "HIGH"
         },
         "opponent_projection": {
           "formation": "5-3-2",
-          "total": 35.5,
-          "range_low": 20.5,
-          "range_high": 50.7,
+          "total": 35.4,
+          "range_low": 20.4,
+          "range_high": 50.6,
           "evidence": "HIGH",
-          "roster_total": 35.3,
+          "roster_total": 35.2,
           "decision_adjustment": 0.2
         },
         "opponent_profile": {
@@ -170670,7 +170670,7 @@
             "draft_slot": 6,
             "team_name": "Weapon X",
             "score": 52.8,
-            "roster_strength_score": 45.9,
+            "roster_strength_score": 45.8,
             "pick_value_score": 62.4,
             "resolved_picks": 15,
             "total_picks": 15,
@@ -170705,7 +170705,7 @@
           }
         },
         "decision_adjustment": 0.2,
-        "projected_edge": 7.3,
+        "projected_edge": 7.4,
         "signal": "EDGE",
         "projection_source": "current_roster_plus_decision_profile",
         "position_edges": [
@@ -170731,8 +170731,8 @@
             "start_score_edge": 5.0,
             "fixture_edge": 8.0,
             "projected_points_edge": -0.5,
-            "my_projected_points": 15.3,
-            "opponent_projected_points": 15.8,
+            "my_projected_points": 15.2,
+            "opponent_projected_points": 15.7,
             "signal": "EDGE"
           },
           {
@@ -170756,8 +170756,8 @@
             "opponent_start_score": 78.2,
             "start_score_edge": 1.9,
             "fixture_edge": 20.0,
-            "projected_points_edge": 0.3,
-            "my_projected_points": 7.3,
+            "projected_points_edge": 0.4,
+            "my_projected_points": 7.4,
             "opponent_projected_points": 7.0,
             "signal": "EVEN"
           }
@@ -170771,8 +170771,8 @@
           "start_score_edge": 5.0,
           "fixture_edge": 8.0,
           "projected_points_edge": -0.5,
-          "my_projected_points": 15.3,
-          "opponent_projected_points": 15.8,
+          "my_projected_points": 15.2,
+          "opponent_projected_points": 15.7,
           "signal": "EDGE"
         },
         "strongest_position": {
@@ -170796,7 +170796,7 @@
           "team_code": 91,
           "start_score": 84.4,
           "roster_value": 88.2,
-          "projected_points": 3.1,
+          "projected_points": 3.0,
           "fixture": "BHA (A)",
           "role_evidence": "HIGH"
         }
@@ -170814,7 +170814,7 @@
           "formation": "4-4-2",
           "total": 41.7,
           "range_low": 24.4,
-          "range_high": 58.5,
+          "range_high": 58.6,
           "evidence": "HIGH"
         },
         "opponent_projection": {
@@ -170833,8 +170833,8 @@
             "draft_code": "DG",
             "draft_slot": 1,
             "team_name": "My own Wirtz enemy",
-            "score": 49.1,
-            "roster_strength_score": 48.0,
+            "score": 49.0,
+            "roster_strength_score": 47.9,
             "pick_value_score": 50.5,
             "resolved_picks": 15,
             "total_picks": 15,
@@ -170974,8 +170974,8 @@
         "TRAIL": 0
       },
       "projected_for": 172.0,
-      "projected_against": 162.8,
-      "projected_net": 9.2,
+      "projected_against": 162.7,
+      "projected_net": 9.3,
       "toughest_matchup": {
         "gameweek": 21,
         "opponent": "My own Wirtz enemy",
@@ -170984,7 +170984,7 @@
       "best_opportunity": {
         "gameweek": 20,
         "opponent": "Weapon X",
-        "projected_edge": 7.3
+        "projected_edge": 7.4
       },
       "recurring_weakness": {
         "position": "GKP",
