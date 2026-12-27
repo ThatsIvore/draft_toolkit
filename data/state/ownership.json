@@ -2855,8 +2855,8 @@
     "status": "a",
     "owner_raw": null,
     "owner_entry_id": null,
-    "chance_next_round": 75,
-    "news": "Hamstring injury - 75% chance of playing",
+    "chance_next_round": 100,
+    "news": "",
     "news_added": "2026-12-02T20:00:06.129898Z"
   },
   {
@@ -3557,8 +3557,8 @@
     "status": "a",
     "owner_raw": null,
     "owner_entry_id": null,
-    "chance_next_round": 0,
-    "news": "Suspended until 30 Dec",
+    "chance_next_round": 100,
+    "news": "",
     "news_added": "2026-12-21T21:00:06.900717Z"
   },
   {
@@ -6469,9 +6469,9 @@
     "status": "a",
     "owner_raw": null,
     "owner_entry_id": null,
-    "chance_next_round": 100,
-    "news": "",
-    "news_added": "2026-11-19T19:00:05.972580Z"
+    "chance_next_round": 0,
+    "news": "Suspended until 2 Jan",
+    "news_added": "2026-12-27T16:00:07.032676Z"
   },
   {
     "player_id": 221,
@@ -8601,9 +8601,9 @@
     "status": "o",
     "owner_raw": 338272,
     "owner_entry_id": 338272,
-    "chance_next_round": 100,
-    "news": "",
-    "news_added": "2026-10-24T16:30:09.687729Z"
+    "chance_next_round": 75,
+    "news": "Unspecified injury - 75% chance of playing",
+    "news_added": "2026-12-27T15:30:06.955008Z"
   },
   {
     "player_id": 391,
