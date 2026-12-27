@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T08:05:47.890577+00:00",
+  "generated_at": "2026-12-27T12:05:19.828877+00:00",
   "league_id": "58312",
   "league_name": "SD13 Þeir síðustu urðu fyrstir",
   "current_gameweek": 17,
@@ -10,7 +10,7 @@
     "locked_count": 0,
     "tracked_players": 689,
     "ownership_changes": 0,
-    "injured_or_doubtful_count": 107
+    "injured_or_doubtful_count": 108
   },
   "my_squad": [
     {
@@ -30520,8 +30520,8 @@
       "team_code": 1,
       "position": "DEF",
       "status": "a",
-      "chance_next_round": 75,
-      "news": "Unspecified injury - 75% chance of playing",
+      "chance_next_round": 25,
+      "news": "Unspecified injury - 25% chance of playing",
       "news_added": "2026-12-13T19:00:06.276940Z",
       "event_points": 0,
       "total_points": 7,
@@ -30598,16 +30598,16 @@
         "baseline_score": 37.3,
         "fixture_score": 61.2,
         "future_fixture_score": 52.0,
-        "availability_score": 75.0,
+        "availability_score": 25.0,
         "post_return_fixture_score": null,
         "stash_fixture_score": 33.8,
-        "start_probability": 37.5,
-        "expected_minutes": 43.2,
-        "usage_score": 42.2,
+        "start_probability": 12.5,
+        "expected_minutes": 14.4,
+        "usage_score": 14.1,
         "sample_confidence": 55.4,
         "role_evidence": "MEDIUM",
-        "floor_score": 51.1,
-        "upside_score": 50.0,
+        "floor_score": 34.0,
+        "upside_score": 42.5,
         "points_per_90": 3.15,
         "attack_returns_per_90": 0.1,
         "projection": {
@@ -30694,12 +30694,12 @@
           ]
         },
         "return_projection": null,
-        "injury_return_signal": "near-return",
+        "injury_return_signal": "return-watch",
         "expected_return": null,
         "expected_return_gameweek": null,
-        "health_trend": "stable",
-        "roster_score": 52.1,
-        "stash_score": 42.4,
+        "health_trend": "worsening",
+        "roster_score": 36.8,
+        "stash_score": 33.5,
         "recommendation": "PASS",
         "recommendation_reason": "Current value does not justify using a roster spot.",
         "underlying_stats": {
@@ -30722,37 +30722,28 @@
         "drop_player": "Virgil",
         "drop_club": "LIV",
         "position": "DEF",
-        "roster_delta": 1.9,
-        "immediate_delta": 14.7,
-        "future_delta": -6.5,
-        "floor_delta": 0.9,
-        "upside_delta": -1.4,
-        "combined_delta": 3.1,
-        "confidence": "LOW",
+        "roster_delta": -13.4,
+        "immediate_delta": -6.9,
+        "future_delta": -15.4,
+        "floor_delta": -16.2,
+        "upside_delta": -8.9,
+        "combined_delta": -12.1,
+        "confidence": "MEDIUM",
         "preseason_guardrail": false,
         "true_stash_candidate": true,
-        "action": "CONSIDER",
-        "comparison_action": "CONSIDER",
+        "action": "HOLD / WATCH",
+        "comparison_action": "KEEP ROSTER",
         "policy_revision": "20261225.1",
-        "reason": "Overall improvement is below the priority threshold of 20 heuristic points. Comparison evidence is not HIGH. The move reduces four-Gameweek roster value. Production baseline 37.3 versus 67.6: more than 5 points lower. Incoming player is not fully available. Expected minutes are below 65.",
+        "reason": "Overall improvement is below the priority threshold of 20 heuristic points. Comparison evidence is not HIGH. The move reduces the projected floor. The move reduces four-Gameweek roster value. Production baseline 37.3 versus 67.6: more than 5 points lower. Incoming player is not fully available. Expected minutes are below 65.",
         "priority_checks_failed": [
           "Overall improvement is below the priority threshold of 20 heuristic points.",
           "Comparison evidence is not HIGH.",
+          "The move reduces the projected floor.",
           "The move reduces four-Gameweek roster value.",
           "Production baseline 37.3 versus 67.6: more than 5 points lower.",
           "Incoming player is not fully available.",
           "Expected minutes are below 65."
-        ],
-        "projected_points_gain": {
-          "gameweeks": [
-            18,
-            19,
-            20,
-            21
-          ],
-          "next": 0.0,
-          "window": 0.0
-        }
+        ]
       }
     },
     {
@@ -54401,7 +54392,7 @@
         "policy_revision": "20261225.1",
         "reason": "Fallback to Mukiele for the same outgoing player; choose one of these moves.",
         "priority_checks_failed": [],
-        "group_rank": 5,
+        "group_rank": 4,
         "lead_player_id": 533,
         "lead_player": "Mukiele",
         "projected_points_gain": {
@@ -60474,9 +60465,9 @@
       "team_code": 4,
       "position": "DEF",
       "status": "a",
-      "chance_next_round": null,
-      "news": "",
-      "news_added": null,
+      "chance_next_round": 75,
+      "news": "Head injury - 75% chance of playing",
+      "news_added": "2026-12-27T08:30:06.152378Z",
       "event_points": 1,
       "total_points": 51,
       "minutes": 1326,
@@ -60552,16 +60543,16 @@
         "baseline_score": 61.6,
         "fixture_score": 64.8,
         "future_fixture_score": 57.3,
-        "availability_score": 100.0,
+        "availability_score": 75.0,
         "post_return_fixture_score": null,
-        "stash_fixture_score": 57.3,
-        "start_probability": 99.9,
-        "expected_minutes": 89.9,
-        "usage_score": 99.9,
+        "stash_fixture_score": 37.3,
+        "start_probability": 74.9,
+        "expected_minutes": 67.4,
+        "usage_score": 74.9,
         "sample_confidence": 78.8,
         "role_evidence": "HIGH",
-        "floor_score": 82.8,
-        "upside_score": 69.4,
+        "floor_score": 71.5,
+        "upside_score": 59.7,
         "points_per_90": 3.52,
         "attack_returns_per_90": 0.13,
         "projection": {
@@ -60648,14 +60639,14 @@
           ]
         },
         "return_projection": null,
-        "injury_return_signal": "fit",
+        "injury_return_signal": "near-return",
         "expected_return": null,
         "expected_return_gameweek": null,
-        "health_trend": "stable",
-        "roster_score": 78.0,
-        "stash_score": 69.6,
-        "recommendation": "CLAIM",
-        "recommendation_reason": "High immediate roster value and usable availability.",
+        "health_trend": "news-changed",
+        "roster_score": 68.2,
+        "stash_score": 56.6,
+        "recommendation": "WATCH",
+        "recommendation_reason": "Interesting value, but not yet a clear claim signal.",
         "underlying_stats": {
           "gameweeks": [
             13,
@@ -60676,25 +60667,24 @@
         "drop_player": "Virgil",
         "drop_club": "LIV",
         "position": "DEF",
-        "roster_delta": 27.8,
-        "immediate_delta": 47.5,
-        "future_delta": 20.7,
-        "floor_delta": 32.6,
-        "upside_delta": 18.0,
-        "combined_delta": 31.2,
+        "roster_delta": 18.0,
+        "immediate_delta": 32.1,
+        "future_delta": 7.7,
+        "floor_delta": 21.3,
+        "upside_delta": 8.3,
+        "combined_delta": 19.2,
         "confidence": "HIGH",
         "preseason_guardrail": false,
-        "true_stash_candidate": false,
-        "action": "ALTERNATIVE",
+        "true_stash_candidate": true,
+        "action": "CONSIDER",
         "comparison_action": "SWAP NOW",
         "policy_revision": "20261225.1",
-        "reason": "Fallback to Mukiele for the same outgoing player; choose one of these moves. Production baseline 61.6 versus 67.6: more than 5 points lower. Strong recent evidence supports this alternative, but does not clear the priority safeguard.",
+        "reason": "Overall improvement is below the priority threshold of 20 heuristic points. Production baseline 61.6 versus 67.6: more than 5 points lower. Incoming player is not fully available.",
         "priority_checks_failed": [
-          "Production baseline 61.6 versus 67.6: more than 5 points lower."
+          "Overall improvement is below the priority threshold of 20 heuristic points.",
+          "Production baseline 61.6 versus 67.6: more than 5 points lower.",
+          "Incoming player is not fully available."
         ],
-        "group_rank": 3,
-        "lead_player_id": 533,
-        "lead_player": "Mukiele",
         "projected_points_gain": {
           "gameweeks": [
             18,
@@ -60702,8 +60692,8 @@
             20,
             21
           ],
-          "next": 1.8,
-          "window": 1.8
+          "next": 0.0,
+          "window": 0.0
         }
       }
     },
@@ -99282,7 +99272,7 @@
         "policy_revision": "20261225.1",
         "reason": "Fallback to Mukiele for the same outgoing player; choose one of these moves.",
         "priority_checks_failed": [],
-        "group_rank": 4,
+        "group_rank": 3,
         "lead_player_id": 533,
         "lead_player": "Mukiele",
         "projected_points_gain": {
@@ -125309,8 +125299,8 @@
       "team_code": 1,
       "position": "DEF",
       "status": "a",
-      "chance_next_round": 75,
-      "news": "Unspecified injury - 75% chance of playing",
+      "chance_next_round": 25,
+      "news": "Unspecified injury - 25% chance of playing",
       "news_added": "2026-12-13T19:00:06.276940Z",
       "event_points": 0,
       "total_points": 7,
@@ -125387,16 +125377,16 @@
         "baseline_score": 37.3,
         "fixture_score": 61.2,
         "future_fixture_score": 52.0,
-        "availability_score": 75.0,
+        "availability_score": 25.0,
         "post_return_fixture_score": null,
         "stash_fixture_score": 33.8,
-        "start_probability": 37.5,
-        "expected_minutes": 43.2,
-        "usage_score": 42.2,
+        "start_probability": 12.5,
+        "expected_minutes": 14.4,
+        "usage_score": 14.1,
         "sample_confidence": 55.4,
         "role_evidence": "MEDIUM",
-        "floor_score": 51.1,
-        "upside_score": 50.0,
+        "floor_score": 34.0,
+        "upside_score": 42.5,
         "points_per_90": 3.15,
         "attack_returns_per_90": 0.1,
         "projection": {
@@ -125483,12 +125473,12 @@
           ]
         },
         "return_projection": null,
-        "injury_return_signal": "near-return",
+        "injury_return_signal": "return-watch",
         "expected_return": null,
         "expected_return_gameweek": null,
-        "health_trend": "stable",
-        "roster_score": 52.1,
-        "stash_score": 42.4,
+        "health_trend": "worsening",
+        "roster_score": 36.8,
+        "stash_score": 33.5,
         "recommendation": "PASS",
         "recommendation_reason": "Current value does not justify using a roster spot.",
         "underlying_stats": {
@@ -131214,6 +131204,211 @@
         "stash_score": 14.8,
         "recommendation": "PASS",
         "recommendation_reason": "Current value does not justify using a roster spot."
+      }
+    },
+    {
+      "player_id": 445,
+      "player": "Thiaw",
+      "club": "NEW",
+      "team_id": 17,
+      "team_code": 4,
+      "position": "DEF",
+      "status": "a",
+      "chance_next_round": 75,
+      "news": "Head injury - 75% chance of playing",
+      "news_added": "2026-12-27T08:30:06.152378Z",
+      "event_points": 1,
+      "total_points": 51,
+      "minutes": 1326,
+      "starts": 15,
+      "goals_scored": 1,
+      "assists": 1,
+      "clean_sheets": 3,
+      "bonus": 0,
+      "expected_goal_involvements": "1.73",
+      "form": "4.3",
+      "points_per_game": "3.2",
+      "expected_points_next": null,
+      "fixtures": [
+        {
+          "gameweek": 18,
+          "matches": [
+            {
+              "opponent_id": 18,
+              "opponent": "NFO",
+              "venue": "H",
+              "difficulty": 2,
+              "kickoff_time": "2026-12-30T19:30:00Z",
+              "started": false,
+              "finished": false
+            }
+          ]
+        },
+        {
+          "gameweek": 19,
+          "matches": [
+            {
+              "opponent_id": 6,
+              "opponent": "CHE",
+              "venue": "A",
+              "difficulty": 4,
+              "kickoff_time": "2027-01-03T14:00:00Z",
+              "started": false,
+              "finished": false
+            }
+          ]
+        },
+        {
+          "gameweek": 20,
+          "matches": [
+            {
+              "opponent_id": 16,
+              "opponent": "MUN",
+              "venue": "A",
+              "difficulty": 3,
+              "kickoff_time": "2027-01-07T20:00:00Z",
+              "started": false,
+              "finished": false
+            }
+          ]
+        },
+        {
+          "gameweek": 21,
+          "matches": [
+            {
+              "opponent_id": 10,
+              "opponent": "FUL",
+              "venue": "H",
+              "difficulty": 2,
+              "kickoff_time": "2027-01-16T15:00:00Z",
+              "started": false,
+              "finished": false
+            }
+          ]
+        }
+      ],
+      "intelligence": {
+        "model": "v0.6.2",
+        "baseline_score": 61.6,
+        "fixture_score": 64.8,
+        "future_fixture_score": 57.3,
+        "availability_score": 75.0,
+        "post_return_fixture_score": null,
+        "stash_fixture_score": 37.3,
+        "start_probability": 74.9,
+        "expected_minutes": 67.4,
+        "usage_score": 74.9,
+        "sample_confidence": 78.8,
+        "role_evidence": "HIGH",
+        "floor_score": 71.5,
+        "upside_score": 59.7,
+        "points_per_90": 3.52,
+        "attack_returns_per_90": 0.13,
+        "projection": {
+          "model": "calibrated-v1-2025-2026",
+          "base": 3.242,
+          "home": 0.422,
+          "difficulty": -0.779,
+          "match_minutes": 82.06,
+          "minutes_reliability": 0.9161
+        },
+        "historical_prior_active": true,
+        "recent_match_evidence": {
+          "version": "v1",
+          "status": "available",
+          "score": 71.8,
+          "grade": "B",
+          "adjustment": 2.18,
+          "confidence": 100.0,
+          "completed_gameweeks": 4,
+          "appearances": 4,
+          "minutes": 360,
+          "starts": 4,
+          "gameweeks": [
+            {
+              "gameweek": 16,
+              "minutes": 90,
+              "starts": 1,
+              "points": 2,
+              "bonus": 0,
+              "bps": 7,
+              "xg": 0.0,
+              "xa": 0.03,
+              "xgi": 0.03,
+              "defensive_contribution": 6,
+              "played": true,
+              "grade_score": 49.7,
+              "grade": "C"
+            },
+            {
+              "gameweek": 15,
+              "minutes": 90,
+              "starts": 1,
+              "points": 8,
+              "bonus": 0,
+              "bps": 31,
+              "xg": 0.0,
+              "xa": 0.1,
+              "xgi": 0.1,
+              "defensive_contribution": 10,
+              "played": true,
+              "grade_score": 88.2,
+              "grade": "A"
+            },
+            {
+              "gameweek": 14,
+              "minutes": 90,
+              "starts": 1,
+              "points": 2,
+              "bonus": 0,
+              "bps": 8,
+              "xg": 0.2,
+              "xa": 0.04,
+              "xgi": 0.24,
+              "defensive_contribution": 6,
+              "played": true,
+              "grade_score": 60.0,
+              "grade": "B"
+            },
+            {
+              "gameweek": 13,
+              "minutes": 90,
+              "starts": 1,
+              "points": 5,
+              "bonus": 0,
+              "bps": 18,
+              "xg": 0.11,
+              "xa": 0.52,
+              "xgi": 0.63,
+              "defensive_contribution": 9,
+              "played": true,
+              "grade_score": 79.0,
+              "grade": "A"
+            }
+          ]
+        },
+        "return_projection": null,
+        "injury_return_signal": "near-return",
+        "expected_return": null,
+        "expected_return_gameweek": null,
+        "health_trend": "news-changed",
+        "roster_score": 68.2,
+        "stash_score": 56.6,
+        "recommendation": "WATCH",
+        "recommendation_reason": "Interesting value, but not yet a clear claim signal.",
+        "underlying_stats": {
+          "gameweeks": [
+            13,
+            14,
+            15,
+            16
+          ],
+          "minutes": 360,
+          "shots": 3,
+          "shots_on_target": 1,
+          "box_touches": 9,
+          "chances_created": 2
+        }
       }
     },
     {
@@ -142547,7 +142742,7 @@
       "monitor": 4,
       "dated_returns": 2,
       "decision_count": 6,
-      "active_watch_count": 97,
+      "active_watch_count": 98,
       "transfer_alerts": 0,
       "early_pickups": 0
     },
@@ -142608,6 +142803,31 @@
       }
     ],
     "stash_candidates": [
+      {
+        "player_id": 445,
+        "player": "Thiaw",
+        "club": "NEW",
+        "team_code": 4,
+        "position": "DEF",
+        "chance_next_round": 75,
+        "news": "Head injury - 75% chance of playing",
+        "dashboard_action": "MONITOR",
+        "health_signal": "near-return",
+        "health_trend": "news-changed",
+        "expected_return": null,
+        "expected_return_gameweek": null,
+        "return_fixture": null,
+        "post_return_fixture_score": null,
+        "stash_fixture_score": 37.3,
+        "stash_score": 56.6,
+        "recommendation": "WATCH",
+        "recommendation_reason": "Interesting value, but not yet a clear claim signal.",
+        "waiver_action": "CONSIDER",
+        "drop_player": "Virgil",
+        "combined_delta": 19.2,
+        "confidence": "HIGH",
+        "transfer_intel": null
+      },
       {
         "player_id": 331,
         "player": "Gudmundsson",
@@ -142680,31 +142900,6 @@
         "waiver_action": "CONSIDER",
         "drop_player": "Saka",
         "combined_delta": 4.3,
-        "confidence": "LOW",
-        "transfer_intel": null
-      },
-      {
-        "player_id": 548,
-        "player": "Rigg",
-        "club": "SUN",
-        "team_code": 56,
-        "position": "MID",
-        "chance_next_round": 75,
-        "news": "Unspecified injury - 75% chance of playing",
-        "dashboard_action": "MONITOR",
-        "health_signal": "near-return",
-        "health_trend": "stable",
-        "expected_return": null,
-        "expected_return_gameweek": null,
-        "return_fixture": null,
-        "post_return_fixture_score": null,
-        "stash_fixture_score": 31.2,
-        "stash_score": 43.3,
-        "recommendation": "PASS",
-        "recommendation_reason": "Current value does not justify using a roster spot.",
-        "waiver_action": "CONSIDER",
-        "drop_player": "Saka",
-        "combined_delta": 4.1,
         "confidence": "LOW",
         "transfer_intel": null
       }
@@ -169739,7 +169934,7 @@
       "18": {
         "baseline": {
           "model": "v0.3",
-          "captured_at": "2026-12-27T08:05:47.890577+00:00",
+          "captured_at": "2026-12-27T12:05:19.828877+00:00",
           "captured_phase": "SCHEDULED",
           "calibration_eligible": true,
           "exclusion_reason": null,
@@ -169872,7 +170067,7 @@
         },
         "challenger": {
           "model": "v0.3",
-          "captured_at": "2026-12-27T08:05:47.890577+00:00",
+          "captured_at": "2026-12-27T12:05:19.828877+00:00",
           "captured_phase": "SCHEDULED",
           "calibration_eligible": true,
           "exclusion_reason": null,
@@ -171001,6 +171196,44 @@
     "cycle_started_at": "2026-12-26T12:05:33.398163+00:00",
     "since": "2026-12-26T12:05:33.398163+00:00",
     "items": [
+      {
+        "kind": "availability",
+        "priority": "important",
+        "title": "De Ligt: availability fell",
+        "detail": "Availability Score 75 → 25 (-50).",
+        "badge": "↓ FIT",
+        "player_id": 416,
+        "player": "De Ligt",
+        "club": "MUN",
+        "team_code": 1,
+        "position": "DEF",
+        "event_id": "9bdc8b7274b34124",
+        "stream": "availability:player:416",
+        "decision_gameweek": 18,
+        "first_seen": "2026-12-27T12:05:19.828877+00:00",
+        "last_seen": "2026-12-27T12:05:19.828877+00:00",
+        "occurrences": 1,
+        "status": "active"
+      },
+      {
+        "kind": "availability",
+        "priority": "important",
+        "title": "Thiaw: availability fell",
+        "detail": "Availability Score 100 → 75 (-25).",
+        "badge": "↓ FIT",
+        "player_id": 445,
+        "player": "Thiaw",
+        "club": "NEW",
+        "team_code": 4,
+        "position": "DEF",
+        "event_id": "9a20aba70238a789",
+        "stream": "availability:player:445",
+        "decision_gameweek": 18,
+        "first_seen": "2026-12-27T12:05:19.828877+00:00",
+        "last_seen": "2026-12-27T12:05:19.828877+00:00",
+        "occurrences": 1,
+        "status": "active"
+      },
       {
         "kind": "availability",
         "priority": "important",
@@ -173730,7 +173963,10 @@
         ]
       }
     ],
-    "new_item_ids": [],
+    "new_item_ids": [
+      "9bdc8b7274b34124",
+      "9a20aba70238a789"
+    ],
     "changed_player_ids": [
       82,
       238,
@@ -173740,6 +173976,8 @@
       338,
       363,
       367,
+      416,
+      445,
       448,
       464,
       515,
@@ -173755,13 +173993,13 @@
     ],
     "summary": {
       "critical": 0,
-      "important": 7,
+      "important": 9,
       "watch": 13,
       "info": 2
     },
     "active_summary": {
       "critical": 0,
-      "important": 7,
+      "important": 9,
       "watch": 13,
       "info": 0
     },
