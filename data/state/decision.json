@@ -1,6 +1,6 @@
 {
   "schema_version": 4,
-  "captured_at": "2026-12-28T10:45:47.119821+00:00",
+  "captured_at": "2026-12-28T12:05:42.138624+00:00",
   "gameweek": 18,
   "scoring_gameweek": 17,
   "scoring_phase": "FINAL",
@@ -10540,18 +10540,18 @@
       "team_code": 17,
       "position": "DEF",
       "status": "a",
-      "chance_next_round": 100,
-      "news": "",
-      "availability_score": 100.0,
-      "expected_minutes": 85.1,
+      "chance_next_round": 75,
+      "news": "Knee injury - 75% chance of playing",
+      "availability_score": 75.0,
+      "expected_minutes": 63.9,
       "role_evidence": "MEDIUM",
-      "health_trend": "stable",
-      "recommendation": "WATCH",
-      "roster_score": 67.5,
-      "stash_score": 59.9,
+      "health_trend": "worsening",
+      "recommendation": "PASS",
+      "roster_score": 58.0,
+      "stash_score": 47.1,
       "waiver_action": "CONSIDER",
       "waiver_drop_player": "Virgil",
-      "waiver_delta": 21.4,
+      "waiver_delta": 9.8,
       "lineup_role": null,
       "fixture_phase": "SCHEDULED",
       "transfer_record_id": null,
@@ -21615,7 +21615,7 @@
       "18": {
         "baseline": {
           "model": "v0.3",
-          "captured_at": "2026-12-28T10:45:47.119821+00:00",
+          "captured_at": "2026-12-28T12:05:42.138624+00:00",
           "captured_phase": "SCHEDULED",
           "calibration_eligible": true,
           "exclusion_reason": null,
@@ -21748,7 +21748,7 @@
         },
         "challenger": {
           "model": "v0.3",
-          "captured_at": "2026-12-28T10:45:47.119821+00:00",
+          "captured_at": "2026-12-28T12:05:42.138624+00:00",
           "captured_phase": "SCHEDULED",
           "calibration_eligible": true,
           "exclusion_reason": null,
@@ -22191,6 +22191,25 @@
       {
         "kind": "availability",
         "priority": "important",
+        "title": "Jair Cunha: availability fell",
+        "detail": "Availability Score 100 → 75 (-25).",
+        "badge": "↓ FIT",
+        "player_id": 474,
+        "player": "Jair Cunha",
+        "club": "NFO",
+        "team_code": 17,
+        "position": "DEF",
+        "event_id": "e4bbe9f21326e2bf",
+        "stream": "availability:player:474",
+        "decision_gameweek": 18,
+        "first_seen": "2026-12-28T12:05:42.138624+00:00",
+        "last_seen": "2026-12-28T12:05:42.138624+00:00",
+        "occurrences": 1,
+        "status": "active"
+      },
+      {
+        "kind": "availability",
+        "priority": "important",
         "title": "Dorgu: availability fell",
         "detail": "Availability Score 100 → 75 (-25).",
         "badge": "↓ FIT",
@@ -22394,6 +22413,25 @@
         "decision_gameweek": 18,
         "first_seen": "2026-12-26T16:05:27.290132+00:00",
         "last_seen": "2026-12-26T16:05:27.290132+00:00",
+        "occurrences": 1,
+        "status": "active"
+      },
+      {
+        "kind": "minutes_change",
+        "priority": "watch",
+        "title": "Jair Cunha: expected minutes fell",
+        "detail": "Expected-minutes heuristic 85 → 64.",
+        "badge": "↓ MIN",
+        "player_id": 474,
+        "player": "Jair Cunha",
+        "club": "NFO",
+        "team_code": 17,
+        "position": "DEF",
+        "event_id": "1719032e4d402594",
+        "stream": "role:player:474",
+        "decision_gameweek": 18,
+        "first_seen": "2026-12-28T12:05:42.138624+00:00",
+        "last_seen": "2026-12-28T12:05:42.138624+00:00",
         "occurrences": 1,
         "status": "active"
       },
@@ -25148,7 +25186,8 @@
       }
     ],
     "new_item_ids": [
-      "b14d5bf20465b0fd"
+      "e4bbe9f21326e2bf",
+      "1719032e4d402594"
     ],
     "changed_player_ids": [
       82,
@@ -25169,6 +25208,7 @@
       445,
       448,
       464,
+      474,
       486,
       515,
       532,
@@ -25184,14 +25224,14 @@
     ],
     "summary": {
       "critical": 0,
-      "important": 12,
-      "watch": 19,
+      "important": 13,
+      "watch": 20,
       "info": 3
     },
     "active_summary": {
       "critical": 0,
-      "important": 11,
-      "watch": 19,
+      "important": 12,
+      "watch": 20,
       "info": 0
     },
     "note": "Updates persist for the current decision Gameweek; small score noise remains intentionally suppressed."

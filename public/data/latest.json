@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T10:45:47.119821+00:00",
+  "generated_at": "2026-12-28T12:05:42.138624+00:00",
   "league_id": "58312",
   "league_name": "SD13 Þeir síðustu urðu fyrstir",
   "current_gameweek": 17,
@@ -10,7 +10,7 @@
     "locked_count": 2,
     "tracked_players": 691,
     "ownership_changes": 0,
-    "injured_or_doubtful_count": 106
+    "injured_or_doubtful_count": 107
   },
   "my_squad": [
     {
@@ -87306,9 +87306,9 @@
       "team_code": 17,
       "position": "DEF",
       "status": "a",
-      "chance_next_round": 100,
-      "news": "",
-      "news_added": "2026-09-12T14:00:09.724349Z",
+      "chance_next_round": 75,
+      "news": "Knee injury - 75% chance of playing",
+      "news_added": "2026-12-28T11:00:07.441291Z",
       "event_points": 1,
       "total_points": 41,
       "minutes": 1319,
@@ -87384,16 +87384,16 @@
         "baseline_score": 39.7,
         "fixture_score": 58.2,
         "future_fixture_score": 57.3,
-        "availability_score": 100.0,
+        "availability_score": 75.0,
         "post_return_fixture_score": null,
-        "stash_fixture_score": 57.3,
-        "start_probability": 94.7,
-        "expected_minutes": 85.1,
-        "usage_score": 94.6,
+        "stash_fixture_score": 37.2,
+        "start_probability": 71.0,
+        "expected_minutes": 63.9,
+        "usage_score": 71.0,
         "sample_confidence": 68.2,
         "role_evidence": "MEDIUM",
-        "floor_score": 70.8,
-        "upside_score": 57.3,
+        "floor_score": 59.9,
+        "upside_score": 47.6,
         "points_per_90": 2.72,
         "attack_returns_per_90": 0.06,
         "projection": {
@@ -87480,14 +87480,14 @@
           ]
         },
         "return_projection": null,
-        "injury_return_signal": "fit",
+        "injury_return_signal": "near-return",
         "expected_return": null,
         "expected_return_gameweek": null,
-        "health_trend": "stable",
-        "roster_score": 67.5,
-        "stash_score": 59.9,
-        "recommendation": "WATCH",
-        "recommendation_reason": "Interesting value, but not yet a clear claim signal.",
+        "health_trend": "worsening",
+        "roster_score": 58.0,
+        "stash_score": 47.1,
+        "recommendation": "PASS",
+        "recommendation_reason": "Current value does not justify using a roster spot.",
         "underlying_stats": {
           "gameweeks": [
             13,
@@ -87508,22 +87508,26 @@
         "drop_player": "Virgil",
         "drop_club": "LIV",
         "position": "DEF",
-        "roster_delta": 17.3,
-        "immediate_delta": 41.0,
-        "future_delta": 11.0,
-        "floor_delta": 20.6,
-        "upside_delta": 5.8,
-        "combined_delta": 21.4,
+        "roster_delta": 7.8,
+        "immediate_delta": 26.2,
+        "future_delta": -1.8,
+        "floor_delta": 9.7,
+        "upside_delta": -3.9,
+        "combined_delta": 9.8,
         "confidence": "MEDIUM",
         "preseason_guardrail": false,
-        "true_stash_candidate": false,
+        "true_stash_candidate": true,
         "action": "CONSIDER",
-        "comparison_action": "SWAP NOW",
+        "comparison_action": "CONSIDER",
         "policy_revision": "20261225.1",
-        "reason": "Comparison evidence is not HIGH. Production baseline 39.7 versus 67.6: more than 5 points lower.",
+        "reason": "Overall improvement is below the priority threshold of 20 heuristic points. Comparison evidence is not HIGH. The move reduces four-Gameweek roster value. Production baseline 39.7 versus 67.6: more than 5 points lower. Incoming player is not fully available. Expected minutes are below 65.",
         "priority_checks_failed": [
+          "Overall improvement is below the priority threshold of 20 heuristic points.",
           "Comparison evidence is not HIGH.",
-          "Production baseline 39.7 versus 67.6: more than 5 points lower."
+          "The move reduces four-Gameweek roster value.",
+          "Production baseline 39.7 versus 67.6: more than 5 points lower.",
+          "Incoming player is not fully available.",
+          "Expected minutes are below 65."
         ],
         "projected_points_gain": {
           "gameweeks": [
@@ -87532,8 +87536,8 @@
             20,
             21
           ],
-          "next": 0.2,
-          "window": 1.2
+          "next": 0.0,
+          "window": 0.0
         }
       }
     },
@@ -136427,6 +136431,211 @@
       }
     },
     {
+      "player_id": 474,
+      "player": "Jair Cunha",
+      "club": "NFO",
+      "team_id": 18,
+      "team_code": 17,
+      "position": "DEF",
+      "status": "a",
+      "chance_next_round": 75,
+      "news": "Knee injury - 75% chance of playing",
+      "news_added": "2026-12-28T11:00:07.441291Z",
+      "event_points": 1,
+      "total_points": 41,
+      "minutes": 1319,
+      "starts": 15,
+      "goals_scored": 1,
+      "assists": 0,
+      "clean_sheets": 2,
+      "bonus": 1,
+      "expected_goal_involvements": "0.99",
+      "form": "2.8",
+      "points_per_game": "2.7",
+      "expected_points_next": null,
+      "fixtures": [
+        {
+          "gameweek": 18,
+          "matches": [
+            {
+              "opponent_id": 17,
+              "opponent": "NEW",
+              "venue": "A",
+              "difficulty": 3,
+              "kickoff_time": "2026-12-30T19:30:00Z",
+              "started": false,
+              "finished": false
+            }
+          ]
+        },
+        {
+          "gameweek": 19,
+          "matches": [
+            {
+              "opponent_id": 10,
+              "opponent": "FUL",
+              "venue": "H",
+              "difficulty": 2,
+              "kickoff_time": "2027-01-02T15:00:00Z",
+              "started": false,
+              "finished": false
+            }
+          ]
+        },
+        {
+          "gameweek": 20,
+          "matches": [
+            {
+              "opponent_id": 11,
+              "opponent": "HUL",
+              "venue": "H",
+              "difficulty": 3,
+              "kickoff_time": "2027-01-05T19:30:00Z",
+              "started": false,
+              "finished": false
+            }
+          ]
+        },
+        {
+          "gameweek": 21,
+          "matches": [
+            {
+              "opponent_id": 15,
+              "opponent": "MCI",
+              "venue": "A",
+              "difficulty": 5,
+              "kickoff_time": "2027-01-16T15:00:00Z",
+              "started": false,
+              "finished": false
+            }
+          ]
+        }
+      ],
+      "intelligence": {
+        "model": "v0.6.2",
+        "baseline_score": 39.7,
+        "fixture_score": 58.2,
+        "future_fixture_score": 57.3,
+        "availability_score": 75.0,
+        "post_return_fixture_score": null,
+        "stash_fixture_score": 37.2,
+        "start_probability": 71.0,
+        "expected_minutes": 63.9,
+        "usage_score": 71.0,
+        "sample_confidence": 68.2,
+        "role_evidence": "MEDIUM",
+        "floor_score": 59.9,
+        "upside_score": 47.6,
+        "points_per_90": 2.72,
+        "attack_returns_per_90": 0.06,
+        "projection": {
+          "model": "calibrated-v1-2025-2026",
+          "base": 3.21,
+          "home": 0.422,
+          "difficulty": -0.779,
+          "match_minutes": 82.06,
+          "minutes_reliability": 0.9161
+        },
+        "historical_prior_active": true,
+        "recent_match_evidence": {
+          "version": "v1",
+          "status": "available",
+          "score": 61.4,
+          "grade": "B",
+          "adjustment": 1.14,
+          "confidence": 100.0,
+          "completed_gameweeks": 4,
+          "appearances": 4,
+          "minutes": 360,
+          "starts": 4,
+          "gameweeks": [
+            {
+              "gameweek": 16,
+              "minutes": 90,
+              "starts": 1,
+              "points": 2,
+              "bonus": 0,
+              "bps": 6,
+              "xg": 0.1,
+              "xa": 0.02,
+              "xgi": 0.12,
+              "defensive_contribution": 7,
+              "played": true,
+              "grade_score": 53.8,
+              "grade": "C"
+            },
+            {
+              "gameweek": 15,
+              "minutes": 90,
+              "starts": 1,
+              "points": 1,
+              "bonus": 0,
+              "bps": 6,
+              "xg": 0.0,
+              "xa": 0.05,
+              "xgi": 0.05,
+              "defensive_contribution": 3,
+              "played": true,
+              "grade_score": 41.9,
+              "grade": "C"
+            },
+            {
+              "gameweek": 14,
+              "minutes": 90,
+              "starts": 1,
+              "points": 6,
+              "bonus": 0,
+              "bps": 24,
+              "xg": 0.0,
+              "xa": 0.01,
+              "xgi": 0.01,
+              "defensive_contribution": 4,
+              "played": true,
+              "grade_score": 68.3,
+              "grade": "B"
+            },
+            {
+              "gameweek": 13,
+              "minutes": 90,
+              "starts": 1,
+              "points": 4,
+              "bonus": 0,
+              "bps": 14,
+              "xg": 0.0,
+              "xa": 0.01,
+              "xgi": 0.01,
+              "defensive_contribution": 10,
+              "played": true,
+              "grade_score": 61.5,
+              "grade": "B"
+            }
+          ]
+        },
+        "return_projection": null,
+        "injury_return_signal": "near-return",
+        "expected_return": null,
+        "expected_return_gameweek": null,
+        "health_trend": "worsening",
+        "roster_score": 58.0,
+        "stash_score": 47.1,
+        "recommendation": "PASS",
+        "recommendation_reason": "Current value does not justify using a roster spot.",
+        "underlying_stats": {
+          "gameweeks": [
+            13,
+            14,
+            15,
+            16
+          ],
+          "minutes": 360,
+          "shots": 1,
+          "shots_on_target": 0,
+          "box_touches": 6,
+          "chances_created": 1
+        }
+      }
+    },
+    {
       "player_id": 268,
       "player": "King",
       "club": "FUL",
@@ -142688,7 +142897,7 @@
       "monitor": 4,
       "dated_returns": 2,
       "decision_count": 6,
-      "active_watch_count": 95,
+      "active_watch_count": 96,
       "transfer_alerts": 0,
       "early_pickups": 0
     },
@@ -142800,6 +143009,31 @@
         "transfer_intel": null
       },
       {
+        "player_id": 474,
+        "player": "Jair Cunha",
+        "club": "NFO",
+        "team_code": 17,
+        "position": "DEF",
+        "chance_next_round": 75,
+        "news": "Knee injury - 75% chance of playing",
+        "dashboard_action": "MONITOR",
+        "health_signal": "near-return",
+        "health_trend": "worsening",
+        "expected_return": null,
+        "expected_return_gameweek": null,
+        "return_fixture": null,
+        "post_return_fixture_score": null,
+        "stash_fixture_score": 37.2,
+        "stash_score": 47.1,
+        "recommendation": "PASS",
+        "recommendation_reason": "Current value does not justify using a roster spot.",
+        "waiver_action": "CONSIDER",
+        "drop_player": "Virgil",
+        "combined_delta": 9.8,
+        "confidence": "MEDIUM",
+        "transfer_intel": null
+      },
+      {
         "player_id": 331,
         "player": "Gudmundsson",
         "club": "LEE",
@@ -142821,31 +143055,6 @@
         "waiver_action": "CONSIDER",
         "drop_player": "Virgil",
         "combined_delta": 8.0,
-        "confidence": "MEDIUM",
-        "transfer_intel": null
-      },
-      {
-        "player_id": 282,
-        "player": "Giles",
-        "club": "HUL",
-        "team_code": 88,
-        "position": "DEF",
-        "chance_next_round": 50,
-        "news": "Calf injury - 50% chance of playing",
-        "dashboard_action": "MONITOR",
-        "health_signal": "return-watch",
-        "health_trend": "stable",
-        "expected_return": null,
-        "expected_return_gameweek": null,
-        "return_fixture": null,
-        "post_return_fixture_score": null,
-        "stash_fixture_score": 35.5,
-        "stash_score": 50.6,
-        "recommendation": "PASS",
-        "recommendation_reason": "Current value does not justify using a roster spot.",
-        "waiver_action": "CONSIDER",
-        "drop_player": "Virgil",
-        "combined_delta": 5.4,
         "confidence": "MEDIUM",
         "transfer_intel": null
       }
@@ -169896,7 +170105,7 @@
       "18": {
         "baseline": {
           "model": "v0.3",
-          "captured_at": "2026-12-28T10:45:47.119821+00:00",
+          "captured_at": "2026-12-28T12:05:42.138624+00:00",
           "captured_phase": "SCHEDULED",
           "calibration_eligible": true,
           "exclusion_reason": null,
@@ -170029,7 +170238,7 @@
         },
         "challenger": {
           "model": "v0.3",
-          "captured_at": "2026-12-28T10:45:47.119821+00:00",
+          "captured_at": "2026-12-28T12:05:42.138624+00:00",
           "captured_phase": "SCHEDULED",
           "calibration_eligible": true,
           "exclusion_reason": null,
@@ -171161,6 +171370,25 @@
       {
         "kind": "availability",
         "priority": "important",
+        "title": "Jair Cunha: availability fell",
+        "detail": "Availability Score 100 → 75 (-25).",
+        "badge": "↓ FIT",
+        "player_id": 474,
+        "player": "Jair Cunha",
+        "club": "NFO",
+        "team_code": 17,
+        "position": "DEF",
+        "event_id": "e4bbe9f21326e2bf",
+        "stream": "availability:player:474",
+        "decision_gameweek": 18,
+        "first_seen": "2026-12-28T12:05:42.138624+00:00",
+        "last_seen": "2026-12-28T12:05:42.138624+00:00",
+        "occurrences": 1,
+        "status": "active"
+      },
+      {
+        "kind": "availability",
+        "priority": "important",
         "title": "Dorgu: availability fell",
         "detail": "Availability Score 100 → 75 (-25).",
         "badge": "↓ FIT",
@@ -171364,6 +171592,25 @@
         "decision_gameweek": 18,
         "first_seen": "2026-12-26T16:05:27.290132+00:00",
         "last_seen": "2026-12-26T16:05:27.290132+00:00",
+        "occurrences": 1,
+        "status": "active"
+      },
+      {
+        "kind": "minutes_change",
+        "priority": "watch",
+        "title": "Jair Cunha: expected minutes fell",
+        "detail": "Expected-minutes heuristic 85 → 64.",
+        "badge": "↓ MIN",
+        "player_id": 474,
+        "player": "Jair Cunha",
+        "club": "NFO",
+        "team_code": 17,
+        "position": "DEF",
+        "event_id": "1719032e4d402594",
+        "stream": "role:player:474",
+        "decision_gameweek": 18,
+        "first_seen": "2026-12-28T12:05:42.138624+00:00",
+        "last_seen": "2026-12-28T12:05:42.138624+00:00",
         "occurrences": 1,
         "status": "active"
       },
@@ -174118,7 +174365,8 @@
       }
     ],
     "new_item_ids": [
-      "b14d5bf20465b0fd"
+      "e4bbe9f21326e2bf",
+      "1719032e4d402594"
     ],
     "changed_player_ids": [
       82,
@@ -174139,6 +174387,7 @@
       445,
       448,
       464,
+      474,
       486,
       515,
       532,
@@ -174154,14 +174403,14 @@
     ],
     "summary": {
       "critical": 0,
-      "important": 12,
-      "watch": 19,
+      "important": 13,
+      "watch": 20,
       "info": 3
     },
     "active_summary": {
       "critical": 0,
-      "important": 11,
-      "watch": 19,
+      "important": 12,
+      "watch": 20,
       "info": 0
     },
     "note": "Updates persist for the current decision Gameweek; small score noise remains intentionally suppressed."
