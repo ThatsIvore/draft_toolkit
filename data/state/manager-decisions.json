@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-28T18:15:53.214077+00:00",
+  "updated_at": "2026-12-28T19:08:22.966187+00:00",
   "managers": {
     "307364": {
       "transactions": [
@@ -7368,6 +7368,58 @@
             "incoming_starts": 0,
             "excess_points_per_player_week": null
           }
+        },
+        {
+          "evaluation_version": 1,
+          "eligible": true,
+          "expected_gains": {
+            "18": -0.1,
+            "19": -0.1,
+            "20": 0.2,
+            "21": -2.3
+          },
+          "observations": {},
+          "fingerprint": "2026-12-28T19:08:22.966187+00:00:18:229,534:233,388",
+          "captured_at": "2026-12-28T19:08:22.966187+00:00",
+          "gameweek": 18,
+          "adds": [
+            {
+              "player_id": 229,
+              "player": "Tarkowski",
+              "position": "DEF",
+              "roster_score": 75.5
+            },
+            {
+              "player_id": 534,
+              "player": "Hume",
+              "position": "DEF",
+              "roster_score": 81.7
+            }
+          ],
+          "drops": [
+            {
+              "player_id": 233,
+              "player": "Mykolenko",
+              "position": "DEF",
+              "roster_score": 72.0
+            },
+            {
+              "player_id": 388,
+              "player": "Guéhi",
+              "position": "DEF",
+              "roster_score": 79.5
+            }
+          ],
+          "value_delta": 5.7,
+          "outcome": {
+            "status": "pending",
+            "observed_gameweeks": 0,
+            "target_gameweeks": 4,
+            "points_gain": null,
+            "incoming_started_points": null,
+            "incoming_starts": 0,
+            "excess_points_per_player_week": null
+          }
         }
       ],
       "lineups": {
@@ -11429,6 +11481,50 @@
       "from_team": "Free pool",
       "to_team": "Vængir Júpíters",
       "captured_at": "2026-12-28T18:15:53.214077+00:00",
+      "gameweek": 18,
+      "source": "ownership snapshot"
+    },
+    {
+      "type": "add",
+      "player_id": 229,
+      "player": "Tarkowski",
+      "club": "EVE",
+      "from_team": "Free pool",
+      "to_team": "Gooseboys",
+      "captured_at": "2026-12-28T19:08:22.966187+00:00",
+      "gameweek": 18,
+      "source": "ownership snapshot"
+    },
+    {
+      "type": "drop",
+      "player_id": 233,
+      "player": "Mykolenko",
+      "club": "EVE",
+      "from_team": "Gooseboys",
+      "to_team": "Free pool",
+      "captured_at": "2026-12-28T19:08:22.966187+00:00",
+      "gameweek": 18,
+      "source": "ownership snapshot"
+    },
+    {
+      "type": "drop",
+      "player_id": 388,
+      "player": "Guéhi",
+      "club": "MCI",
+      "from_team": "Gooseboys",
+      "to_team": "Free pool",
+      "captured_at": "2026-12-28T19:08:22.966187+00:00",
+      "gameweek": 18,
+      "source": "ownership snapshot"
+    },
+    {
+      "type": "add",
+      "player_id": 534,
+      "player": "Hume",
+      "club": "SUN",
+      "from_team": "Free pool",
+      "to_team": "Gooseboys",
+      "captured_at": "2026-12-28T19:08:22.966187+00:00",
       "gameweek": 18,
       "source": "ownership snapshot"
     }

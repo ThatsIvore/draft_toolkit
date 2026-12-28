@@ -1,18 +1,5 @@
 [
   {
-    "player_id": 229,
-    "player": "Tarkowski",
-    "club": "EVE",
-    "team_id": 9,
-    "position": "DEF",
-    "status": "a",
-    "owner_raw": null,
-    "owner_entry_id": null,
-    "chance_next_round": 100,
-    "news": "",
-    "news_added": "2026-11-23T21:00:06.268052Z"
-  },
-  {
     "player_id": 414,
     "player": "Heaton",
     "club": "MUN",
@@ -4160,19 +4147,6 @@
     "news_added": "2026-07-23T12:01:23.448357Z"
   },
   {
-    "player_id": 534,
-    "player": "Hume",
-    "club": "SUN",
-    "team_id": 20,
-    "position": "DEF",
-    "status": "a",
-    "owner_raw": null,
-    "owner_entry_id": null,
-    "chance_next_round": null,
-    "news": "",
-    "news_added": null
-  },
-  {
     "player_id": 211,
     "player": "Yeremy",
     "club": "CRY",
@@ -7722,6 +7696,32 @@
     "news_added": null
   },
   {
+    "player_id": 388,
+    "player": "Guéhi",
+    "club": "MCI",
+    "team_id": 15,
+    "position": "DEF",
+    "status": "l",
+    "owner_raw": null,
+    "owner_entry_id": null,
+    "chance_next_round": 100,
+    "news": "",
+    "news_added": "2026-11-07T21:30:08.741792Z"
+  },
+  {
+    "player_id": 233,
+    "player": "Mykolenko",
+    "club": "EVE",
+    "team_id": 9,
+    "position": "DEF",
+    "status": "l",
+    "owner_raw": null,
+    "owner_entry_id": null,
+    "chance_next_round": 100,
+    "news": "",
+    "news_added": "2026-10-24T19:00:09.907289Z"
+  },
+  {
     "player_id": 223,
     "player": "Mateta",
     "club": "CRY",
@@ -7811,6 +7811,19 @@
     "chance_next_round": null,
     "news": "",
     "news_added": null
+  },
+  {
+    "player_id": 229,
+    "player": "Tarkowski",
+    "club": "EVE",
+    "team_id": 9,
+    "position": "DEF",
+    "status": "o",
+    "owner_raw": 339421,
+    "owner_entry_id": 339421,
+    "chance_next_round": 100,
+    "news": "",
+    "news_added": "2026-11-23T21:00:06.268052Z"
   },
   {
     "player_id": 124,
@@ -8125,19 +8138,6 @@
     "news_added": null
   },
   {
-    "player_id": 388,
-    "player": "Guéhi",
-    "club": "MCI",
-    "team_id": 15,
-    "position": "DEF",
-    "status": "o",
-    "owner_raw": 339421,
-    "owner_entry_id": 339421,
-    "chance_next_round": 100,
-    "news": "",
-    "news_added": "2026-11-07T21:30:08.741792Z"
-  },
-  {
     "player_id": 481,
     "player": "Anderson",
     "club": "MCI",
@@ -8240,19 +8240,6 @@
     "chance_next_round": 0,
     "news": "Thigh injury - Expected back 2 Jan",
     "news_added": "2026-10-21T20:30:09.540957Z"
-  },
-  {
-    "player_id": 233,
-    "player": "Mykolenko",
-    "club": "EVE",
-    "team_id": 9,
-    "position": "DEF",
-    "status": "o",
-    "owner_raw": 339421,
-    "owner_entry_id": 339421,
-    "chance_next_round": 100,
-    "news": "",
-    "news_added": "2026-10-24T19:00:09.907289Z"
   },
   {
     "player_id": 330,
@@ -8705,6 +8692,19 @@
     "status": "o",
     "owner_raw": 338272,
     "owner_entry_id": 338272,
+    "chance_next_round": null,
+    "news": "",
+    "news_added": null
+  },
+  {
+    "player_id": 534,
+    "player": "Hume",
+    "club": "SUN",
+    "team_id": 20,
+    "position": "DEF",
+    "status": "o",
+    "owner_raw": 339421,
+    "owner_entry_id": 339421,
     "chance_next_round": null,
     "news": "",
     "news_added": null

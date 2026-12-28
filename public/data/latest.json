@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-28T18:15:53.214077+00:00",
+  "generated_at": "2026-12-28T19:08:22.966187+00:00",
   "league_id": "58312",
   "league_name": "SD13 Þeir síðustu urðu fyrstir",
   "current_gameweek": 17,
   "planning_horizon": 4,
   "summary": {
     "my_squad_count": 15,
-    "available_count": 492,
-    "locked_count": 7,
+    "available_count": 490,
+    "locked_count": 9,
     "tracked_players": 691,
-    "ownership_changes": 10,
+    "ownership_changes": 4,
     "injured_or_doubtful_count": 109
   },
   "my_squad": [
@@ -207,13 +207,14 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 270,
-          "shots": 7,
-          "shots_on_target": 3,
-          "box_touches": 10,
-          "chances_created": 10
+          "minutes": 360,
+          "shots": 8,
+          "shots_on_target": 4,
+          "box_touches": 11,
+          "chances_created": 12
         }
       }
     },
@@ -411,7 +412,8 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "minutes": 90,
           "shots": 0,
@@ -615,13 +617,14 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 269,
-          "shots": 6,
+          "minutes": 359,
+          "shots": 8,
           "shots_on_target": 3,
-          "box_touches": 11,
-          "chances_created": 4
+          "box_touches": 15,
+          "chances_created": 6
         }
       }
     },
@@ -819,7 +822,8 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "minutes": 211,
           "shots": 0,
@@ -1023,13 +1027,14 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 256,
-          "shots": 10,
-          "shots_on_target": 4,
-          "box_touches": 26,
-          "chances_created": 8
+          "minutes": 341,
+          "shots": 12,
+          "shots_on_target": 5,
+          "box_touches": 31,
+          "chances_created": 11
         }
       }
     },
@@ -1423,9 +1428,10 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 270,
+          "minutes": 360,
           "shots": 2,
           "shots_on_target": 2,
           "box_touches": 2,
@@ -1627,13 +1633,14 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 235,
-          "shots": 1,
+          "minutes": 325,
+          "shots": 2,
           "shots_on_target": 0,
-          "box_touches": 2,
-          "chances_created": 8
+          "box_touches": 3,
+          "chances_created": 9
         }
       }
     },
@@ -1831,13 +1838,14 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 270,
-          "shots": 9,
+          "minutes": 360,
+          "shots": 10,
           "shots_on_target": 6,
-          "box_touches": 24,
-          "chances_created": 4
+          "box_touches": 26,
+          "chances_created": 5
         }
       }
     },
@@ -2035,13 +2043,14 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 244,
+          "minutes": 323,
           "shots": 9,
           "shots_on_target": 3,
-          "box_touches": 19,
-          "chances_created": 5
+          "box_touches": 21,
+          "chances_created": 7
         }
       }
     },
@@ -2239,13 +2248,14 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 270,
+          "minutes": 360,
           "shots": 4,
           "shots_on_target": 1,
-          "box_touches": 7,
-          "chances_created": 4
+          "box_touches": 9,
+          "chances_created": 5
         }
       }
     },
@@ -2443,9 +2453,10 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 270,
+          "minutes": 360,
           "shots": 0,
           "shots_on_target": 0,
           "box_touches": 0,
@@ -2647,13 +2658,14 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 238,
-          "shots": 9,
-          "shots_on_target": 3,
-          "box_touches": 14,
-          "chances_created": 4
+          "minutes": 315,
+          "shots": 10,
+          "shots_on_target": 4,
+          "box_touches": 19,
+          "chances_created": 5
         }
       }
     },
@@ -2851,12 +2863,13 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 270,
-          "shots": 0,
+          "minutes": 360,
+          "shots": 1,
           "shots_on_target": 0,
-          "box_touches": 4,
+          "box_touches": 5,
           "chances_created": 2
         }
       }
@@ -3055,256 +3068,19 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 164,
-          "shots": 7,
-          "shots_on_target": 2,
-          "box_touches": 19,
-          "chances_created": 3
+          "minutes": 235,
+          "shots": 11,
+          "shots_on_target": 4,
+          "box_touches": 24,
+          "chances_created": 4
         }
       }
     }
   ],
   "available_players": [
-    {
-      "player_id": 229,
-      "player": "Tarkowski",
-      "club": "EVE",
-      "team_id": 9,
-      "team_code": 11,
-      "position": "DEF",
-      "status": "a",
-      "chance_next_round": 100,
-      "news": "",
-      "news_added": "2026-11-23T21:00:06.268052Z",
-      "event_points": 0,
-      "total_points": 58,
-      "minutes": 1209,
-      "starts": 14,
-      "goals_scored": 1,
-      "assists": 1,
-      "clean_sheets": 4,
-      "bonus": 7,
-      "expected_goal_involvements": "0.45",
-      "form": "1.0",
-      "points_per_game": "4.1",
-      "expected_points_next": null,
-      "fixtures": [
-        {
-          "gameweek": 18,
-          "matches": [
-            {
-              "opponent_id": 15,
-              "opponent": "MCI",
-              "venue": "H",
-              "difficulty": 4,
-              "kickoff_time": "2026-12-29T20:15:00Z",
-              "started": false,
-              "finished": false
-            }
-          ]
-        },
-        {
-          "gameweek": 19,
-          "matches": [
-            {
-              "opponent_id": 13,
-              "opponent": "LEE",
-              "venue": "A",
-              "difficulty": 4,
-              "kickoff_time": "2027-01-01T20:00:00Z",
-              "started": false,
-              "finished": false
-            }
-          ]
-        },
-        {
-          "gameweek": 20,
-          "matches": [
-            {
-              "opponent_id": 2,
-              "opponent": "AVL",
-              "venue": "H",
-              "difficulty": 3,
-              "kickoff_time": "2027-01-05T19:30:00Z",
-              "started": false,
-              "finished": false
-            }
-          ]
-        },
-        {
-          "gameweek": 21,
-          "matches": [
-            {
-              "opponent_id": 7,
-              "opponent": "COV",
-              "venue": "A",
-              "difficulty": 2,
-              "kickoff_time": "2027-01-16T12:30:00Z",
-              "started": false,
-              "finished": false
-            }
-          ]
-        }
-      ],
-      "intelligence": {
-        "model": "v0.6.2",
-        "baseline_score": 72.5,
-        "fixture_score": 51.6,
-        "future_fixture_score": 57.3,
-        "availability_score": 100.0,
-        "post_return_fixture_score": null,
-        "stash_fixture_score": 57.3,
-        "start_probability": 83.3,
-        "expected_minutes": 75.0,
-        "usage_score": 83.3,
-        "sample_confidence": 74.5,
-        "role_evidence": "HIGH",
-        "floor_score": 84.1,
-        "upside_score": 72.2,
-        "points_per_90": 4.36,
-        "attack_returns_per_90": 0.11,
-        "projection": {
-          "model": "calibrated-v1-2025-2026",
-          "base": 3.26,
-          "home": 0.422,
-          "difficulty": -0.779,
-          "match_minutes": 82.06,
-          "minutes_reliability": 0.9161
-        },
-        "historical_prior_active": true,
-        "recent_match_evidence": {
-          "version": "v1",
-          "status": "available",
-          "score": 52.0,
-          "grade": "C",
-          "adjustment": 0.2,
-          "confidence": 100.0,
-          "completed_gameweeks": 4,
-          "appearances": 3,
-          "minutes": 270,
-          "starts": 3,
-          "gameweeks": [
-            {
-              "gameweek": 17,
-              "minutes": 90,
-              "starts": 1,
-              "points": 0,
-              "bonus": 0,
-              "bps": -2,
-              "xg": 0.05,
-              "xa": 0.01,
-              "xgi": 0.06,
-              "defensive_contribution": 8,
-              "played": true,
-              "grade_score": 22.7,
-              "grade": "D"
-            },
-            {
-              "gameweek": 16,
-              "minutes": 90,
-              "starts": 1,
-              "points": 3,
-              "bonus": 0,
-              "bps": 17,
-              "xg": 0.0,
-              "xa": 0.07,
-              "xgi": 0.07,
-              "defensive_contribution": 11,
-              "played": true,
-              "grade_score": 68.2,
-              "grade": "B"
-            },
-            {
-              "gameweek": 15,
-              "minutes": 90,
-              "starts": 1,
-              "points": 3,
-              "bonus": 0,
-              "bps": 10,
-              "xg": 0.0,
-              "xa": 0.03,
-              "xgi": 0.03,
-              "defensive_contribution": 19,
-              "played": true,
-              "grade_score": 66.2,
-              "grade": "B"
-            },
-            {
-              "gameweek": 14,
-              "minutes": 0,
-              "starts": 0,
-              "points": 0,
-              "bonus": 0,
-              "bps": 0,
-              "xg": 0.0,
-              "xa": 0.0,
-              "xgi": 0.0,
-              "defensive_contribution": 0,
-              "played": false,
-              "grade_score": null,
-              "grade": null
-            }
-          ]
-        },
-        "return_projection": null,
-        "injury_return_signal": "fit",
-        "expected_return": null,
-        "expected_return_gameweek": null,
-        "health_trend": "stable",
-        "roster_score": 75.5,
-        "stash_score": 71.4,
-        "recommendation": "WATCH",
-        "recommendation_reason": "Interesting value, but not yet a clear claim signal.",
-        "underlying_stats": {
-          "gameweeks": [
-            14,
-            15,
-            16
-          ],
-          "minutes": 180,
-          "shots": 0,
-          "shots_on_target": 0,
-          "box_touches": 3,
-          "chances_created": 2
-        }
-      },
-      "replacement": {
-        "model": "v0.6.0",
-        "drop_player_id": 356,
-        "drop_player": "Virgil",
-        "drop_club": "LIV",
-        "position": "DEF",
-        "roster_delta": 26.1,
-        "immediate_delta": 40.4,
-        "future_delta": 22.9,
-        "floor_delta": 34.9,
-        "upside_delta": 20.6,
-        "combined_delta": 29.9,
-        "confidence": "HIGH",
-        "preseason_guardrail": false,
-        "true_stash_candidate": false,
-        "action": "ALTERNATIVE",
-        "comparison_action": "SWAP NOW",
-        "policy_revision": "20261225.1",
-        "reason": "Fallback to Hume for the same outgoing player; choose one of these moves.",
-        "priority_checks_failed": [],
-        "group_rank": 3,
-        "lead_player_id": 534,
-        "lead_player": "Hume",
-        "projected_points_gain": {
-          "gameweeks": [
-            18,
-            19,
-            20,
-            21
-          ],
-          "next": -0.4,
-          "window": -1.6
-        }
-      }
-    },
     {
       "player_id": 414,
       "player": "Heaton",
@@ -4383,12 +4159,13 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 191,
-          "shots": 2,
-          "shots_on_target": 2,
-          "box_touches": 5,
+          "minutes": 215,
+          "shots": 3,
+          "shots_on_target": 3,
+          "box_touches": 7,
           "chances_created": 2
         }
       },
@@ -4624,12 +4401,13 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 201,
-          "shots": 2,
+          "minutes": 287,
+          "shots": 3,
           "shots_on_target": 1,
-          "box_touches": 1,
+          "box_touches": 2,
           "chances_created": 0
         }
       },
@@ -4861,13 +4639,14 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 24,
+          "minutes": 113,
           "shots": 0,
           "shots_on_target": 0,
           "box_touches": 0,
-          "chances_created": 0
+          "chances_created": 3
         }
       },
       "replacement": {
@@ -5326,7 +5105,8 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "minutes": 39,
           "shots": 2,
@@ -6226,12 +6006,13 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 99,
-          "shots": 1,
-          "shots_on_target": 0,
-          "box_touches": 3,
+          "minutes": 144,
+          "shots": 2,
+          "shots_on_target": 1,
+          "box_touches": 4,
           "chances_created": 5
         }
       },
@@ -6467,9 +6248,10 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 237,
+          "minutes": 327,
           "shots": 2,
           "shots_on_target": 0,
           "box_touches": 4,
@@ -6925,9 +6707,10 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 270,
+          "minutes": 360,
           "shots": 0,
           "shots_on_target": 0,
           "box_touches": 0,
@@ -7819,9 +7602,10 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 270,
+          "minutes": 360,
           "shots": 0,
           "shots_on_target": 0,
           "box_touches": 0,
@@ -8273,13 +8057,14 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 14,
-          "shots": 0,
+          "minutes": 104,
+          "shots": 1,
           "shots_on_target": 0,
-          "box_touches": 0,
-          "chances_created": 0
+          "box_touches": 1,
+          "chances_created": 1
         }
       },
       "replacement": {
@@ -8514,7 +8299,8 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "minutes": 55,
           "shots": 2,
@@ -8748,7 +8534,8 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "minutes": 89,
           "shots": 1,
@@ -8981,12 +8768,13 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 256,
-          "shots": 8,
+          "minutes": 346,
+          "shots": 10,
           "shots_on_target": 2,
-          "box_touches": 14,
+          "box_touches": 16,
           "chances_created": 3
         }
       },
@@ -9438,9 +9226,10 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 270,
+          "minutes": 360,
           "shots": 0,
           "shots_on_target": 0,
           "box_touches": 0,
@@ -9679,12 +9468,13 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 242,
+          "minutes": 314,
           "shots": 1,
           "shots_on_target": 0,
-          "box_touches": 4,
+          "box_touches": 5,
           "chances_created": 0
         }
       },
@@ -10141,7 +9931,8 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "minutes": 90,
           "shots": 2,
@@ -10379,9 +10170,10 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 225,
+          "minutes": 315,
           "shots": 0,
           "shots_on_target": 0,
           "box_touches": 5,
@@ -11058,13 +10850,14 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 263,
-          "shots": 0,
-          "shots_on_target": 0,
-          "box_touches": 2,
-          "chances_created": 1
+          "minutes": 353,
+          "shots": 2,
+          "shots_on_target": 1,
+          "box_touches": 4,
+          "chances_created": 2
         }
       },
       "replacement": {
@@ -11082,14 +10875,14 @@
         "confidence": "HIGH",
         "preseason_guardrail": false,
         "true_stash_candidate": false,
-        "action": "ALTERNATIVE",
+        "action": "PRIORITY MOVE",
         "comparison_action": "SWAP NOW",
         "policy_revision": "20261225.1",
-        "reason": "Fallback to Hume for the same outgoing player; choose one of these moves.",
+        "reason": "Strong improvement with high evidence and usable minutes this week; addresses an availability or playing-time weakness.",
         "priority_checks_failed": [],
-        "group_rank": 2,
-        "lead_player_id": 534,
-        "lead_player": "Hume",
+        "group_rank": 1,
+        "lead_player_id": 277,
+        "lead_player": "Egan",
         "projected_points_gain": {
           "gameweeks": [
             18,
@@ -11296,9 +11089,10 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 270,
+          "minutes": 360,
           "shots": 0,
           "shots_on_target": 0,
           "box_touches": 0,
@@ -11532,7 +11326,8 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "minutes": 45,
           "shots": 1,
@@ -12207,7 +12002,8 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "minutes": 46,
           "shots": 2,
@@ -12669,13 +12465,14 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 183,
-          "shots": 6,
-          "shots_on_target": 2,
-          "box_touches": 7,
-          "chances_created": 5
+          "minutes": 256,
+          "shots": 8,
+          "shots_on_target": 4,
+          "box_touches": 10,
+          "chances_created": 8
         }
       },
       "replacement": {
@@ -12912,12 +12709,13 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 198,
-          "shots": 1,
+          "minutes": 288,
+          "shots": 4,
           "shots_on_target": 0,
-          "box_touches": 8,
+          "box_touches": 12,
           "chances_created": 7
         }
       },
@@ -13369,7 +13167,20 @@
         "roster_score": 63.1,
         "stash_score": 59.4,
         "recommendation": "PASS",
-        "recommendation_reason": "Current value does not justify using a roster spot."
+        "recommendation_reason": "Current value does not justify using a roster spot.",
+        "underlying_stats": {
+          "gameweeks": [
+            14,
+            15,
+            16,
+            17
+          ],
+          "minutes": 18,
+          "shots": 0,
+          "shots_on_target": 0,
+          "box_touches": 0,
+          "chances_created": 0
+        }
       },
       "replacement": {
         "model": "v0.6.0",
@@ -14044,7 +13855,8 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "minutes": 232,
           "shots": 0,
@@ -14503,9 +14315,10 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 270,
+          "minutes": 360,
           "shots": 1,
           "shots_on_target": 1,
           "box_touches": 4,
@@ -14962,12 +14775,13 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 27,
+          "minutes": 50,
           "shots": 1,
           "shots_on_target": 1,
-          "box_touches": 1,
+          "box_touches": 2,
           "chances_created": 0
         }
       },
@@ -15194,9 +15008,10 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 87,
+          "minutes": 177,
           "shots": 0,
           "shots_on_target": 0,
           "box_touches": 0,
@@ -15433,9 +15248,10 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 105,
+          "minutes": 108,
           "shots": 1,
           "shots_on_target": 1,
           "box_touches": 2,
@@ -15674,12 +15490,13 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 176,
-          "shots": 2,
+          "minutes": 253,
+          "shots": 3,
           "shots_on_target": 0,
-          "box_touches": 2,
+          "box_touches": 3,
           "chances_created": 4
         }
       },
@@ -15907,7 +15724,20 @@
         "roster_score": 46.8,
         "stash_score": 48.2,
         "recommendation": "PASS",
-        "recommendation_reason": "Current value does not justify using a roster spot."
+        "recommendation_reason": "Current value does not justify using a roster spot.",
+        "underlying_stats": {
+          "gameweeks": [
+            14,
+            15,
+            16,
+            17
+          ],
+          "minutes": 45,
+          "shots": 0,
+          "shots_on_target": 0,
+          "box_touches": 0,
+          "chances_created": 0
+        }
       },
       "replacement": {
         "model": "v0.6.0",
@@ -16133,12 +15963,13 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 180,
-          "shots": 6,
-          "shots_on_target": 0,
-          "box_touches": 6,
+          "minutes": 254,
+          "shots": 8,
+          "shots_on_target": 1,
+          "box_touches": 7,
           "chances_created": 4
         }
       },
@@ -16372,7 +16203,8 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "minutes": 60,
           "shots": 0,
@@ -16835,12 +16667,13 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 53,
-          "shots": 2,
+          "minutes": 62,
+          "shots": 3,
           "shots_on_target": 1,
-          "box_touches": 0,
+          "box_touches": 1,
           "chances_created": 0
         }
       },
@@ -17527,9 +17360,10 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 8,
+          "minutes": 44,
           "shots": 0,
           "shots_on_target": 0,
           "box_touches": 0,
@@ -17759,12 +17593,13 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 154,
+          "minutes": 244,
           "shots": 0,
           "shots_on_target": 0,
-          "box_touches": 3,
+          "box_touches": 4,
           "chances_created": 1
         }
       },
@@ -17786,11 +17621,11 @@
         "action": "ALTERNATIVE",
         "comparison_action": "SWAP NOW",
         "policy_revision": "20261225.1",
-        "reason": "Fallback to Hume for the same outgoing player; choose one of these moves.",
+        "reason": "Fallback to Egan for the same outgoing player; choose one of these moves.",
         "priority_checks_failed": [],
-        "group_rank": 4,
-        "lead_player_id": 534,
-        "lead_player": "Hume",
+        "group_rank": 2,
+        "lead_player_id": 277,
+        "lead_player": "Egan",
         "projected_points_gain": {
           "gameweeks": [
             18,
@@ -17997,12 +17832,13 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 177,
-          "shots": 2,
-          "shots_on_target": 1,
-          "box_touches": 9,
+          "minutes": 265,
+          "shots": 4,
+          "shots_on_target": 2,
+          "box_touches": 10,
           "chances_created": 3
         }
       },
@@ -18235,9 +18071,10 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 198,
+          "minutes": 288,
           "shots": 4,
           "shots_on_target": 2,
           "box_touches": 6,
@@ -18473,13 +18310,14 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 270,
-          "shots": 3,
+          "minutes": 360,
+          "shots": 4,
           "shots_on_target": 1,
-          "box_touches": 7,
-          "chances_created": 1
+          "box_touches": 10,
+          "chances_created": 2
         }
       },
       "replacement": {
@@ -18931,7 +18769,8 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "minutes": 62,
           "shots": 0,
@@ -19394,7 +19233,8 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "minutes": 225,
           "shots": 2,
@@ -20074,13 +19914,14 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 89,
-          "shots": 1,
-          "shots_on_target": 0,
-          "box_touches": 1,
-          "chances_created": 0
+          "minutes": 179,
+          "shots": 2,
+          "shots_on_target": 1,
+          "box_touches": 3,
+          "chances_created": 1
         }
       },
       "replacement": {
@@ -20313,13 +20154,14 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 263,
+          "minutes": 353,
           "shots": 0,
           "shots_on_target": 0,
           "box_touches": 1,
-          "chances_created": 0
+          "chances_created": 1
         }
       },
       "replacement": {
@@ -20550,9 +20392,10 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 270,
+          "minutes": 360,
           "shots": 0,
           "shots_on_target": 0,
           "box_touches": 0,
@@ -20782,13 +20625,14 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 110,
+          "minutes": 126,
           "shots": 0,
           "shots_on_target": 0,
-          "box_touches": 4,
-          "chances_created": 0
+          "box_touches": 5,
+          "chances_created": 1
         }
       },
       "replacement": {
@@ -21241,12 +21085,13 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 28,
-          "shots": 0,
+          "minutes": 44,
+          "shots": 1,
           "shots_on_target": 0,
-          "box_touches": 1,
+          "box_touches": 2,
           "chances_created": 1
         }
       },
@@ -21472,7 +21317,8 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "minutes": 45,
           "shots": 2,
@@ -22154,13 +22000,14 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 244,
+          "minutes": 334,
           "shots": 1,
           "shots_on_target": 0,
           "box_touches": 3,
-          "chances_created": 3
+          "chances_created": 4
         }
       },
       "replacement": {
@@ -22393,12 +22240,13 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 147,
-          "shots": 2,
-          "shots_on_target": 1,
-          "box_touches": 4,
+          "minutes": 220,
+          "shots": 5,
+          "shots_on_target": 2,
+          "box_touches": 7,
           "chances_created": 2
         }
       },
@@ -22634,7 +22482,8 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "minutes": 47,
           "shots": 2,
@@ -23087,13 +22936,14 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 225,
-          "shots": 8,
+          "minutes": 315,
+          "shots": 11,
           "shots_on_target": 3,
-          "box_touches": 11,
-          "chances_created": 5
+          "box_touches": 15,
+          "chances_created": 8
         }
       },
       "replacement": {
@@ -23326,7 +23176,8 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "minutes": 14,
           "shots": 1,
@@ -23561,7 +23412,8 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "minutes": 147,
           "shots": 1,
@@ -23794,7 +23646,8 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "minutes": 142,
           "shots": 1,
@@ -24247,13 +24100,14 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 35,
+          "minutes": 125,
           "shots": 0,
           "shots_on_target": 0,
-          "box_touches": 1,
-          "chances_created": 0
+          "box_touches": 2,
+          "chances_created": 1
         }
       },
       "replacement": {
@@ -24487,13 +24341,14 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 136,
-          "shots": 3,
+          "minutes": 202,
+          "shots": 4,
           "shots_on_target": 0,
-          "box_touches": 9,
-          "chances_created": 2
+          "box_touches": 13,
+          "chances_created": 7
         }
       },
       "replacement": {
@@ -24727,13 +24582,14 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 208,
-          "shots": 2,
+          "minutes": 298,
+          "shots": 3,
           "shots_on_target": 0,
-          "box_touches": 0,
-          "chances_created": 2
+          "box_touches": 1,
+          "chances_created": 6
         }
       },
       "replacement": {
@@ -24968,7 +24824,8 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "minutes": 270,
           "shots": 1,
@@ -25206,13 +25063,14 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 156,
-          "shots": 0,
+          "minutes": 222,
+          "shots": 1,
           "shots_on_target": 0,
-          "box_touches": 1,
-          "chances_created": 2
+          "box_touches": 3,
+          "chances_created": 3
         }
       },
       "replacement": {
@@ -25444,12 +25302,13 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 94,
-          "shots": 3,
+          "minutes": 111,
+          "shots": 4,
           "shots_on_target": 1,
-          "box_touches": 4,
+          "box_touches": 5,
           "chances_created": 2
         }
       },
@@ -25685,12 +25544,13 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 28,
+          "minutes": 56,
           "shots": 2,
           "shots_on_target": 1,
-          "box_touches": 4,
+          "box_touches": 5,
           "chances_created": 1
         }
       },
@@ -26149,13 +26009,14 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 243,
+          "minutes": 333,
           "shots": 1,
           "shots_on_target": 1,
           "box_touches": 3,
-          "chances_created": 2
+          "chances_created": 3
         }
       },
       "replacement": {
@@ -26617,7 +26478,8 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "minutes": 180,
           "shots": 3,
@@ -26859,13 +26721,14 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 258,
+          "minutes": 324,
           "shots": 1,
           "shots_on_target": 0,
-          "box_touches": 1,
-          "chances_created": 1
+          "box_touches": 3,
+          "chances_created": 3
         }
       },
       "replacement": {
@@ -27101,13 +26964,14 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 260,
-          "shots": 0,
+          "minutes": 350,
+          "shots": 2,
           "shots_on_target": 0,
-          "box_touches": 0,
-          "chances_created": 2
+          "box_touches": 4,
+          "chances_created": 3
         }
       },
       "replacement": {
@@ -27779,7 +27643,8 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "minutes": 131,
           "shots": 1,
@@ -28021,12 +27886,13 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 1,
-          "shots": 0,
+          "minutes": 68,
+          "shots": 2,
           "shots_on_target": 0,
-          "box_touches": 0,
+          "box_touches": 2,
           "chances_created": 0
         }
       },
@@ -28253,11 +28119,12 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 270,
-          "shots": 6,
-          "shots_on_target": 0,
+          "minutes": 360,
+          "shots": 7,
+          "shots_on_target": 1,
           "box_touches": 10,
           "chances_created": 5
         }
@@ -28491,9 +28358,10 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 64,
+          "minutes": 82,
           "shots": 0,
           "shots_on_target": 0,
           "box_touches": 0,
@@ -28953,7 +28821,8 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "minutes": 253,
           "shots": 4,
@@ -29191,7 +29060,8 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "minutes": 44,
           "shots": 3,
@@ -29431,7 +29301,8 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "minutes": 42,
           "shots": 2,
@@ -29899,7 +29770,8 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "minutes": 86,
           "shots": 1,
@@ -30132,13 +30004,14 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 270,
-          "shots": 1,
+          "minutes": 360,
+          "shots": 2,
           "shots_on_target": 1,
           "box_touches": 2,
-          "chances_created": 2
+          "chances_created": 4
         }
       },
       "replacement": {
@@ -30591,11 +30464,12 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 151,
-          "shots": 1,
-          "shots_on_target": 0,
+          "minutes": 241,
+          "shots": 2,
+          "shots_on_target": 1,
           "box_touches": 4,
           "chances_created": 1
         }
@@ -30830,9 +30704,10 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 120,
+          "minutes": 210,
           "shots": 0,
           "shots_on_target": 0,
           "box_touches": 0,
@@ -31514,7 +31389,20 @@
         "roster_score": 56.5,
         "stash_score": 59.3,
         "recommendation": "PASS",
-        "recommendation_reason": "Current value does not justify using a roster spot."
+        "recommendation_reason": "Current value does not justify using a roster spot.",
+        "underlying_stats": {
+          "gameweeks": [
+            14,
+            15,
+            16,
+            17
+          ],
+          "minutes": 7,
+          "shots": 0,
+          "shots_on_target": 0,
+          "box_touches": 0,
+          "chances_created": 1
+        }
       },
       "replacement": {
         "model": "v0.6.0",
@@ -31968,13 +31856,14 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 165,
+          "minutes": 210,
           "shots": 1,
           "shots_on_target": 0,
           "box_touches": 3,
-          "chances_created": 2
+          "chances_created": 3
         }
       },
       "replacement": {
@@ -32206,13 +32095,14 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 267,
-          "shots": 4,
+          "minutes": 288,
+          "shots": 6,
           "shots_on_target": 0,
-          "box_touches": 2,
-          "chances_created": 3
+          "box_touches": 3,
+          "chances_created": 4
         }
       },
       "replacement": {
@@ -32444,12 +32334,13 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 258,
-          "shots": 1,
-          "shots_on_target": 1,
-          "box_touches": 3,
+          "minutes": 325,
+          "shots": 4,
+          "shots_on_target": 2,
+          "box_touches": 8,
           "chances_created": 1
         }
       },
@@ -32683,13 +32574,14 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 22,
+          "minutes": 93,
           "shots": 1,
           "shots_on_target": 0,
-          "box_touches": 2,
-          "chances_created": 1
+          "box_touches": 6,
+          "chances_created": 2
         }
       },
       "replacement": {
@@ -32922,12 +32814,13 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 270,
+          "minutes": 360,
           "shots": 2,
           "shots_on_target": 0,
-          "box_touches": 3,
+          "box_touches": 7,
           "chances_created": 1
         }
       },
@@ -33159,7 +33052,8 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "minutes": 15,
           "shots": 1,
@@ -33841,12 +33735,13 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 225,
-          "shots": 1,
+          "minutes": 315,
+          "shots": 3,
           "shots_on_target": 1,
-          "box_touches": 2,
+          "box_touches": 5,
           "chances_created": 0
         }
       },
@@ -34079,7 +33974,8 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "minutes": 33,
           "shots": 1,
@@ -34319,12 +34215,13 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 270,
-          "shots": 2,
-          "shots_on_target": 0,
-          "box_touches": 4,
+          "minutes": 360,
+          "shots": 3,
+          "shots_on_target": 1,
+          "box_touches": 6,
           "chances_created": 2
         }
       },
@@ -34999,7 +34896,8 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "minutes": 45,
           "shots": 0,
@@ -35458,13 +35356,14 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 244,
-          "shots": 6,
-          "shots_on_target": 1,
-          "box_touches": 7,
-          "chances_created": 12
+          "minutes": 306,
+          "shots": 7,
+          "shots_on_target": 2,
+          "box_touches": 9,
+          "chances_created": 13
         }
       },
       "replacement": {
@@ -35697,12 +35596,13 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 270,
-          "shots": 3,
+          "minutes": 360,
+          "shots": 5,
           "shots_on_target": 0,
-          "box_touches": 4,
+          "box_touches": 6,
           "chances_created": 1
         }
       },
@@ -35930,7 +35830,20 @@
         "roster_score": 63.5,
         "stash_score": 68.2,
         "recommendation": "WATCH",
-        "recommendation_reason": "Interesting value, but not yet a clear claim signal."
+        "recommendation_reason": "Interesting value, but not yet a clear claim signal.",
+        "underlying_stats": {
+          "gameweeks": [
+            14,
+            15,
+            16,
+            17
+          ],
+          "minutes": 8,
+          "shots": 0,
+          "shots_on_target": 0,
+          "box_touches": 5,
+          "chances_created": 0
+        }
       },
       "replacement": {
         "model": "v0.6.0",
@@ -36379,7 +36292,20 @@
         "roster_score": 62.2,
         "stash_score": 59.0,
         "recommendation": "PASS",
-        "recommendation_reason": "Current value does not justify using a roster spot."
+        "recommendation_reason": "Current value does not justify using a roster spot.",
+        "underlying_stats": {
+          "gameweeks": [
+            14,
+            15,
+            16,
+            17
+          ],
+          "minutes": 8,
+          "shots": 0,
+          "shots_on_target": 0,
+          "box_touches": 0,
+          "chances_created": 0
+        }
       },
       "replacement": {
         "model": "v0.6.0",
@@ -36610,9 +36536,10 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 37,
+          "minutes": 41,
           "shots": 2,
           "shots_on_target": 2,
           "box_touches": 11,
@@ -37061,9 +36988,10 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 180,
+          "minutes": 270,
           "shots": 1,
           "shots_on_target": 0,
           "box_touches": 0,
@@ -37299,12 +37227,13 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 244,
-          "shots": 5,
+          "minutes": 318,
+          "shots": 8,
           "shots_on_target": 1,
-          "box_touches": 7,
+          "box_touches": 10,
           "chances_created": 5
         }
       },
@@ -37538,9 +37467,10 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 90,
+          "minutes": 114,
           "shots": 1,
           "shots_on_target": 0,
           "box_touches": 2,
@@ -37999,10 +37929,11 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 103,
-          "shots": 0,
+          "minutes": 181,
+          "shots": 2,
           "shots_on_target": 0,
           "box_touches": 0,
           "chances_created": 0
@@ -38238,12 +38169,13 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 270,
-          "shots": 1,
-          "shots_on_target": 0,
-          "box_touches": 5,
+          "minutes": 360,
+          "shots": 2,
+          "shots_on_target": 1,
+          "box_touches": 7,
           "chances_created": 1
         }
       },
@@ -39140,7 +39072,8 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "minutes": 157,
           "shots": 0,
@@ -39380,13 +39313,14 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 113,
+          "minutes": 133,
           "shots": 2,
           "shots_on_target": 1,
           "box_touches": 2,
-          "chances_created": 2
+          "chances_created": 3
         }
       },
       "replacement": {
@@ -39619,7 +39553,8 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "minutes": 10,
           "shots": 1,
@@ -39852,9 +39787,10 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 258,
+          "minutes": 348,
           "shots": 3,
           "shots_on_target": 1,
           "box_touches": 2,
@@ -40086,7 +40022,20 @@
         "roster_score": 51.2,
         "stash_score": 49.0,
         "recommendation": "PASS",
-        "recommendation_reason": "Current value does not justify using a roster spot."
+        "recommendation_reason": "Current value does not justify using a roster spot.",
+        "underlying_stats": {
+          "gameweeks": [
+            14,
+            15,
+            16,
+            17
+          ],
+          "minutes": 1,
+          "shots": 0,
+          "shots_on_target": 0,
+          "box_touches": 0,
+          "chances_created": 0
+        }
       },
       "replacement": {
         "model": "v0.6.0",
@@ -40321,12 +40270,13 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 180,
+          "minutes": 270,
           "shots": 0,
           "shots_on_target": 0,
-          "box_touches": 0,
+          "box_touches": 1,
           "chances_created": 0
         }
       },
@@ -40558,7 +40508,8 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "minutes": 270,
           "shots": 5,
@@ -41017,10 +40968,11 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 150,
-          "shots": 0,
+          "minutes": 240,
+          "shots": 1,
           "shots_on_target": 0,
           "box_touches": 0,
           "chances_created": 2
@@ -41259,12 +41211,13 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 53,
-          "shots": 1,
-          "shots_on_target": 0,
-          "box_touches": 2,
+          "minutes": 68,
+          "shots": 2,
+          "shots_on_target": 1,
+          "box_touches": 4,
           "chances_created": 0
         }
       },
@@ -41501,7 +41454,8 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "minutes": 252,
           "shots": 1,
@@ -41742,7 +41696,8 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "minutes": 24,
           "shots": 0,
@@ -41982,7 +41937,8 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "minutes": 8,
           "shots": 1,
@@ -42224,13 +42180,14 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 154,
-          "shots": 4,
-          "shots_on_target": 1,
-          "box_touches": 3,
-          "chances_created": 1
+          "minutes": 244,
+          "shots": 8,
+          "shots_on_target": 3,
+          "box_touches": 6,
+          "chances_created": 2
         }
       },
       "replacement": {
@@ -42462,13 +42419,14 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 270,
+          "minutes": 357,
           "shots": 2,
           "shots_on_target": 1,
           "box_touches": 2,
-          "chances_created": 2
+          "chances_created": 3
         }
       },
       "replacement": {
@@ -42700,7 +42658,8 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "minutes": 242,
           "shots": 3,
@@ -42935,7 +42894,20 @@
         "roster_score": 58.9,
         "stash_score": 53.7,
         "recommendation": "PASS",
-        "recommendation_reason": "Current value does not justify using a roster spot."
+        "recommendation_reason": "Current value does not justify using a roster spot.",
+        "underlying_stats": {
+          "gameweeks": [
+            14,
+            15,
+            16,
+            17
+          ],
+          "minutes": 90,
+          "shots": 0,
+          "shots_on_target": 0,
+          "box_touches": 1,
+          "chances_created": 0
+        }
       },
       "replacement": {
         "model": "v0.6.0",
@@ -43167,7 +43139,8 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "minutes": 8,
           "shots": 0,
@@ -43409,12 +43382,13 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 194,
+          "minutes": 270,
           "shots": 2,
           "shots_on_target": 0,
-          "box_touches": 6,
+          "box_touches": 7,
           "chances_created": 4
         }
       },
@@ -43651,7 +43625,8 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "minutes": 195,
           "shots": 1,
@@ -43891,7 +43866,8 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "minutes": 67,
           "shots": 0,
@@ -44131,13 +44107,14 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 270,
+          "minutes": 315,
           "shots": 0,
           "shots_on_target": 0,
-          "box_touches": 3,
-          "chances_created": 2
+          "box_touches": 4,
+          "chances_created": 3
         }
       },
       "replacement": {
@@ -44371,9 +44348,10 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 12,
+          "minutes": 35,
           "shots": 0,
           "shots_on_target": 0,
           "box_touches": 0,
@@ -44603,13 +44581,14 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 218,
+          "minutes": 308,
           "shots": 3,
           "shots_on_target": 0,
           "box_touches": 1,
-          "chances_created": 1
+          "chances_created": 2
         }
       },
       "replacement": {
@@ -44841,12 +44820,13 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 217,
-          "shots": 6,
+          "minutes": 250,
+          "shots": 7,
           "shots_on_target": 1,
-          "box_touches": 19,
+          "box_touches": 22,
           "chances_created": 2
         }
       },
@@ -45080,12 +45060,13 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 204,
-          "shots": 2,
-          "shots_on_target": 1,
-          "box_touches": 19,
+          "minutes": 285,
+          "shots": 3,
+          "shots_on_target": 2,
+          "box_touches": 22,
           "chances_created": 12
         }
       },
@@ -45309,7 +45290,7 @@
         "injury_return_signal": "fit",
         "expected_return": null,
         "expected_return_gameweek": null,
-        "health_trend": "improving",
+        "health_trend": "stable",
         "roster_score": 54.2,
         "stash_score": 52.0,
         "recommendation": "PASS",
@@ -45548,12 +45529,13 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 270,
+          "minutes": 360,
           "shots": 0,
           "shots_on_target": 0,
-          "box_touches": 1,
+          "box_touches": 2,
           "chances_created": 0
         }
       },
@@ -45785,7 +45767,8 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "minutes": 44,
           "shots": 2,
@@ -46019,7 +46002,8 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "minutes": 45,
           "shots": 0,
@@ -46473,13 +46457,14 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 179,
-          "shots": 2,
+          "minutes": 268,
+          "shots": 4,
           "shots_on_target": 1,
-          "box_touches": 8,
-          "chances_created": 4
+          "box_touches": 10,
+          "chances_created": 6
         }
       },
       "replacement": {
@@ -46708,7 +46693,20 @@
         "roster_score": 54.5,
         "stash_score": 51.9,
         "recommendation": "PASS",
-        "recommendation_reason": "Current value does not justify using a roster spot."
+        "recommendation_reason": "Current value does not justify using a roster spot.",
+        "underlying_stats": {
+          "gameweeks": [
+            14,
+            15,
+            16,
+            17
+          ],
+          "minutes": 24,
+          "shots": 0,
+          "shots_on_target": 0,
+          "box_touches": 0,
+          "chances_created": 2
+        }
       },
       "replacement": {
         "model": "v0.6.0",
@@ -47384,7 +47382,8 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "minutes": 70,
           "shots": 0,
@@ -47626,13 +47625,14 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 270,
-          "shots": 1,
+          "minutes": 360,
+          "shots": 2,
           "shots_on_target": 0,
-          "box_touches": 2,
-          "chances_created": 1
+          "box_touches": 5,
+          "chances_created": 2
         }
       },
       "replacement": {
@@ -47863,7 +47863,8 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "minutes": 1,
           "shots": 0,
@@ -48100,13 +48101,14 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 45,
-          "shots": 1,
+          "minutes": 73,
+          "shots": 2,
           "shots_on_target": 0,
-          "box_touches": 3,
-          "chances_created": 0
+          "box_touches": 5,
+          "chances_created": 2
         }
       },
       "replacement": {
@@ -48775,7 +48777,20 @@
         "roster_score": 69.6,
         "stash_score": 67.7,
         "recommendation": "WATCH",
-        "recommendation_reason": "Interesting value, but not yet a clear claim signal."
+        "recommendation_reason": "Interesting value, but not yet a clear claim signal.",
+        "underlying_stats": {
+          "gameweeks": [
+            14,
+            15,
+            16,
+            17
+          ],
+          "minutes": 90,
+          "shots": 0,
+          "shots_on_target": 0,
+          "box_touches": 1,
+          "chances_created": 0
+        }
       },
       "replacement": {
         "model": "v0.6.0",
@@ -49007,13 +49022,14 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 123,
-          "shots": 8,
-          "shots_on_target": 3,
-          "box_touches": 9,
-          "chances_created": 0
+          "minutes": 186,
+          "shots": 11,
+          "shots_on_target": 5,
+          "box_touches": 13,
+          "chances_created": 1
         }
       },
       "replacement": {
@@ -49246,7 +49262,8 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "minutes": 30,
           "shots": 3,
@@ -49922,13 +49939,14 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 205,
-          "shots": 1,
+          "minutes": 277,
+          "shots": 2,
           "shots_on_target": 0,
-          "box_touches": 5,
-          "chances_created": 6
+          "box_touches": 7,
+          "chances_created": 8
         }
       },
       "replacement": {
@@ -50161,13 +50179,14 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 269,
-          "shots": 8,
-          "shots_on_target": 1,
-          "box_touches": 8,
-          "chances_created": 5
+          "minutes": 358,
+          "shots": 10,
+          "shots_on_target": 2,
+          "box_touches": 9,
+          "chances_created": 6
         }
       },
       "replacement": {
@@ -50399,7 +50418,8 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "minutes": 22,
           "shots": 1,
@@ -50632,7 +50652,8 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "minutes": 45,
           "shots": 0,
@@ -51086,12 +51107,13 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 88,
+          "minutes": 112,
           "shots": 2,
           "shots_on_target": 1,
-          "box_touches": 2,
+          "box_touches": 3,
           "chances_created": 1
         }
       },
@@ -51328,13 +51350,14 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 71,
+          "minutes": 149,
           "shots": 0,
           "shots_on_target": 0,
-          "box_touches": 4,
-          "chances_created": 3
+          "box_touches": 6,
+          "chances_created": 7
         }
       },
       "replacement": {
@@ -51569,13 +51592,14 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 247,
-          "shots": 11,
-          "shots_on_target": 4,
-          "box_touches": 21,
-          "chances_created": 0
+          "minutes": 336,
+          "shots": 12,
+          "shots_on_target": 5,
+          "box_touches": 27,
+          "chances_created": 1
         }
       },
       "replacement": {
@@ -51803,7 +51827,20 @@
         "roster_score": 60.7,
         "stash_score": 60.3,
         "recommendation": "PASS",
-        "recommendation_reason": "Current value does not justify using a roster spot."
+        "recommendation_reason": "Current value does not justify using a roster spot.",
+        "underlying_stats": {
+          "gameweeks": [
+            14,
+            15,
+            16,
+            17
+          ],
+          "minutes": 15,
+          "shots": 0,
+          "shots_on_target": 0,
+          "box_touches": 0,
+          "chances_created": 0
+        }
       },
       "replacement": {
         "model": "v0.6.0",
@@ -52035,9 +52072,10 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 270,
+          "minutes": 360,
           "shots": 3,
           "shots_on_target": 0,
           "box_touches": 5,
@@ -52494,9 +52532,10 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 12,
+          "minutes": 21,
           "shots": 0,
           "shots_on_target": 0,
           "box_touches": 6,
@@ -52727,9 +52766,10 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 105,
+          "minutes": 139,
           "shots": 1,
           "shots_on_target": 0,
           "box_touches": 6,
@@ -52965,13 +53005,14 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 234,
+          "minutes": 298,
           "shots": 6,
           "shots_on_target": 0,
           "box_touches": 12,
-          "chances_created": 6
+          "chances_created": 7
         }
       },
       "replacement": {
@@ -53207,7 +53248,8 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "minutes": 198,
           "shots": 3,
@@ -53441,13 +53483,14 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 138,
+          "minutes": 172,
           "shots": 2,
           "shots_on_target": 2,
           "box_touches": 4,
-          "chances_created": 1
+          "chances_created": 2
         }
       },
       "replacement": {
@@ -54125,9 +54168,10 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 270,
+          "minutes": 273,
           "shots": 1,
           "shots_on_target": 0,
           "box_touches": 1,
@@ -54365,9 +54409,10 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 87,
+          "minutes": 104,
           "shots": 2,
           "shots_on_target": 1,
           "box_touches": 6,
@@ -54828,13 +54873,14 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 242,
+          "minutes": 332,
           "shots": 2,
           "shots_on_target": 0,
           "box_touches": 1,
-          "chances_created": 0
+          "chances_created": 1
         }
       },
       "replacement": {
@@ -55287,9 +55333,10 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 103,
+          "minutes": 122,
           "shots": 0,
           "shots_on_target": 0,
           "box_touches": 0,
@@ -55527,7 +55574,8 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "minutes": 1,
           "shots": 0,
@@ -55767,13 +55815,14 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 200,
-          "shots": 3,
+          "minutes": 287,
+          "shots": 5,
           "shots_on_target": 0,
-          "box_touches": 3,
-          "chances_created": 1
+          "box_touches": 5,
+          "chances_created": 2
         }
       },
       "replacement": {
@@ -56004,13 +56053,14 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 204,
-          "shots": 10,
-          "shots_on_target": 6,
-          "box_touches": 16,
-          "chances_created": 2
+          "minutes": 269,
+          "shots": 11,
+          "shots_on_target": 7,
+          "box_touches": 18,
+          "chances_created": 3
         }
       },
       "replacement": {
@@ -56242,9 +56292,10 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 60,
+          "minutes": 62,
           "shots": 4,
           "shots_on_target": 1,
           "box_touches": 5,
@@ -56474,7 +56525,8 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "minutes": 270,
           "shots": 3,
@@ -56712,13 +56764,14 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 269,
-          "shots": 8,
-          "shots_on_target": 3,
-          "box_touches": 21,
-          "chances_created": 3
+          "minutes": 350,
+          "shots": 11,
+          "shots_on_target": 4,
+          "box_touches": 27,
+          "chances_created": 4
         }
       },
       "replacement": {
@@ -56951,12 +57004,13 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 270,
-          "shots": 1,
+          "minutes": 360,
+          "shots": 2,
           "shots_on_target": 1,
-          "box_touches": 1,
+          "box_touches": 4,
           "chances_created": 0
         }
       },
@@ -57635,9 +57689,10 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 7,
+          "minutes": 10,
           "shots": 0,
           "shots_on_target": 0,
           "box_touches": 0,
@@ -57877,7 +57932,8 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "minutes": 106,
           "shots": 2,
@@ -58108,7 +58164,8 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "minutes": 247,
           "shots": 3,
@@ -58799,9 +58856,10 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 270,
+          "minutes": 360,
           "shots": 0,
           "shots_on_target": 0,
           "box_touches": 0,
@@ -59031,7 +59089,8 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "minutes": 97,
           "shots": 0,
@@ -59711,9 +59770,10 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 270,
+          "minutes": 342,
           "shots": 2,
           "shots_on_target": 0,
           "box_touches": 6,
@@ -60171,9 +60231,10 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 176,
+          "minutes": 249,
           "shots": 0,
           "shots_on_target": 0,
           "box_touches": 1,
@@ -60632,7 +60693,8 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "minutes": 54,
           "shots": 1,
@@ -60865,9 +60927,10 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 90,
+          "minutes": 99,
           "shots": 1,
           "shots_on_target": 0,
           "box_touches": 0,
@@ -61107,13 +61170,14 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 244,
-          "shots": 1,
+          "minutes": 334,
+          "shots": 5,
           "shots_on_target": 1,
-          "box_touches": 0,
-          "chances_created": 1
+          "box_touches": 1,
+          "chances_created": 3
         }
       },
       "replacement": {
@@ -61784,12 +61848,13 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 105,
-          "shots": 1,
+          "minutes": 195,
+          "shots": 2,
           "shots_on_target": 1,
-          "box_touches": 5,
+          "box_touches": 7,
           "chances_created": 3
         }
       },
@@ -62245,9 +62310,10 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 270,
+          "minutes": 360,
           "shots": 0,
           "shots_on_target": 0,
           "box_touches": 0,
@@ -62477,12 +62543,13 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 89,
-          "shots": 1,
+          "minutes": 115,
+          "shots": 2,
           "shots_on_target": 0,
-          "box_touches": 3,
+          "box_touches": 7,
           "chances_created": 1
         }
       },
@@ -62714,12 +62781,13 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 217,
-          "shots": 1,
+          "minutes": 240,
+          "shots": 3,
           "shots_on_target": 0,
-          "box_touches": 8,
+          "box_touches": 9,
           "chances_created": 4
         }
       },
@@ -63404,7 +63472,20 @@
         "roster_score": 45.5,
         "stash_score": 41.5,
         "recommendation": "PASS",
-        "recommendation_reason": "Current value does not justify using a roster spot."
+        "recommendation_reason": "Current value does not justify using a roster spot.",
+        "underlying_stats": {
+          "gameweeks": [
+            14,
+            15,
+            16,
+            17
+          ],
+          "minutes": 12,
+          "shots": 0,
+          "shots_on_target": 0,
+          "box_touches": 0,
+          "chances_created": 0
+        }
       },
       "replacement": {
         "model": "v0.6.0",
@@ -63630,7 +63711,8 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "minutes": 7,
           "shots": 0,
@@ -63870,13 +63952,14 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 93,
+          "minutes": 168,
           "shots": 1,
           "shots_on_target": 0,
-          "box_touches": 2,
-          "chances_created": 2
+          "box_touches": 3,
+          "chances_created": 5
         }
       },
       "replacement": {
@@ -64108,12 +64191,13 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 101,
+          "minutes": 126,
           "shots": 2,
           "shots_on_target": 0,
-          "box_touches": 2,
+          "box_touches": 3,
           "chances_created": 1
         }
       },
@@ -64783,9 +64867,10 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 10,
+          "minutes": 11,
           "shots": 0,
           "shots_on_target": 0,
           "box_touches": 0,
@@ -65246,12 +65331,13 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 10,
+          "minutes": 72,
           "shots": 0,
           "shots_on_target": 0,
-          "box_touches": 0,
+          "box_touches": 1,
           "chances_created": 0
         }
       },
@@ -65487,9 +65573,10 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 256,
+          "minutes": 331,
           "shots": 1,
           "shots_on_target": 1,
           "box_touches": 4,
@@ -65725,12 +65812,13 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 38,
+          "minutes": 128,
           "shots": 0,
           "shots_on_target": 0,
-          "box_touches": 2,
+          "box_touches": 3,
           "chances_created": 1
         }
       },
@@ -65994,244 +66082,6 @@
       }
     },
     {
-      "player_id": 534,
-      "player": "Hume",
-      "club": "SUN",
-      "team_id": 20,
-      "team_code": 56,
-      "position": "DEF",
-      "status": "a",
-      "chance_next_round": null,
-      "news": "",
-      "news_added": null,
-      "event_points": 5,
-      "total_points": 67,
-      "minutes": 1270,
-      "starts": 14,
-      "goals_scored": 1,
-      "assists": 4,
-      "clean_sheets": 6,
-      "bonus": 4,
-      "expected_goal_involvements": "3.66",
-      "form": "5.8",
-      "points_per_game": "4.2",
-      "expected_points_next": null,
-      "fixtures": [
-        {
-          "gameweek": 18,
-          "matches": [
-            {
-              "opponent_id": 16,
-              "opponent": "MUN",
-              "venue": "A",
-              "difficulty": 3,
-              "kickoff_time": "2026-12-30T19:30:00Z",
-              "started": false,
-              "finished": false
-            }
-          ]
-        },
-        {
-          "gameweek": 19,
-          "matches": [
-            {
-              "opponent_id": 11,
-              "opponent": "HUL",
-              "venue": "H",
-              "difficulty": 3,
-              "kickoff_time": "2027-01-02T15:00:00Z",
-              "started": false,
-              "finished": false
-            }
-          ]
-        },
-        {
-          "gameweek": 20,
-          "matches": [
-            {
-              "opponent_id": 14,
-              "opponent": "LIV",
-              "venue": "H",
-              "difficulty": 4,
-              "kickoff_time": "2027-01-05T20:15:00Z",
-              "started": false,
-              "finished": false
-            }
-          ]
-        },
-        {
-          "gameweek": 21,
-          "matches": [
-            {
-              "opponent_id": 6,
-              "opponent": "CHE",
-              "venue": "A",
-              "difficulty": 4,
-              "kickoff_time": "2027-01-16T15:00:00Z",
-              "started": false,
-              "finished": false
-            }
-          ]
-        }
-      ],
-      "intelligence": {
-        "model": "v0.6.2",
-        "baseline_score": 80.6,
-        "fixture_score": 52.0,
-        "future_fixture_score": 48.0,
-        "availability_score": 100.0,
-        "post_return_fixture_score": null,
-        "stash_fixture_score": 48.0,
-        "start_probability": 99.6,
-        "expected_minutes": 89.7,
-        "usage_score": 99.6,
-        "sample_confidence": 75.0,
-        "role_evidence": "HIGH",
-        "floor_score": 91.6,
-        "upside_score": 78.6,
-        "points_per_90": 4.53,
-        "attack_returns_per_90": 0.29,
-        "projection": {
-          "model": "calibrated-v1-2025-2026",
-          "base": 3.315,
-          "home": 0.422,
-          "difficulty": -0.779,
-          "match_minutes": 82.06,
-          "minutes_reliability": 0.9161
-        },
-        "historical_prior_active": true,
-        "recent_match_evidence": {
-          "version": "v1",
-          "status": "available",
-          "score": 80.8,
-          "grade": "A",
-          "adjustment": 3.08,
-          "confidence": 100.0,
-          "completed_gameweeks": 4,
-          "appearances": 4,
-          "minutes": 360,
-          "starts": 4,
-          "gameweeks": [
-            {
-              "gameweek": 17,
-              "minutes": 90,
-              "starts": 1,
-              "points": 5,
-              "bonus": 0,
-              "bps": 15,
-              "xg": 0.04,
-              "xa": 0.01,
-              "xgi": 0.05,
-              "defensive_contribution": 6,
-              "played": true,
-              "grade_score": 66.8,
-              "grade": "B"
-            },
-            {
-              "gameweek": 16,
-              "minutes": 90,
-              "starts": 1,
-              "points": 8,
-              "bonus": 1,
-              "bps": 28,
-              "xg": 0.31,
-              "xa": 0.69,
-              "xgi": 1.0,
-              "defensive_contribution": 3,
-              "played": true,
-              "grade_score": 87.0,
-              "grade": "A"
-            },
-            {
-              "gameweek": 15,
-              "minutes": 90,
-              "starts": 1,
-              "points": 4,
-              "bonus": 0,
-              "bps": 11,
-              "xg": 0.04,
-              "xa": 0.69,
-              "xgi": 0.73,
-              "defensive_contribution": 4,
-              "played": true,
-              "grade_score": 70.2,
-              "grade": "B"
-            },
-            {
-              "gameweek": 14,
-              "minutes": 90,
-              "starts": 1,
-              "points": 14,
-              "bonus": 3,
-              "bps": 39,
-              "xg": 0.79,
-              "xa": 0.01,
-              "xgi": 0.8,
-              "defensive_contribution": 8,
-              "played": true,
-              "grade_score": 95.7,
-              "grade": "A+"
-            }
-          ]
-        },
-        "return_projection": null,
-        "injury_return_signal": "fit",
-        "expected_return": null,
-        "expected_return_gameweek": null,
-        "health_trend": "stable",
-        "roster_score": 81.7,
-        "stash_score": 74.3,
-        "recommendation": "CLAIM",
-        "recommendation_reason": "High immediate roster value and usable availability.",
-        "underlying_stats": {
-          "gameweeks": [
-            14,
-            15,
-            16
-          ],
-          "minutes": 270,
-          "shots": 6,
-          "shots_on_target": 1,
-          "box_touches": 9,
-          "chances_created": 7
-        }
-      },
-      "replacement": {
-        "model": "v0.6.0",
-        "drop_player_id": 356,
-        "drop_player": "Virgil",
-        "drop_club": "LIV",
-        "position": "DEF",
-        "roster_delta": 32.3,
-        "immediate_delta": 48.1,
-        "future_delta": 25.8,
-        "floor_delta": 42.4,
-        "upside_delta": 27.0,
-        "combined_delta": 36.1,
-        "confidence": "HIGH",
-        "preseason_guardrail": false,
-        "true_stash_candidate": false,
-        "action": "PRIORITY MOVE",
-        "comparison_action": "SWAP NOW",
-        "policy_revision": "20261225.1",
-        "reason": "Strong improvement with high evidence and usable minutes this week; addresses an availability or playing-time weakness.",
-        "priority_checks_failed": [],
-        "group_rank": 1,
-        "lead_player_id": 534,
-        "lead_player": "Hume",
-        "projected_points_gain": {
-          "gameweeks": [
-            18,
-            19,
-            20,
-            21
-          ],
-          "next": 0.5,
-          "window": -1.9
-        }
-      }
-    },
-    {
       "player_id": 211,
       "player": "Yeremy",
       "club": "CRY",
@@ -66425,12 +66275,13 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 243,
-          "shots": 4,
+          "minutes": 332,
+          "shots": 5,
           "shots_on_target": 2,
-          "box_touches": 9,
+          "box_touches": 10,
           "chances_created": 2
         }
       },
@@ -66662,13 +66513,14 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 97,
-          "shots": 5,
+          "minutes": 125,
+          "shots": 6,
           "shots_on_target": 1,
-          "box_touches": 9,
-          "chances_created": 5
+          "box_touches": 11,
+          "chances_created": 6
         }
       },
       "replacement": {
@@ -67124,9 +66976,10 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 270,
+          "minutes": 360,
           "shots": 2,
           "shots_on_target": 1,
           "box_touches": 3,
@@ -67361,7 +67214,8 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "minutes": 2,
           "shots": 0,
@@ -68044,7 +67898,8 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "minutes": 3,
           "shots": 1,
@@ -68728,7 +68583,8 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "minutes": 8,
           "shots": 0,
@@ -68969,9 +68825,10 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 268,
+          "minutes": 358,
           "shots": 0,
           "shots_on_target": 0,
           "box_touches": 0,
@@ -69208,13 +69065,14 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 221,
-          "shots": 7,
+          "minutes": 266,
+          "shots": 8,
           "shots_on_target": 2,
-          "box_touches": 8,
-          "chances_created": 2
+          "box_touches": 12,
+          "chances_created": 3
         }
       },
       "replacement": {
@@ -69448,12 +69306,13 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 260,
+          "minutes": 350,
           "shots": 3,
           "shots_on_target": 0,
-          "box_touches": 7,
+          "box_touches": 8,
           "chances_created": 3
         }
       },
@@ -69686,7 +69545,8 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "minutes": 10,
           "shots": 0,
@@ -69928,12 +69788,13 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 170,
-          "shots": 6,
+          "minutes": 260,
+          "shots": 7,
           "shots_on_target": 2,
-          "box_touches": 8,
+          "box_touches": 10,
           "chances_created": 5
         }
       },
@@ -71277,7 +71138,8 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "minutes": 12,
           "shots": 0,
@@ -71519,13 +71381,14 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 189,
+          "minutes": 279,
           "shots": 4,
           "shots_on_target": 1,
-          "box_touches": 8,
-          "chances_created": 4
+          "box_touches": 10,
+          "chances_created": 5
         }
       },
       "replacement": {
@@ -71979,10 +71842,11 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 27,
-          "shots": 2,
+          "minutes": 41,
+          "shots": 3,
           "shots_on_target": 1,
           "box_touches": 1,
           "chances_created": 1
@@ -72221,7 +72085,8 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "minutes": 55,
           "shots": 3,
@@ -72454,12 +72319,13 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 210,
+          "minutes": 291,
           "shots": 4,
           "shots_on_target": 0,
-          "box_touches": 8,
+          "box_touches": 11,
           "chances_created": 3
         }
       },
@@ -72693,7 +72559,8 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "minutes": 57,
           "shots": 0,
@@ -72926,9 +72793,10 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 95,
+          "minutes": 154,
           "shots": 1,
           "shots_on_target": 1,
           "box_touches": 0,
@@ -73168,12 +73036,13 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 123,
-          "shots": 5,
-          "shots_on_target": 1,
-          "box_touches": 5,
+          "minutes": 142,
+          "shots": 7,
+          "shots_on_target": 2,
+          "box_touches": 7,
           "chances_created": 2
         }
       },
@@ -73630,12 +73499,13 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 89,
-          "shots": 5,
+          "minutes": 105,
+          "shots": 6,
           "shots_on_target": 2,
-          "box_touches": 5,
+          "box_touches": 6,
           "chances_created": 0
         }
       },
@@ -73871,12 +73741,13 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 45,
-          "shots": 0,
-          "shots_on_target": 0,
-          "box_touches": 0,
+          "minutes": 90,
+          "shots": 1,
+          "shots_on_target": 1,
+          "box_touches": 3,
           "chances_created": 0
         }
       },
@@ -74331,12 +74202,13 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 79,
-          "shots": 2,
+          "minutes": 110,
+          "shots": 3,
           "shots_on_target": 0,
-          "box_touches": 4,
+          "box_touches": 6,
           "chances_created": 1
         }
       },
@@ -74572,9 +74444,10 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 223,
+          "minutes": 268,
           "shots": 1,
           "shots_on_target": 0,
           "box_touches": 2,
@@ -74813,13 +74686,14 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 220,
-          "shots": 2,
+          "minutes": 251,
+          "shots": 4,
           "shots_on_target": 1,
-          "box_touches": 1,
-          "chances_created": 2
+          "box_touches": 2,
+          "chances_created": 3
         }
       },
       "replacement": {
@@ -75053,9 +74927,10 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 242,
+          "minutes": 257,
           "shots": 0,
           "shots_on_target": 0,
           "box_touches": 0,
@@ -75293,12 +75168,13 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 36,
+          "minutes": 38,
           "shots": 1,
           "shots_on_target": 1,
-          "box_touches": 3,
+          "box_touches": 4,
           "chances_created": 0
         }
       },
@@ -76206,13 +76082,14 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 106,
+          "minutes": 196,
           "shots": 2,
           "shots_on_target": 0,
           "box_touches": 3,
-          "chances_created": 4
+          "chances_created": 5
         }
       },
       "replacement": {
@@ -76887,13 +76764,14 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 224,
-          "shots": 5,
+          "minutes": 290,
+          "shots": 6,
           "shots_on_target": 1,
-          "box_touches": 10,
-          "chances_created": 3
+          "box_touches": 13,
+          "chances_created": 4
         }
       },
       "replacement": {
@@ -77128,12 +77006,13 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 158,
-          "shots": 10,
-          "shots_on_target": 4,
-          "box_touches": 18,
+          "minutes": 248,
+          "shots": 13,
+          "shots_on_target": 6,
+          "box_touches": 23,
           "chances_created": 1
         }
       },
@@ -77365,9 +77244,10 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 228,
+          "minutes": 239,
           "shots": 2,
           "shots_on_target": 1,
           "box_touches": 0,
@@ -77831,13 +77711,14 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 194,
-          "shots": 1,
-          "shots_on_target": 1,
-          "box_touches": 3,
-          "chances_created": 1
+          "minutes": 284,
+          "shots": 4,
+          "shots_on_target": 3,
+          "box_touches": 6,
+          "chances_created": 2
         }
       },
       "replacement": {
@@ -78065,9 +77946,10 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 94,
+          "minutes": 99,
           "shots": 3,
           "shots_on_target": 0,
           "box_touches": 3,
@@ -78296,13 +78178,14 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 64,
-          "shots": 0,
-          "shots_on_target": 0,
-          "box_touches": 0,
-          "chances_created": 0
+          "minutes": 138,
+          "shots": 3,
+          "shots_on_target": 1,
+          "box_touches": 2,
+          "chances_created": 1
         }
       },
       "replacement": {
@@ -78538,9 +78421,10 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 17,
+          "minutes": 18,
           "shots": 1,
           "shots_on_target": 0,
           "box_touches": 3,
@@ -79000,7 +78884,8 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "minutes": 120,
           "shots": 1,
@@ -79233,9 +79118,10 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 90,
+          "minutes": 172,
           "shots": 3,
           "shots_on_target": 1,
           "box_touches": 2,
@@ -79695,9 +79581,10 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 81,
+          "minutes": 82,
           "shots": 1,
           "shots_on_target": 0,
           "box_touches": 1,
@@ -79937,13 +79824,14 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 270,
+          "minutes": 360,
           "shots": 4,
           "shots_on_target": 1,
-          "box_touches": 5,
-          "chances_created": 3
+          "box_touches": 6,
+          "chances_created": 4
         }
       },
       "replacement": {
@@ -80179,7 +80067,8 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "minutes": 103,
           "shots": 1,
@@ -80862,13 +80751,14 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 121,
-          "shots": 3,
+          "minutes": 166,
+          "shots": 5,
           "shots_on_target": 1,
-          "box_touches": 6,
-          "chances_created": 0
+          "box_touches": 12,
+          "chances_created": 5
         }
       },
       "replacement": {
@@ -81326,7 +81216,8 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "minutes": 4,
           "shots": 0,
@@ -81779,13 +81670,14 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 90,
+          "minutes": 180,
           "shots": 0,
           "shots_on_target": 0,
-          "box_touches": 2,
-          "chances_created": 0
+          "box_touches": 3,
+          "chances_created": 1
         }
       },
       "replacement": {
@@ -82021,12 +81913,13 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 83,
+          "minutes": 111,
           "shots": 3,
           "shots_on_target": 2,
-          "box_touches": 4,
+          "box_touches": 6,
           "chances_created": 1
         }
       },
@@ -82254,13 +82147,14 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 166,
-          "shots": 2,
+          "minutes": 254,
+          "shots": 3,
           "shots_on_target": 1,
-          "box_touches": 11,
-          "chances_created": 2
+          "box_touches": 20,
+          "chances_created": 3
         }
       },
       "replacement": {
@@ -82494,9 +82388,10 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 38,
+          "minutes": 56,
           "shots": 0,
           "shots_on_target": 0,
           "box_touches": 0,
@@ -82948,7 +82843,8 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "minutes": 180,
           "shots": 0,
@@ -83845,12 +83741,13 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 78,
-          "shots": 8,
-          "shots_on_target": 2,
-          "box_touches": 5,
+          "minutes": 141,
+          "shots": 9,
+          "shots_on_target": 3,
+          "box_touches": 6,
           "chances_created": 0
         }
       },
@@ -84083,7 +83980,8 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "minutes": 161,
           "shots": 3,
@@ -84319,7 +84217,20 @@
         "roster_score": 46.4,
         "stash_score": 43.1,
         "recommendation": "PASS",
-        "recommendation_reason": "Current value does not justify using a roster spot."
+        "recommendation_reason": "Current value does not justify using a roster spot.",
+        "underlying_stats": {
+          "gameweeks": [
+            14,
+            15,
+            16,
+            17
+          ],
+          "minutes": 4,
+          "shots": 1,
+          "shots_on_target": 0,
+          "box_touches": 3,
+          "chances_created": 0
+        }
       },
       "replacement": {
         "model": "v0.6.0",
@@ -84988,9 +84899,10 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 270,
+          "minutes": 360,
           "shots": 3,
           "shots_on_target": 0,
           "box_touches": 4,
@@ -85447,9 +85359,10 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 20,
+          "minutes": 36,
           "shots": 0,
           "shots_on_target": 0,
           "box_touches": 1,
@@ -85689,12 +85602,13 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 41,
+          "minutes": 131,
           "shots": 0,
           "shots_on_target": 0,
-          "box_touches": 0,
+          "box_touches": 2,
           "chances_created": 0
         }
       },
@@ -85930,13 +85844,14 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 111,
+          "minutes": 156,
           "shots": 3,
           "shots_on_target": 1,
-          "box_touches": 2,
-          "chances_created": 1
+          "box_touches": 3,
+          "chances_created": 3
         }
       },
       "replacement": {
@@ -86171,13 +86086,14 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 268,
+          "minutes": 358,
           "shots": 1,
           "shots_on_target": 0,
           "box_touches": 3,
-          "chances_created": 1
+          "chances_created": 2
         }
       },
       "replacement": {
@@ -86409,12 +86325,13 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 270,
+          "minutes": 336,
           "shots": 1,
           "shots_on_target": 0,
-          "box_touches": 5,
+          "box_touches": 6,
           "chances_created": 1
         }
       },
@@ -86651,12 +86568,13 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 180,
-          "shots": 0,
+          "minutes": 270,
+          "shots": 2,
           "shots_on_target": 0,
-          "box_touches": 1,
+          "box_touches": 2,
           "chances_created": 1
         }
       },
@@ -86883,7 +86801,20 @@
         "roster_score": 45.4,
         "stash_score": 44.4,
         "recommendation": "PASS",
-        "recommendation_reason": "Current value does not justify using a roster spot."
+        "recommendation_reason": "Current value does not justify using a roster spot.",
+        "underlying_stats": {
+          "gameweeks": [
+            14,
+            15,
+            16,
+            17
+          ],
+          "minutes": 9,
+          "shots": 0,
+          "shots_on_target": 0,
+          "box_touches": 0,
+          "chances_created": 0
+        }
       },
       "replacement": {
         "model": "v0.6.0",
@@ -87329,12 +87260,13 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 30,
+          "minutes": 32,
           "shots": 2,
           "shots_on_target": 1,
-          "box_touches": 2,
+          "box_touches": 3,
           "chances_created": 0
         }
       },
@@ -87562,9 +87494,10 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 270,
+          "minutes": 360,
           "shots": 2,
           "shots_on_target": 0,
           "box_touches": 0,
@@ -87795,7 +87728,20 @@
         "roster_score": 44.4,
         "stash_score": 45.2,
         "recommendation": "PASS",
-        "recommendation_reason": "Current value does not justify using a roster spot."
+        "recommendation_reason": "Current value does not justify using a roster spot.",
+        "underlying_stats": {
+          "gameweeks": [
+            14,
+            15,
+            16,
+            17
+          ],
+          "minutes": 1,
+          "shots": 0,
+          "shots_on_target": 0,
+          "box_touches": 0,
+          "chances_created": 0
+        }
       },
       "replacement": {
         "model": "v0.6.0",
@@ -88021,13 +87967,14 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 117,
-          "shots": 1,
-          "shots_on_target": 0,
-          "box_touches": 4,
-          "chances_created": 0
+          "minutes": 207,
+          "shots": 2,
+          "shots_on_target": 1,
+          "box_touches": 5,
+          "chances_created": 1
         }
       },
       "replacement": {
@@ -88266,7 +88213,8 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "minutes": 29,
           "shots": 0,
@@ -88720,9 +88668,10 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 180,
+          "minutes": 270,
           "shots": 1,
           "shots_on_target": 0,
           "box_touches": 2,
@@ -88958,13 +88907,14 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 206,
-          "shots": 1,
+          "minutes": 296,
+          "shots": 2,
           "shots_on_target": 0,
           "box_touches": 0,
-          "chances_created": 1
+          "chances_created": 3
         }
       },
       "replacement": {
@@ -89199,13 +89149,14 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 32,
+          "minutes": 41,
           "shots": 2,
           "shots_on_target": 1,
-          "box_touches": 4,
-          "chances_created": 0
+          "box_touches": 5,
+          "chances_created": 1
         }
       },
       "replacement": {
@@ -89432,7 +89383,20 @@
         "roster_score": 61.4,
         "stash_score": 61.6,
         "recommendation": "PASS",
-        "recommendation_reason": "Current value does not justify using a roster spot."
+        "recommendation_reason": "Current value does not justify using a roster spot.",
+        "underlying_stats": {
+          "gameweeks": [
+            14,
+            15,
+            16,
+            17
+          ],
+          "minutes": 1,
+          "shots": 0,
+          "shots_on_target": 0,
+          "box_touches": 0,
+          "chances_created": 0
+        }
       },
       "replacement": {
         "model": "v0.6.0",
@@ -89888,12 +89852,13 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 93,
+          "minutes": 162,
           "shots": 1,
           "shots_on_target": 1,
-          "box_touches": 5,
+          "box_touches": 8,
           "chances_created": 3
         }
       },
@@ -90131,7 +90096,8 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "minutes": 57,
           "shots": 0,
@@ -90363,9 +90329,10 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 108,
+          "minutes": 120,
           "shots": 0,
           "shots_on_target": 0,
           "box_touches": 0,
@@ -91046,12 +91013,13 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 76,
-          "shots": 2,
+          "minutes": 166,
+          "shots": 3,
           "shots_on_target": 2,
-          "box_touches": 3,
+          "box_touches": 4,
           "chances_created": 1
         }
       },
@@ -91288,7 +91256,8 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "minutes": 14,
           "shots": 0,
@@ -91529,13 +91498,14 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 36,
-          "shots": 0,
+          "minutes": 118,
+          "shots": 3,
           "shots_on_target": 0,
-          "box_touches": 0,
-          "chances_created": 1
+          "box_touches": 8,
+          "chances_created": 4
         }
       },
       "replacement": {
@@ -91991,12 +91961,13 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 38,
-          "shots": 0,
-          "shots_on_target": 0,
-          "box_touches": 2,
+          "minutes": 95,
+          "shots": 2,
+          "shots_on_target": 1,
+          "box_touches": 5,
           "chances_created": 1
         }
       },
@@ -92452,7 +92423,8 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "minutes": 149,
           "shots": 4,
@@ -93140,7 +93112,8 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "minutes": 111,
           "shots": 6,
@@ -93601,7 +93574,8 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "minutes": 43,
           "shots": 1,
@@ -94716,13 +94690,14 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 180,
+          "minutes": 267,
           "shots": 0,
           "shots_on_target": 0,
-          "box_touches": 1,
-          "chances_created": 0
+          "box_touches": 2,
+          "chances_created": 1
         }
       },
       "replacement": {
@@ -95400,9 +95375,10 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 62,
+          "minutes": 78,
           "shots": 0,
           "shots_on_target": 0,
           "box_touches": 0,
@@ -96076,13 +96052,14 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 30,
-          "shots": 1,
+          "minutes": 43,
+          "shots": 2,
           "shots_on_target": 1,
-          "box_touches": 3,
-          "chances_created": 0
+          "box_touches": 5,
+          "chances_created": 1
         }
       },
       "replacement": {
@@ -96307,7 +96284,8 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "minutes": 13,
           "shots": 0,
@@ -96978,7 +96956,20 @@
         "roster_score": 40.9,
         "stash_score": 38.4,
         "recommendation": "PASS",
-        "recommendation_reason": "Current value does not justify using a roster spot."
+        "recommendation_reason": "Current value does not justify using a roster spot.",
+        "underlying_stats": {
+          "gameweeks": [
+            14,
+            15,
+            16,
+            17
+          ],
+          "minutes": 3,
+          "shots": 0,
+          "shots_on_target": 0,
+          "box_touches": 0,
+          "chances_created": 0
+        }
       },
       "replacement": {
         "model": "v0.6.0",
@@ -97204,13 +97195,14 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 23,
+          "minutes": 40,
           "shots": 0,
           "shots_on_target": 0,
-          "box_touches": 1,
-          "chances_created": 0
+          "box_touches": 3,
+          "chances_created": 1
         }
       },
       "replacement": {
@@ -97439,7 +97431,20 @@
         "roster_score": 51.3,
         "stash_score": 52.9,
         "recommendation": "PASS",
-        "recommendation_reason": "Current value does not justify using a roster spot."
+        "recommendation_reason": "Current value does not justify using a roster spot.",
+        "underlying_stats": {
+          "gameweeks": [
+            14,
+            15,
+            16,
+            17
+          ],
+          "minutes": 1,
+          "shots": 0,
+          "shots_on_target": 0,
+          "box_touches": 0,
+          "chances_created": 0
+        }
       },
       "replacement": {
         "model": "v0.6.0",
@@ -97672,9 +97677,10 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 270,
+          "minutes": 360,
           "shots": 0,
           "shots_on_target": 0,
           "box_touches": 0,
@@ -97901,12 +97907,13 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 54,
+          "minutes": 111,
           "shots": 0,
           "shots_on_target": 0,
-          "box_touches": 2,
+          "box_touches": 5,
           "chances_created": 0
         }
       },
@@ -98133,7 +98140,8 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "minutes": 3,
           "shots": 0,
@@ -98807,12 +98815,13 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 161,
-          "shots": 4,
+          "minutes": 235,
+          "shots": 5,
           "shots_on_target": 1,
-          "box_touches": 7,
+          "box_touches": 9,
           "chances_created": 1
         }
       },
@@ -99711,9 +99720,10 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 2,
+          "minutes": 26,
           "shots": 0,
           "shots_on_target": 0,
           "box_touches": 0,
@@ -100171,9 +100181,10 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 31,
+          "minutes": 58,
           "shots": 0,
           "shots_on_target": 0,
           "box_touches": 0,
@@ -100411,12 +100422,13 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 270,
-          "shots": 6,
-          "shots_on_target": 1,
-          "box_touches": 7,
+          "minutes": 360,
+          "shots": 7,
+          "shots_on_target": 2,
+          "box_touches": 8,
           "chances_created": 2
         }
       },
@@ -100873,12 +100885,13 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 124,
-          "shots": 4,
+          "minutes": 214,
+          "shots": 5,
           "shots_on_target": 1,
-          "box_touches": 3,
+          "box_touches": 4,
           "chances_created": 1
         }
       },
@@ -101119,7 +101132,8 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "minutes": 37,
           "shots": 2,
@@ -101353,13 +101367,14 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 80,
+          "minutes": 98,
           "shots": 1,
           "shots_on_target": 0,
           "box_touches": 4,
-          "chances_created": 0
+          "chances_created": 1
         }
       },
       "replacement": {
@@ -101817,9 +101832,10 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 64,
+          "minutes": 82,
           "shots": 1,
           "shots_on_target": 0,
           "box_touches": 2,
@@ -102719,9 +102735,10 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 21,
+          "minutes": 83,
           "shots": 2,
           "shots_on_target": 1,
           "box_touches": 6,
@@ -103615,12 +103632,13 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 270,
-          "shots": 2,
-          "shots_on_target": 1,
-          "box_touches": 5,
+          "minutes": 360,
+          "shots": 3,
+          "shots_on_target": 2,
+          "box_touches": 6,
           "chances_created": 2
         }
       },
@@ -103853,12 +103871,13 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 137,
-          "shots": 3,
-          "shots_on_target": 1,
-          "box_touches": 5,
+          "minutes": 161,
+          "shots": 6,
+          "shots_on_target": 3,
+          "box_touches": 7,
           "chances_created": 2
         }
       },
@@ -104094,12 +104113,13 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 180,
-          "shots": 1,
-          "shots_on_target": 0,
-          "box_touches": 4,
+          "minutes": 261,
+          "shots": 3,
+          "shots_on_target": 1,
+          "box_touches": 8,
           "chances_created": 2
         }
       },
@@ -104560,7 +104580,8 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "minutes": 247,
           "shots": 0,
@@ -104797,7 +104818,8 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "minutes": 13,
           "shots": 0,
@@ -105031,13 +105053,14 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 191,
-          "shots": 3,
+          "minutes": 278,
+          "shots": 4,
           "shots_on_target": 2,
           "box_touches": 8,
-          "chances_created": 5
+          "chances_created": 7
         }
       },
       "replacement": {
@@ -105498,12 +105521,13 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 30,
-          "shots": 1,
-          "shots_on_target": 1,
-          "box_touches": 3,
+          "minutes": 43,
+          "shots": 2,
+          "shots_on_target": 2,
+          "box_touches": 4,
           "chances_created": 0
         }
       },
@@ -105739,9 +105763,10 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 35,
+          "minutes": 80,
           "shots": 0,
           "shots_on_target": 0,
           "box_touches": 0,
@@ -105972,12 +105997,13 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 262,
+          "minutes": 352,
           "shots": 1,
           "shots_on_target": 1,
-          "box_touches": 1,
+          "box_touches": 3,
           "chances_created": 1
         }
       },
@@ -106209,12 +106235,13 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 98,
-          "shots": 2,
+          "minutes": 170,
+          "shots": 3,
           "shots_on_target": 2,
-          "box_touches": 2,
+          "box_touches": 5,
           "chances_created": 0
         }
       },
@@ -106666,13 +106693,14 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 175,
-          "shots": 0,
-          "shots_on_target": 0,
-          "box_touches": 6,
-          "chances_created": 0
+          "minutes": 265,
+          "shots": 1,
+          "shots_on_target": 1,
+          "box_touches": 8,
+          "chances_created": 1
         }
       },
       "replacement": {
@@ -106899,13 +106927,14 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 185,
-          "shots": 1,
+          "minutes": 275,
+          "shots": 2,
           "shots_on_target": 1,
-          "box_touches": 1,
-          "chances_created": 0
+          "box_touches": 3,
+          "chances_created": 2
         }
       },
       "replacement": {
@@ -107133,7 +107162,20 @@
         "roster_score": 42.0,
         "stash_score": 38.9,
         "recommendation": "PASS",
-        "recommendation_reason": "Current value does not justify using a roster spot."
+        "recommendation_reason": "Current value does not justify using a roster spot.",
+        "underlying_stats": {
+          "gameweeks": [
+            14,
+            15,
+            16,
+            17
+          ],
+          "minutes": 3,
+          "shots": 0,
+          "shots_on_target": 0,
+          "box_touches": 0,
+          "chances_created": 0
+        }
       },
       "replacement": {
         "model": "v0.6.0",
@@ -107359,9 +107401,10 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 123,
+          "minutes": 190,
           "shots": 3,
           "shots_on_target": 2,
           "box_touches": 2,
@@ -107591,9 +107634,10 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 28,
+          "minutes": 90,
           "shots": 0,
           "shots_on_target": 0,
           "box_touches": 1,
@@ -107833,7 +107877,8 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "minutes": 1,
           "shots": 0,
@@ -108066,7 +108111,8 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "minutes": 50,
           "shots": 0,
@@ -109183,12 +109229,13 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 71,
-          "shots": 2,
-          "shots_on_target": 0,
-          "box_touches": 2,
+          "minutes": 146,
+          "shots": 3,
+          "shots_on_target": 1,
+          "box_touches": 6,
           "chances_created": 0
         }
       },
@@ -109646,7 +109693,20 @@
         "roster_score": 42.5,
         "stash_score": 40.1,
         "recommendation": "PASS",
-        "recommendation_reason": "Current value does not justify using a roster spot."
+        "recommendation_reason": "Current value does not justify using a roster spot.",
+        "underlying_stats": {
+          "gameweeks": [
+            14,
+            15,
+            16,
+            17
+          ],
+          "minutes": 1,
+          "shots": 0,
+          "shots_on_target": 0,
+          "box_touches": 4,
+          "chances_created": 1
+        }
       },
       "replacement": {
         "model": "v0.6.0",
@@ -110529,7 +110589,20 @@
         "roster_score": 63.4,
         "stash_score": 57.9,
         "recommendation": "PASS",
-        "recommendation_reason": "Current value does not justify using a roster spot."
+        "recommendation_reason": "Current value does not justify using a roster spot.",
+        "underlying_stats": {
+          "gameweeks": [
+            14,
+            15,
+            16,
+            17
+          ],
+          "minutes": 90,
+          "shots": 0,
+          "shots_on_target": 0,
+          "box_touches": 0,
+          "chances_created": 0
+        }
       },
       "replacement": {
         "model": "v0.6.0",
@@ -116469,6 +116542,482 @@
   ],
   "locked_players": [
     {
+      "player_id": 388,
+      "player": "Guéhi",
+      "club": "MCI",
+      "team_id": 15,
+      "team_code": 43,
+      "position": "DEF",
+      "status": "l",
+      "chance_next_round": 100,
+      "news": "",
+      "news_added": "2026-11-07T21:30:08.741792Z",
+      "event_points": 2,
+      "total_points": 57,
+      "minutes": 1350,
+      "starts": 16,
+      "goals_scored": 1,
+      "assists": 1,
+      "clean_sheets": 4,
+      "bonus": 5,
+      "expected_goal_involvements": "1.89",
+      "form": "3.0",
+      "points_per_game": "3.6",
+      "expected_points_next": null,
+      "fixtures": [
+        {
+          "gameweek": 18,
+          "matches": [
+            {
+              "opponent_id": 9,
+              "opponent": "EVE",
+              "venue": "A",
+              "difficulty": 3,
+              "kickoff_time": "2026-12-29T20:15:00Z",
+              "started": false,
+              "finished": false
+            }
+          ]
+        },
+        {
+          "gameweek": 19,
+          "matches": [
+            {
+              "opponent_id": 19,
+              "opponent": "TOT",
+              "venue": "H",
+              "difficulty": 3,
+              "kickoff_time": "2027-01-03T16:30:00Z",
+              "started": false,
+              "finished": false
+            }
+          ]
+        },
+        {
+          "gameweek": 20,
+          "matches": [
+            {
+              "opponent_id": 13,
+              "opponent": "LEE",
+              "venue": "A",
+              "difficulty": 4,
+              "kickoff_time": "2027-01-06T20:15:00Z",
+              "started": false,
+              "finished": false
+            }
+          ]
+        },
+        {
+          "gameweek": 21,
+          "matches": [
+            {
+              "opponent_id": 18,
+              "opponent": "NFO",
+              "venue": "H",
+              "difficulty": 2,
+              "kickoff_time": "2027-01-16T15:00:00Z",
+              "started": false,
+              "finished": false
+            }
+          ]
+        }
+      ],
+      "intelligence": {
+        "model": "v0.6.2",
+        "baseline_score": 69.3,
+        "fixture_score": 59.2,
+        "future_fixture_score": 58.8,
+        "availability_score": 100.0,
+        "post_return_fixture_score": null,
+        "stash_fixture_score": 58.8,
+        "start_probability": 100.0,
+        "expected_minutes": 90.0,
+        "usage_score": 100.0,
+        "sample_confidence": 83.0,
+        "role_evidence": "HIGH",
+        "floor_score": 86.6,
+        "upside_score": 72.8,
+        "points_per_90": 4.0,
+        "attack_returns_per_90": 0.14,
+        "projection": {
+          "model": "calibrated-v1-2025-2026",
+          "base": 3.23,
+          "home": 0.422,
+          "difficulty": -0.779,
+          "match_minutes": 82.06,
+          "minutes_reliability": 0.9161
+        },
+        "historical_prior_active": true,
+        "recent_match_evidence": {
+          "version": "v1",
+          "status": "available",
+          "score": 56.4,
+          "grade": "C",
+          "adjustment": 0.64,
+          "confidence": 100.0,
+          "completed_gameweeks": 4,
+          "appearances": 4,
+          "minutes": 360,
+          "starts": 4,
+          "gameweeks": [
+            {
+              "gameweek": 17,
+              "minutes": 90,
+              "starts": 1,
+              "points": 2,
+              "bonus": 0,
+              "bps": 11,
+              "xg": 0.0,
+              "xa": 0.01,
+              "xgi": 0.01,
+              "defensive_contribution": 5,
+              "played": true,
+              "grade_score": 48.4,
+              "grade": "C"
+            },
+            {
+              "gameweek": 16,
+              "minutes": 90,
+              "starts": 1,
+              "points": 2,
+              "bonus": 0,
+              "bps": 14,
+              "xg": 0.0,
+              "xa": 0.03,
+              "xgi": 0.03,
+              "defensive_contribution": 5,
+              "played": true,
+              "grade_score": 53.7,
+              "grade": "C"
+            },
+            {
+              "gameweek": 15,
+              "minutes": 90,
+              "starts": 1,
+              "points": 1,
+              "bonus": 0,
+              "bps": 5,
+              "xg": 0.0,
+              "xa": 0.01,
+              "xgi": 0.01,
+              "defensive_contribution": 6,
+              "played": true,
+              "grade_score": 39.9,
+              "grade": "D"
+            },
+            {
+              "gameweek": 14,
+              "minutes": 90,
+              "starts": 1,
+              "points": 2,
+              "bonus": 0,
+              "bps": 9,
+              "xg": 0.0,
+              "xa": 0.01,
+              "xgi": 0.01,
+              "defensive_contribution": 6,
+              "played": true,
+              "grade_score": 52.0,
+              "grade": "C"
+            }
+          ]
+        },
+        "return_projection": null,
+        "injury_return_signal": "fit",
+        "expected_return": null,
+        "expected_return_gameweek": null,
+        "health_trend": "stable",
+        "roster_score": 79.5,
+        "stash_score": 73.0,
+        "recommendation": "CLAIM",
+        "recommendation_reason": "High immediate roster value and usable availability.",
+        "underlying_stats": {
+          "gameweeks": [
+            14,
+            15,
+            16,
+            17
+          ],
+          "minutes": 360,
+          "shots": 0,
+          "shots_on_target": 0,
+          "box_touches": 0,
+          "chances_created": 0
+        }
+      },
+      "replacement": {
+        "model": "v0.6.0",
+        "drop_player_id": 356,
+        "drop_player": "Virgil",
+        "drop_club": "LIV",
+        "position": "DEF",
+        "roster_delta": 30.1,
+        "immediate_delta": 48.8,
+        "future_delta": 24.5,
+        "floor_delta": 37.4,
+        "upside_delta": 21.2,
+        "combined_delta": 34.0,
+        "confidence": "HIGH",
+        "preseason_guardrail": false,
+        "true_stash_candidate": false,
+        "action": "CONSIDER",
+        "comparison_action": "SWAP NOW",
+        "policy_revision": "20261225.1",
+        "reason": "Locked until after the GW18 deadline. Clears the priority checks on current evidence; review it for the next round.",
+        "priority_checks_failed": [],
+        "projected_points_gain": {
+          "gameweeks": [
+            18,
+            19,
+            20,
+            21
+          ],
+          "next": 0.4,
+          "window": 0.7
+        }
+      },
+      "locked": true
+    },
+    {
+      "player_id": 233,
+      "player": "Mykolenko",
+      "club": "EVE",
+      "team_id": 9,
+      "team_code": 11,
+      "position": "DEF",
+      "status": "l",
+      "chance_next_round": 100,
+      "news": "",
+      "news_added": "2026-10-24T19:00:09.907289Z",
+      "event_points": 1,
+      "total_points": 51,
+      "minutes": 1416,
+      "starts": 16,
+      "goals_scored": 0,
+      "assists": 1,
+      "clean_sheets": 4,
+      "bonus": 4,
+      "expected_goal_involvements": "1.40",
+      "form": "1.3",
+      "points_per_game": "3.2",
+      "expected_points_next": null,
+      "fixtures": [
+        {
+          "gameweek": 18,
+          "matches": [
+            {
+              "opponent_id": 15,
+              "opponent": "MCI",
+              "venue": "H",
+              "difficulty": 4,
+              "kickoff_time": "2026-12-29T20:15:00Z",
+              "started": false,
+              "finished": false
+            }
+          ]
+        },
+        {
+          "gameweek": 19,
+          "matches": [
+            {
+              "opponent_id": 13,
+              "opponent": "LEE",
+              "venue": "A",
+              "difficulty": 4,
+              "kickoff_time": "2027-01-01T20:00:00Z",
+              "started": false,
+              "finished": false
+            }
+          ]
+        },
+        {
+          "gameweek": 20,
+          "matches": [
+            {
+              "opponent_id": 2,
+              "opponent": "AVL",
+              "venue": "H",
+              "difficulty": 3,
+              "kickoff_time": "2027-01-05T19:30:00Z",
+              "started": false,
+              "finished": false
+            }
+          ]
+        },
+        {
+          "gameweek": 21,
+          "matches": [
+            {
+              "opponent_id": 7,
+              "opponent": "COV",
+              "venue": "A",
+              "difficulty": 2,
+              "kickoff_time": "2027-01-16T12:30:00Z",
+              "started": false,
+              "finished": false
+            }
+          ]
+        }
+      ],
+      "intelligence": {
+        "model": "v0.6.2",
+        "baseline_score": 53.6,
+        "fixture_score": 51.6,
+        "future_fixture_score": 57.3,
+        "availability_score": 100.0,
+        "post_return_fixture_score": null,
+        "stash_fixture_score": 57.3,
+        "start_probability": 99.8,
+        "expected_minutes": 88.7,
+        "usage_score": 99.3,
+        "sample_confidence": 83.0,
+        "role_evidence": "HIGH",
+        "floor_score": 79.2,
+        "upside_score": 61.7,
+        "points_per_90": 3.19,
+        "attack_returns_per_90": 0.07,
+        "projection": {
+          "model": "calibrated-v1-2025-2026",
+          "base": 2.982,
+          "home": 0.422,
+          "difficulty": -0.779,
+          "match_minutes": 82.06,
+          "minutes_reliability": 0.9161
+        },
+        "historical_prior_active": true,
+        "recent_match_evidence": {
+          "version": "v1",
+          "status": "available",
+          "score": 50.5,
+          "grade": "C",
+          "adjustment": 0.05,
+          "confidence": 100.0,
+          "completed_gameweeks": 4,
+          "appearances": 4,
+          "minutes": 353,
+          "starts": 4,
+          "gameweeks": [
+            {
+              "gameweek": 17,
+              "minutes": 90,
+              "starts": 1,
+              "points": 1,
+              "bonus": 0,
+              "bps": 9,
+              "xg": 0.08,
+              "xa": 0.2,
+              "xgi": 0.28,
+              "defensive_contribution": 5,
+              "played": true,
+              "grade_score": 44.6,
+              "grade": "C"
+            },
+            {
+              "gameweek": 16,
+              "minutes": 83,
+              "starts": 1,
+              "points": 1,
+              "bonus": 0,
+              "bps": 12,
+              "xg": 0.0,
+              "xa": 0.06,
+              "xgi": 0.06,
+              "defensive_contribution": 7,
+              "played": true,
+              "grade_score": 42.6,
+              "grade": "C"
+            },
+            {
+              "gameweek": 15,
+              "minutes": 90,
+              "starts": 1,
+              "points": 1,
+              "bonus": 0,
+              "bps": 6,
+              "xg": 0.0,
+              "xa": 0.02,
+              "xgi": 0.02,
+              "defensive_contribution": 5,
+              "played": true,
+              "grade_score": 41.6,
+              "grade": "C"
+            },
+            {
+              "gameweek": 14,
+              "minutes": 90,
+              "starts": 1,
+              "points": 1,
+              "bonus": 0,
+              "bps": 6,
+              "xg": 0.03,
+              "xa": 0.01,
+              "xgi": 0.04,
+              "defensive_contribution": 4,
+              "played": true,
+              "grade_score": 35.6,
+              "grade": "D"
+            }
+          ]
+        },
+        "return_projection": null,
+        "injury_return_signal": "fit",
+        "expected_return": null,
+        "expected_return_gameweek": null,
+        "health_trend": "stable",
+        "roster_score": 72.0,
+        "stash_score": 65.5,
+        "recommendation": "WATCH",
+        "recommendation_reason": "Interesting value, but not yet a clear claim signal.",
+        "underlying_stats": {
+          "gameweeks": [
+            14,
+            15,
+            16,
+            17
+          ],
+          "minutes": 354,
+          "shots": 3,
+          "shots_on_target": 0,
+          "box_touches": 2,
+          "chances_created": 2
+        }
+      },
+      "replacement": {
+        "model": "v0.6.0",
+        "drop_player_id": 356,
+        "drop_player": "Virgil",
+        "drop_club": "LIV",
+        "position": "DEF",
+        "roster_delta": 22.6,
+        "immediate_delta": 44.8,
+        "future_delta": 17.0,
+        "floor_delta": 30.0,
+        "upside_delta": 10.1,
+        "combined_delta": 27.0,
+        "confidence": "HIGH",
+        "preseason_guardrail": false,
+        "true_stash_candidate": false,
+        "action": "CONSIDER",
+        "comparison_action": "SWAP NOW",
+        "policy_revision": "20261225.1",
+        "reason": "Locked until after the GW18 deadline. Production baseline 53.6 versus 67.8: more than 5 points lower.",
+        "priority_checks_failed": [
+          "Production baseline 53.6 versus 67.8: more than 5 points lower."
+        ],
+        "projected_points_gain": {
+          "gameweeks": [
+            18,
+            19,
+            20,
+            21
+          ],
+          "next": -0.2,
+          "window": -1.4
+        }
+      },
+      "locked": true
+    },
+    {
       "player_id": 223,
       "player": "Mateta",
       "club": "CRY",
@@ -116662,7 +117211,8 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "minutes": 257,
           "shots": 9,
@@ -116896,12 +117446,13 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 172,
-          "shots": 5,
-          "shots_on_target": 2,
-          "box_touches": 12,
+          "minutes": 242,
+          "shots": 6,
+          "shots_on_target": 3,
+          "box_touches": 16,
           "chances_created": 4
         }
       },
@@ -117141,13 +117692,14 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 270,
-          "shots": 2,
+          "minutes": 351,
+          "shots": 3,
           "shots_on_target": 0,
-          "box_touches": 5,
-          "chances_created": 3
+          "box_touches": 9,
+          "chances_created": 4
         }
       },
       "replacement": {
@@ -117374,13 +117926,14 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 138,
-          "shots": 7,
-          "shots_on_target": 6,
-          "box_touches": 3,
-          "chances_created": 2
+          "minutes": 225,
+          "shots": 9,
+          "shots_on_target": 7,
+          "box_touches": 14,
+          "chances_created": 4
         }
       },
       "replacement": {
@@ -117618,13 +118171,14 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 270,
+          "minutes": 353,
           "shots": 2,
           "shots_on_target": 0,
           "box_touches": 3,
-          "chances_created": 1
+          "chances_created": 2
         }
       },
       "replacement": {
@@ -118012,6 +118566,50 @@
     }
   ],
   "league_activity": [
+    {
+      "type": "add",
+      "player_id": 534,
+      "player": "Hume",
+      "club": "SUN",
+      "from_team": "Free pool",
+      "to_team": "Gooseboys",
+      "captured_at": "2026-12-28T19:08:22.966187+00:00",
+      "gameweek": 18,
+      "source": "ownership snapshot"
+    },
+    {
+      "type": "drop",
+      "player_id": 388,
+      "player": "Guéhi",
+      "club": "MCI",
+      "from_team": "Gooseboys",
+      "to_team": "Free pool",
+      "captured_at": "2026-12-28T19:08:22.966187+00:00",
+      "gameweek": 18,
+      "source": "ownership snapshot"
+    },
+    {
+      "type": "drop",
+      "player_id": 233,
+      "player": "Mykolenko",
+      "club": "EVE",
+      "from_team": "Gooseboys",
+      "to_team": "Free pool",
+      "captured_at": "2026-12-28T19:08:22.966187+00:00",
+      "gameweek": 18,
+      "source": "ownership snapshot"
+    },
+    {
+      "type": "add",
+      "player_id": 229,
+      "player": "Tarkowski",
+      "club": "EVE",
+      "from_team": "Free pool",
+      "to_team": "Gooseboys",
+      "captured_at": "2026-12-28T19:08:22.966187+00:00",
+      "gameweek": 18,
+      "source": "ownership snapshot"
+    },
     {
       "type": "add",
       "player_id": 649,
@@ -121707,7 +122305,8 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "minutes": 39,
           "shots": 2,
@@ -122875,7 +123474,8 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "minutes": 55,
           "shots": 2,
@@ -123079,7 +123679,8 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "minutes": 89,
           "shots": 1,
@@ -123287,7 +123888,8 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "minutes": 45,
           "shots": 1,
@@ -123495,12 +124097,13 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 198,
-          "shots": 1,
+          "minutes": 288,
+          "shots": 4,
           "shots_on_target": 0,
-          "box_touches": 8,
+          "box_touches": 12,
           "chances_created": 7
         }
       }
@@ -124659,7 +125262,8 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "minutes": 14,
           "shots": 1,
@@ -124867,7 +125471,8 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "minutes": 147,
           "shots": 1,
@@ -125071,7 +125676,8 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "minutes": 142,
           "shots": 1,
@@ -125851,13 +126457,14 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 258,
+          "minutes": 324,
           "shots": 1,
           "shots_on_target": 0,
-          "box_touches": 1,
-          "chances_created": 1
+          "box_touches": 3,
+          "chances_created": 3
         }
       }
     },
@@ -126055,7 +126662,8 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "minutes": 86,
           "shots": 1,
@@ -127603,7 +128211,8 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "minutes": 157,
           "shots": 0,
@@ -127807,7 +128416,8 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "minutes": 242,
           "shots": 3,
@@ -128011,13 +128621,14 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 270,
+          "minutes": 315,
           "shots": 0,
           "shots_on_target": 0,
-          "box_touches": 3,
-          "chances_created": 2
+          "box_touches": 4,
+          "chances_created": 3
         }
       }
     },
@@ -128215,7 +128826,8 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "minutes": 44,
           "shots": 2,
@@ -129187,7 +129799,8 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "minutes": 22,
           "shots": 1,
@@ -129391,7 +130004,8 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "minutes": 45,
           "shots": 0,
@@ -129983,7 +130597,8 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "minutes": 198,
           "shots": 3,
@@ -130959,9 +131574,10 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 270,
+          "minutes": 342,
           "shots": 2,
           "shots_on_target": 0,
           "box_touches": 6,
@@ -131355,7 +131971,8 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "minutes": 54,
           "shots": 1,
@@ -131563,13 +132180,14 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 244,
-          "shots": 1,
+          "minutes": 334,
+          "shots": 5,
           "shots_on_target": 1,
-          "box_touches": 0,
-          "chances_created": 1
+          "box_touches": 1,
+          "chances_created": 3
         }
       }
     },
@@ -134075,7 +134693,8 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "minutes": 55,
           "shots": 3,
@@ -135051,13 +135670,14 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 194,
-          "shots": 1,
-          "shots_on_target": 1,
-          "box_touches": 3,
-          "chances_created": 1
+          "minutes": 284,
+          "shots": 4,
+          "shots_on_target": 3,
+          "box_touches": 6,
+          "chances_created": 2
         }
       }
     },
@@ -135255,7 +135875,8 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "minutes": 120,
           "shots": 1,
@@ -135463,7 +136084,8 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "minutes": 103,
           "shots": 1,
@@ -135859,7 +136481,8 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "minutes": 4,
           "shots": 0,
@@ -136255,7 +136878,8 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "minutes": 180,
           "shots": 0,
@@ -136843,12 +137467,13 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 270,
+          "minutes": 336,
           "shots": 1,
           "shots_on_target": 0,
-          "box_touches": 5,
+          "box_touches": 6,
           "chances_created": 1
         }
       }
@@ -137051,7 +137676,8 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "minutes": 29,
           "shots": 0,
@@ -137447,12 +138073,13 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 93,
+          "minutes": 162,
           "shots": 1,
           "shots_on_target": 1,
-          "box_touches": 5,
+          "box_touches": 8,
           "chances_created": 3
         }
       }
@@ -138615,9 +139242,10 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 62,
+          "minutes": 78,
           "shots": 0,
           "shots_on_target": 0,
           "box_touches": 0,
@@ -139207,7 +139835,8 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "minutes": 37,
           "shots": 2,
@@ -139799,7 +140428,8 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "minutes": 247,
           "shots": 0,
@@ -140007,7 +140637,8 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "minutes": 13,
           "shots": 0,
@@ -140215,13 +140846,14 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 175,
-          "shots": 0,
-          "shots_on_target": 0,
-          "box_touches": 6,
-          "chances_created": 0
+          "minutes": 265,
+          "shots": 1,
+          "shots_on_target": 1,
+          "box_touches": 8,
+          "chances_created": 1
         }
       }
     },
@@ -140611,7 +141243,8 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "minutes": 257,
           "shots": 9,
@@ -140819,13 +141452,14 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 270,
-          "shots": 2,
+          "minutes": 351,
+          "shots": 3,
           "shots_on_target": 0,
-          "box_touches": 5,
-          "chances_created": 3
+          "box_touches": 9,
+          "chances_created": 4
         }
       }
     },
@@ -141027,13 +141661,14 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 270,
+          "minutes": 353,
           "shots": 2,
           "shots_on_target": 0,
           "box_touches": 3,
-          "chances_created": 1
+          "chances_created": 2
         }
       }
     },
@@ -141231,7 +141866,8 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "minutes": 90,
           "shots": 0,
@@ -141435,7 +142071,8 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "minutes": 56,
           "shots": 4,
@@ -141835,7 +142472,8 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "minutes": 178,
           "shots": 9,
@@ -142039,7 +142677,8 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "minutes": 80,
           "shots": 3,
@@ -142243,12 +142882,13 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 28,
-          "shots": 1,
-          "shots_on_target": 0,
-          "box_touches": 3,
+          "minutes": 94,
+          "shots": 5,
+          "shots_on_target": 3,
+          "box_touches": 7,
           "chances_created": 0
         }
       }
@@ -142639,12 +143279,13 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
-          "minutes": 270,
+          "minutes": 324,
           "shots": 1,
           "shots_on_target": 0,
-          "box_touches": 2,
+          "box_touches": 4,
           "chances_created": 1
         }
       }
@@ -142843,7 +143484,8 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "minutes": 133,
           "shots": 8,
@@ -143047,7 +143689,8 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "minutes": 148,
           "shots": 2,
@@ -144448,19 +145091,43 @@
       "gameweeks": [
         14,
         15,
-        16
+        16,
+        17
       ],
-      "players": 370,
+      "players": 390,
       "recommendations_affected": false,
-      "status": "partial"
+      "status": "available"
     }
   },
   "league_activity_summary": {
-    "retained": 325,
-    "new_this_collection": 10,
+    "retained": 329,
+    "new_this_collection": 4,
     "limit": 500
   },
   "transfer_reviews": [
+    {
+      "team_name": "Gooseboys",
+      "captured_at": "2026-12-28T19:08:22.966187+00:00",
+      "gameweek": 18,
+      "adds": [
+        "Tarkowski",
+        "Hume"
+      ],
+      "drops": [
+        "Mykolenko",
+        "Guéhi"
+      ],
+      "decision_value": 5.7,
+      "outcome": {
+        "status": "pending",
+        "observed_gameweeks": 0,
+        "target_gameweeks": 4,
+        "points_gain": null,
+        "incoming_started_points": null,
+        "incoming_starts": 0,
+        "excess_points_per_player_week": null
+      }
+    },
     {
       "team_name": "Vængir Júpíters",
       "captured_at": "2026-12-28T18:15:53.214077+00:00",
@@ -146407,9 +147074,10 @@
             "gameweeks": [
               14,
               15,
-              16
+              16,
+              17
             ],
-            "minutes": 270,
+            "minutes": 360,
             "shots": 0,
             "shots_on_target": 0,
             "box_touches": 0,
@@ -146624,9 +147292,10 @@
             "gameweeks": [
               14,
               15,
-              16
+              16,
+              17
             ],
-            "minutes": 270,
+            "minutes": 360,
             "shots": 2,
             "shots_on_target": 2,
             "box_touches": 2,
@@ -146841,13 +147510,14 @@
             "gameweeks": [
               14,
               15,
-              16
+              16,
+              17
             ],
-            "minutes": 270,
+            "minutes": 360,
             "shots": 4,
             "shots_on_target": 1,
-            "box_touches": 7,
-            "chances_created": 4
+            "box_touches": 9,
+            "chances_created": 5
           }
         },
         "selection": {
@@ -147058,12 +147728,13 @@
             "gameweeks": [
               14,
               15,
-              16
+              16,
+              17
             ],
-            "minutes": 270,
-            "shots": 0,
+            "minutes": 360,
+            "shots": 1,
             "shots_on_target": 0,
-            "box_touches": 4,
+            "box_touches": 5,
             "chances_created": 2
           }
         },
@@ -147275,13 +147946,14 @@
             "gameweeks": [
               14,
               15,
-              16
+              16,
+              17
             ],
-            "minutes": 235,
-            "shots": 1,
+            "minutes": 325,
+            "shots": 2,
             "shots_on_target": 0,
-            "box_touches": 2,
-            "chances_created": 8
+            "box_touches": 3,
+            "chances_created": 9
           }
         },
         "selection": {
@@ -147492,13 +148164,14 @@
             "gameweeks": [
               14,
               15,
-              16
+              16,
+              17
             ],
-            "minutes": 270,
-            "shots": 9,
+            "minutes": 360,
+            "shots": 10,
             "shots_on_target": 6,
-            "box_touches": 24,
-            "chances_created": 4
+            "box_touches": 26,
+            "chances_created": 5
           }
         },
         "selection": {
@@ -147709,13 +148382,14 @@
             "gameweeks": [
               14,
               15,
-              16
+              16,
+              17
             ],
-            "minutes": 256,
-            "shots": 10,
-            "shots_on_target": 4,
-            "box_touches": 26,
-            "chances_created": 8
+            "minutes": 341,
+            "shots": 12,
+            "shots_on_target": 5,
+            "box_touches": 31,
+            "chances_created": 11
           }
         },
         "selection": {
@@ -147926,13 +148600,14 @@
             "gameweeks": [
               14,
               15,
-              16
+              16,
+              17
             ],
-            "minutes": 270,
-            "shots": 7,
-            "shots_on_target": 3,
-            "box_touches": 10,
-            "chances_created": 10
+            "minutes": 360,
+            "shots": 8,
+            "shots_on_target": 4,
+            "box_touches": 11,
+            "chances_created": 12
           }
         },
         "selection": {
@@ -148143,13 +148818,14 @@
             "gameweeks": [
               14,
               15,
-              16
+              16,
+              17
             ],
-            "minutes": 244,
+            "minutes": 323,
             "shots": 9,
             "shots_on_target": 3,
-            "box_touches": 19,
-            "chances_created": 5
+            "box_touches": 21,
+            "chances_created": 7
           }
         },
         "selection": {
@@ -148360,13 +149036,14 @@
             "gameweeks": [
               14,
               15,
-              16
+              16,
+              17
             ],
-            "minutes": 238,
-            "shots": 9,
-            "shots_on_target": 3,
-            "box_touches": 14,
-            "chances_created": 4
+            "minutes": 315,
+            "shots": 10,
+            "shots_on_target": 4,
+            "box_touches": 19,
+            "chances_created": 5
           }
         },
         "selection": {
@@ -148577,13 +149254,14 @@
             "gameweeks": [
               14,
               15,
-              16
+              16,
+              17
             ],
-            "minutes": 164,
-            "shots": 7,
-            "shots_on_target": 2,
-            "box_touches": 19,
-            "chances_created": 3
+            "minutes": 235,
+            "shots": 11,
+            "shots_on_target": 4,
+            "box_touches": 24,
+            "chances_created": 4
           }
         },
         "selection": {
@@ -148796,13 +149474,14 @@
             "gameweeks": [
               14,
               15,
-              16
+              16,
+              17
             ],
-            "minutes": 269,
-            "shots": 6,
+            "minutes": 359,
+            "shots": 8,
             "shots_on_target": 3,
-            "box_touches": 11,
-            "chances_created": 4
+            "box_touches": 15,
+            "chances_created": 6
           }
         },
         "selection": {
@@ -149014,7 +149693,8 @@
             "gameweeks": [
               14,
               15,
-              16
+              16,
+              17
             ],
             "minutes": 90,
             "shots": 0,
@@ -149443,7 +150123,8 @@
           "gameweeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "minutes": 211,
           "shots": 0,
@@ -150283,15 +150964,15 @@
         }
       },
       "best_matchup_move": {
-        "add_player_id": 534,
-        "add_player": "Hume",
-        "add_club": "SUN",
-        "team_code": 56,
+        "add_player_id": 277,
+        "add_player": "Egan",
+        "add_club": "HUL",
+        "team_code": 88,
         "drop_player_id": 356,
         "drop_player": "Virgil",
         "position": "DEF",
         "projected_points_delta": 0.5,
-        "roster_value_delta": 32.3,
+        "roster_value_delta": 28.0,
         "projected_xi_after": 44.9,
         "replacement_action": "PRIORITY MOVE",
         "role_evidence": "HIGH"
@@ -150498,9 +151179,10 @@
               "gameweeks": [
                 14,
                 15,
-                16
+                16,
+                17
               ],
-              "minutes": 270,
+              "minutes": 360,
               "shots": 0,
               "shots_on_target": 0,
               "box_touches": 0,
@@ -150715,9 +151397,10 @@
               "gameweeks": [
                 14,
                 15,
-                16
+                16,
+                17
               ],
-              "minutes": 270,
+              "minutes": 360,
               "shots": 2,
               "shots_on_target": 2,
               "box_touches": 2,
@@ -150932,13 +151615,14 @@
               "gameweeks": [
                 14,
                 15,
-                16
+                16,
+                17
               ],
-              "minutes": 270,
+              "minutes": 360,
               "shots": 4,
               "shots_on_target": 1,
-              "box_touches": 7,
-              "chances_created": 4
+              "box_touches": 9,
+              "chances_created": 5
             }
           },
           "selection": {
@@ -151149,12 +151833,13 @@
               "gameweeks": [
                 14,
                 15,
-                16
+                16,
+                17
               ],
-              "minutes": 270,
-              "shots": 0,
+              "minutes": 360,
+              "shots": 1,
               "shots_on_target": 0,
-              "box_touches": 4,
+              "box_touches": 5,
               "chances_created": 2
             }
           },
@@ -151366,13 +152051,14 @@
               "gameweeks": [
                 14,
                 15,
-                16
+                16,
+                17
               ],
-              "minutes": 235,
-              "shots": 1,
+              "minutes": 325,
+              "shots": 2,
               "shots_on_target": 0,
-              "box_touches": 2,
-              "chances_created": 8
+              "box_touches": 3,
+              "chances_created": 9
             }
           },
           "selection": {
@@ -151583,13 +152269,14 @@
               "gameweeks": [
                 14,
                 15,
-                16
+                16,
+                17
               ],
-              "minutes": 270,
-              "shots": 9,
+              "minutes": 360,
+              "shots": 10,
               "shots_on_target": 6,
-              "box_touches": 24,
-              "chances_created": 4
+              "box_touches": 26,
+              "chances_created": 5
             }
           },
           "selection": {
@@ -151800,13 +152487,14 @@
               "gameweeks": [
                 14,
                 15,
-                16
+                16,
+                17
               ],
-              "minutes": 256,
-              "shots": 10,
-              "shots_on_target": 4,
-              "box_touches": 26,
-              "chances_created": 8
+              "minutes": 341,
+              "shots": 12,
+              "shots_on_target": 5,
+              "box_touches": 31,
+              "chances_created": 11
             }
           },
           "selection": {
@@ -152017,13 +152705,14 @@
               "gameweeks": [
                 14,
                 15,
-                16
+                16,
+                17
               ],
-              "minutes": 270,
-              "shots": 7,
-              "shots_on_target": 3,
-              "box_touches": 10,
-              "chances_created": 10
+              "minutes": 360,
+              "shots": 8,
+              "shots_on_target": 4,
+              "box_touches": 11,
+              "chances_created": 12
             }
           },
           "selection": {
@@ -152234,13 +152923,14 @@
               "gameweeks": [
                 14,
                 15,
-                16
+                16,
+                17
               ],
-              "minutes": 244,
+              "minutes": 323,
               "shots": 9,
               "shots_on_target": 3,
-              "box_touches": 19,
-              "chances_created": 5
+              "box_touches": 21,
+              "chances_created": 7
             }
           },
           "selection": {
@@ -152451,13 +153141,14 @@
               "gameweeks": [
                 14,
                 15,
-                16
+                16,
+                17
               ],
-              "minutes": 238,
-              "shots": 9,
-              "shots_on_target": 3,
-              "box_touches": 14,
-              "chances_created": 4
+              "minutes": 315,
+              "shots": 10,
+              "shots_on_target": 4,
+              "box_touches": 19,
+              "chances_created": 5
             }
           },
           "selection": {
@@ -152668,13 +153359,14 @@
               "gameweeks": [
                 14,
                 15,
-                16
+                16,
+                17
               ],
-              "minutes": 164,
-              "shots": 7,
-              "shots_on_target": 2,
-              "box_touches": 19,
-              "chances_created": 3
+              "minutes": 235,
+              "shots": 11,
+              "shots_on_target": 4,
+              "box_touches": 24,
+              "chances_created": 4
             }
           },
           "selection": {
@@ -152887,13 +153579,14 @@
               "gameweeks": [
                 14,
                 15,
-                16
+                16,
+                17
               ],
-              "minutes": 269,
-              "shots": 6,
+              "minutes": 359,
+              "shots": 8,
               "shots_on_target": 3,
-              "box_touches": 11,
-              "chances_created": 4
+              "box_touches": 15,
+              "chances_created": 6
             }
           },
           "selection": {
@@ -153105,7 +153798,8 @@
               "gameweeks": [
                 14,
                 15,
-                16
+                16,
+                17
               ],
               "minutes": 90,
               "shots": 0,
@@ -153534,7 +154228,8 @@
             "gameweeks": [
               14,
               15,
-              16
+              16,
+              17
             ],
             "minutes": 211,
             "shots": 0,
@@ -153958,9 +154653,10 @@
               "gameweeks": [
                 14,
                 15,
-                16
+                16,
+                17
               ],
-              "minutes": 270,
+              "minutes": 360,
               "shots": 0,
               "shots_on_target": 0,
               "box_touches": 0,
@@ -154175,13 +154871,14 @@
               "gameweeks": [
                 14,
                 15,
-                16
+                16,
+                17
               ],
-              "minutes": 270,
+              "minutes": 360,
               "shots": 1,
               "shots_on_target": 0,
-              "box_touches": 3,
-              "chances_created": 1
+              "box_touches": 6,
+              "chances_created": 3
             }
           },
           "selection": {
@@ -154392,13 +155089,14 @@
               "gameweeks": [
                 14,
                 15,
-                16
+                16,
+                17
               ],
-              "minutes": 228,
+              "minutes": 318,
               "shots": 0,
               "shots_on_target": 0,
-              "box_touches": 5,
-              "chances_created": 1
+              "box_touches": 6,
+              "chances_created": 2
             }
           },
           "selection": {
@@ -154609,9 +155307,10 @@
               "gameweeks": [
                 14,
                 15,
-                16
+                16,
+                17
               ],
-              "minutes": 270,
+              "minutes": 360,
               "shots": 2,
               "shots_on_target": 1,
               "box_touches": 3,
@@ -154826,12 +155525,13 @@
               "gameweeks": [
                 14,
                 15,
-                16
+                16,
+                17
               ],
-              "minutes": 132,
+              "minutes": 188,
               "shots": 0,
               "shots_on_target": 0,
-              "box_touches": 3,
+              "box_touches": 4,
               "chances_created": 2
             }
           },
@@ -155043,7 +155743,8 @@
               "gameweeks": [
                 14,
                 15,
-                16
+                16,
+                17
               ],
               "minutes": 263,
               "shots": 2,
@@ -155260,13 +155961,14 @@
               "gameweeks": [
                 14,
                 15,
-                16
+                16,
+                17
               ],
-              "minutes": 206,
+              "minutes": 278,
               "shots": 7,
               "shots_on_target": 2,
-              "box_touches": 14,
-              "chances_created": 3
+              "box_touches": 17,
+              "chances_created": 5
             }
           },
           "selection": {
@@ -155477,13 +156179,14 @@
               "gameweeks": [
                 14,
                 15,
-                16
+                16,
+                17
               ],
-              "minutes": 257,
-              "shots": 6,
-              "shots_on_target": 2,
-              "box_touches": 2,
-              "chances_created": 7
+              "minutes": 347,
+              "shots": 9,
+              "shots_on_target": 3,
+              "box_touches": 4,
+              "chances_created": 12
             }
           },
           "selection": {
@@ -155694,13 +156397,14 @@
               "gameweeks": [
                 14,
                 15,
-                16
+                16,
+                17
               ],
-              "minutes": 263,
+              "minutes": 353,
               "shots": 3,
               "shots_on_target": 0,
-              "box_touches": 10,
-              "chances_created": 6
+              "box_touches": 12,
+              "chances_created": 9
             }
           },
           "selection": {
@@ -155911,13 +156615,14 @@
               "gameweeks": [
                 14,
                 15,
-                16
+                16,
+                17
               ],
-              "minutes": 178,
+              "minutes": 205,
               "shots": 10,
               "shots_on_target": 4,
-              "box_touches": 19,
-              "chances_created": 3
+              "box_touches": 23,
+              "chances_created": 5
             }
           },
           "selection": {
@@ -156128,13 +156833,14 @@
               "gameweeks": [
                 14,
                 15,
-                16
+                16,
+                17
               ],
-              "minutes": 243,
-              "shots": 5,
+              "minutes": 333,
+              "shots": 8,
               "shots_on_target": 1,
-              "box_touches": 6,
-              "chances_created": 0
+              "box_touches": 10,
+              "chances_created": 1
             }
           },
           "selection": {
@@ -156347,9 +157053,10 @@
               "gameweeks": [
                 14,
                 15,
-                16
+                16,
+                17
               ],
-              "minutes": 126,
+              "minutes": 145,
               "shots": 3,
               "shots_on_target": 1,
               "box_touches": 5,
@@ -156565,12 +157272,13 @@
               "gameweeks": [
                 14,
                 15,
-                16
+                16,
+                17
               ],
-              "minutes": 28,
-              "shots": 1,
-              "shots_on_target": 0,
-              "box_touches": 3,
+              "minutes": 94,
+              "shots": 5,
+              "shots_on_target": 3,
+              "box_touches": 7,
               "chances_created": 0
             }
           },
@@ -156783,7 +157491,8 @@
               "gameweeks": [
                 14,
                 15,
-                16
+                16,
+                17
               ],
               "minutes": 178,
               "shots": 9,
@@ -157002,13 +157711,14 @@
             "gameweeks": [
               14,
               15,
-              16
+              16,
+              17
             ],
-            "minutes": 270,
+            "minutes": 360,
             "shots": 0,
             "shots_on_target": 0,
             "box_touches": 0,
-            "chances_created": 0
+            "chances_created": 1
           }
         },
         "selection": {
@@ -157408,9 +158118,10 @@
             "gameweeks": [
               14,
               15,
-              16
+              16,
+              17
             ],
-            "minutes": 270,
+            "minutes": 360,
             "shots": 2,
             "shots_on_target": 1,
             "box_touches": 3,
@@ -157612,13 +158323,14 @@
             "gameweeks": [
               14,
               15,
-              16
+              16,
+              17
             ],
-            "minutes": 263,
+            "minutes": 353,
             "shots": 3,
             "shots_on_target": 0,
-            "box_touches": 10,
-            "chances_created": 6
+            "box_touches": 12,
+            "chances_created": 9
           }
         }
       },
@@ -157816,13 +158528,14 @@
             "gameweeks": [
               14,
               15,
-              16
+              16,
+              17
             ],
-            "minutes": 228,
+            "minutes": 318,
             "shots": 0,
             "shots_on_target": 0,
-            "box_touches": 5,
-            "chances_created": 1
+            "box_touches": 6,
+            "chances_created": 2
           }
         }
       },
@@ -158020,7 +158733,8 @@
             "gameweeks": [
               14,
               15,
-              16
+              16,
+              17
             ],
             "minutes": 178,
             "shots": 9,
@@ -158224,13 +158938,14 @@
             "gameweeks": [
               14,
               15,
-              16
+              16,
+              17
             ],
-            "minutes": 206,
+            "minutes": 278,
             "shots": 7,
             "shots_on_target": 2,
-            "box_touches": 14,
-            "chances_created": 3
+            "box_touches": 17,
+            "chances_created": 5
           }
         }
       },
@@ -158428,13 +159143,14 @@
             "gameweeks": [
               14,
               15,
-              16
+              16,
+              17
             ],
-            "minutes": 257,
-            "shots": 6,
-            "shots_on_target": 2,
-            "box_touches": 2,
-            "chances_created": 7
+            "minutes": 347,
+            "shots": 9,
+            "shots_on_target": 3,
+            "box_touches": 4,
+            "chances_created": 12
           }
         }
       },
@@ -158632,9 +159348,10 @@
             "gameweeks": [
               14,
               15,
-              16
+              16,
+              17
             ],
-            "minutes": 126,
+            "minutes": 145,
             "shots": 3,
             "shots_on_target": 1,
             "box_touches": 5,
@@ -158836,13 +159553,14 @@
             "gameweeks": [
               14,
               15,
-              16
+              16,
+              17
             ],
-            "minutes": 178,
+            "minutes": 205,
             "shots": 10,
             "shots_on_target": 4,
-            "box_touches": 19,
-            "chances_created": 3
+            "box_touches": 23,
+            "chances_created": 5
           }
         }
       },
@@ -159040,7 +159758,8 @@
             "gameweeks": [
               14,
               15,
-              16
+              16,
+              17
             ],
             "minutes": 263,
             "shots": 2,
@@ -159244,12 +159963,13 @@
             "gameweeks": [
               14,
               15,
-              16
+              16,
+              17
             ],
-            "minutes": 132,
+            "minutes": 188,
             "shots": 0,
             "shots_on_target": 0,
-            "box_touches": 3,
+            "box_touches": 4,
             "chances_created": 2
           }
         }
@@ -159448,9 +160168,10 @@
             "gameweeks": [
               14,
               15,
-              16
+              16,
+              17
             ],
-            "minutes": 270,
+            "minutes": 360,
             "shots": 0,
             "shots_on_target": 0,
             "box_touches": 0,
@@ -159652,12 +160373,13 @@
             "gameweeks": [
               14,
               15,
-              16
+              16,
+              17
             ],
-            "minutes": 28,
-            "shots": 1,
-            "shots_on_target": 0,
-            "box_touches": 3,
+            "minutes": 94,
+            "shots": 5,
+            "shots_on_target": 3,
+            "box_touches": 7,
             "chances_created": 0
           }
         }
@@ -159856,13 +160578,14 @@
             "gameweeks": [
               14,
               15,
-              16
+              16,
+              17
             ],
-            "minutes": 270,
+            "minutes": 360,
             "shots": 0,
             "shots_on_target": 0,
             "box_touches": 0,
-            "chances_created": 0
+            "chances_created": 1
           }
         }
       },
@@ -160060,13 +160783,14 @@
             "gameweeks": [
               14,
               15,
-              16
+              16,
+              17
             ],
-            "minutes": 243,
-            "shots": 5,
+            "minutes": 333,
+            "shots": 8,
             "shots_on_target": 1,
-            "box_touches": 6,
-            "chances_created": 0
+            "box_touches": 10,
+            "chances_created": 1
           }
         }
       },
@@ -160264,13 +160988,14 @@
             "gameweeks": [
               14,
               15,
-              16
+              16,
+              17
             ],
-            "minutes": 270,
+            "minutes": 360,
             "shots": 1,
             "shots_on_target": 0,
-            "box_touches": 3,
-            "chances_created": 1
+            "box_touches": 6,
+            "chances_created": 3
           }
         }
       }
@@ -160357,15 +161082,15 @@
         "position": "DEF",
         "reason": "The strongest evidence-backed move adds about 0.5 projected XI points this Gameweek.",
         "counter": {
-          "add_player_id": 534,
-          "add_player": "Hume",
-          "add_club": "SUN",
-          "team_code": 56,
+          "add_player_id": 277,
+          "add_player": "Egan",
+          "add_club": "HUL",
+          "team_code": 88,
           "drop_player_id": 356,
           "drop_player": "Virgil",
           "position": "DEF",
           "projected_points_delta": 0.5,
-          "roster_value_delta": 32.3,
+          "roster_value_delta": 28.0,
           "projected_xi_after": 44.9,
           "replacement_action": "PRIORITY MOVE",
           "role_evidence": "HIGH"
@@ -160574,9 +161299,10 @@
             "gameweeks": [
               14,
               15,
-              16
+              16,
+              17
             ],
-            "minutes": 270,
+            "minutes": 360,
             "shots": 0,
             "shots_on_target": 0,
             "box_touches": 0,
@@ -160780,13 +161506,14 @@
             "gameweeks": [
               14,
               15,
-              16
+              16,
+              17
             ],
-            "minutes": 235,
-            "shots": 1,
+            "minutes": 325,
+            "shots": 2,
             "shots_on_target": 0,
-            "box_touches": 2,
-            "chances_created": 8
+            "box_touches": 3,
+            "chances_created": 9
           }
         },
         "pick_position": 2,
@@ -160986,9 +161713,10 @@
             "gameweeks": [
               14,
               15,
-              16
+              16,
+              17
             ],
-            "minutes": 270,
+            "minutes": 360,
             "shots": 2,
             "shots_on_target": 2,
             "box_touches": 2,
@@ -161192,12 +161920,13 @@
             "gameweeks": [
               14,
               15,
-              16
+              16,
+              17
             ],
-            "minutes": 270,
-            "shots": 0,
+            "minutes": 360,
+            "shots": 1,
             "shots_on_target": 0,
-            "box_touches": 4,
+            "box_touches": 5,
             "chances_created": 2
           }
         },
@@ -161398,13 +162127,14 @@
             "gameweeks": [
               14,
               15,
-              16
+              16,
+              17
             ],
-            "minutes": 270,
+            "minutes": 360,
             "shots": 4,
             "shots_on_target": 1,
-            "box_touches": 7,
-            "chances_created": 4
+            "box_touches": 9,
+            "chances_created": 5
           }
         },
         "pick_position": 5,
@@ -161604,13 +162334,14 @@
             "gameweeks": [
               14,
               15,
-              16
+              16,
+              17
             ],
-            "minutes": 270,
-            "shots": 9,
+            "minutes": 360,
+            "shots": 10,
             "shots_on_target": 6,
-            "box_touches": 24,
-            "chances_created": 4
+            "box_touches": 26,
+            "chances_created": 5
           }
         },
         "pick_position": 6,
@@ -161810,13 +162541,14 @@
             "gameweeks": [
               14,
               15,
-              16
+              16,
+              17
             ],
-            "minutes": 270,
-            "shots": 7,
-            "shots_on_target": 3,
-            "box_touches": 10,
-            "chances_created": 10
+            "minutes": 360,
+            "shots": 8,
+            "shots_on_target": 4,
+            "box_touches": 11,
+            "chances_created": 12
           }
         },
         "pick_position": 7,
@@ -162016,13 +162748,14 @@
             "gameweeks": [
               14,
               15,
-              16
+              16,
+              17
             ],
-            "minutes": 256,
-            "shots": 10,
-            "shots_on_target": 4,
-            "box_touches": 26,
-            "chances_created": 8
+            "minutes": 341,
+            "shots": 12,
+            "shots_on_target": 5,
+            "box_touches": 31,
+            "chances_created": 11
           }
         },
         "pick_position": 8,
@@ -162222,13 +162955,14 @@
             "gameweeks": [
               14,
               15,
-              16
+              16,
+              17
             ],
-            "minutes": 244,
+            "minutes": 323,
             "shots": 9,
             "shots_on_target": 3,
-            "box_touches": 19,
-            "chances_created": 5
+            "box_touches": 21,
+            "chances_created": 7
           }
         },
         "pick_position": 9,
@@ -162428,13 +163162,14 @@
             "gameweeks": [
               14,
               15,
-              16
+              16,
+              17
             ],
-            "minutes": 164,
-            "shots": 7,
-            "shots_on_target": 2,
-            "box_touches": 19,
-            "chances_created": 3
+            "minutes": 235,
+            "shots": 11,
+            "shots_on_target": 4,
+            "box_touches": 24,
+            "chances_created": 4
           }
         },
         "pick_position": 10,
@@ -162634,13 +163369,14 @@
             "gameweeks": [
               14,
               15,
-              16
+              16,
+              17
             ],
-            "minutes": 238,
-            "shots": 9,
-            "shots_on_target": 3,
-            "box_touches": 14,
-            "chances_created": 4
+            "minutes": 315,
+            "shots": 10,
+            "shots_on_target": 4,
+            "box_touches": 19,
+            "chances_created": 5
           }
         },
         "pick_position": 11,
@@ -162842,7 +163578,8 @@
             "gameweeks": [
               14,
               15,
-              16
+              16,
+              17
             ],
             "minutes": 211,
             "shots": 0,
@@ -163048,13 +163785,14 @@
             "gameweeks": [
               14,
               15,
-              16
+              16,
+              17
             ],
-            "minutes": 269,
-            "shots": 6,
+            "minutes": 359,
+            "shots": 8,
             "shots_on_target": 3,
-            "box_touches": 11,
-            "chances_created": 4
+            "box_touches": 15,
+            "chances_created": 6
           }
         },
         "pick_position": 13,
@@ -163254,7 +163992,8 @@
             "gameweeks": [
               14,
               15,
-              16
+              16,
+              17
             ],
             "minutes": 90,
             "shots": 0,
@@ -170316,7 +171055,7 @@
       "18": {
         "baseline": {
           "model": "v0.3",
-          "captured_at": "2026-12-28T18:15:53.214077+00:00",
+          "captured_at": "2026-12-28T19:08:22.966187+00:00",
           "captured_phase": "SCHEDULED",
           "calibration_eligible": true,
           "exclusion_reason": null,
@@ -170449,7 +171188,7 @@
         },
         "challenger": {
           "model": "v0.3",
-          "captured_at": "2026-12-28T18:15:53.214077+00:00",
+          "captured_at": "2026-12-28T19:08:22.966187+00:00",
           "captured_phase": "SCHEDULED",
           "calibration_eligible": true,
           "exclusion_reason": null,
@@ -171581,6 +172320,25 @@
       {
         "kind": "waiver_change",
         "priority": "critical",
+        "title": "Egan: ALTERNATIVE → PRIORITY MOVE",
+        "detail": "Waiver recommendation changed since the previous collection. Best comparison: drop Virgil. Combined delta +31.0.",
+        "badge": "WAIVER ↑",
+        "player_id": 277,
+        "player": "Egan",
+        "club": "HUL",
+        "team_code": 88,
+        "position": "DEF",
+        "event_id": "0048cff9f229d90d",
+        "stream": "waiver:player:277",
+        "decision_gameweek": 18,
+        "first_seen": "2026-12-28T19:08:22.966187+00:00",
+        "last_seen": "2026-12-28T19:08:22.966187+00:00",
+        "occurrences": 1,
+        "status": "active"
+      },
+      {
+        "kind": "waiver_change",
+        "priority": "critical",
         "title": "Hume: ALTERNATIVE → PRIORITY MOVE",
         "detail": "Waiver recommendation changed since the previous collection. Best comparison: drop Virgil. Combined delta +36.1.",
         "badge": "WAIVER ↑",
@@ -171898,6 +172656,44 @@
         "decision_gameweek": 18,
         "first_seen": "2026-12-26T16:05:27.290132+00:00",
         "last_seen": "2026-12-26T16:05:27.290132+00:00",
+        "occurrences": 1,
+        "status": "active"
+      },
+      {
+        "kind": "opponent_drop",
+        "priority": "watch",
+        "title": "Mykolenko entered the free pool",
+        "detail": "A league roster released this player.",
+        "badge": "NEW FREE AGENT",
+        "player_id": 233,
+        "player": "Mykolenko",
+        "club": "EVE",
+        "team_code": null,
+        "position": null,
+        "event_id": "ec4f6ec5262632cd",
+        "stream": "free_pool:player:233",
+        "decision_gameweek": 18,
+        "first_seen": "2026-12-28T19:08:22.966187+00:00",
+        "last_seen": "2026-12-28T19:08:22.966187+00:00",
+        "occurrences": 1,
+        "status": "active"
+      },
+      {
+        "kind": "opponent_drop",
+        "priority": "watch",
+        "title": "Guéhi entered the free pool",
+        "detail": "A league roster released this player.",
+        "badge": "NEW FREE AGENT",
+        "player_id": 388,
+        "player": "Guéhi",
+        "club": "MCI",
+        "team_code": null,
+        "position": null,
+        "event_id": "05e600812f7b1938",
+        "stream": "free_pool:player:388",
+        "decision_gameweek": 18,
+        "first_seen": "2026-12-28T19:08:22.966187+00:00",
+        "last_seen": "2026-12-28T19:08:22.966187+00:00",
         "occurrences": 1,
         "status": "active"
       },
@@ -172237,25 +173033,6 @@
         "position": "DEF",
         "event_id": "427a59c782839b50",
         "stream": "role:player:277",
-        "decision_gameweek": 18,
-        "first_seen": "2026-12-28T16:05:30.735161+00:00",
-        "last_seen": "2026-12-28T16:05:30.735161+00:00",
-        "occurrences": 1,
-        "status": "active"
-      },
-      {
-        "kind": "waiver_change",
-        "priority": "watch",
-        "title": "Egan: CONSIDER → ALTERNATIVE",
-        "detail": "Waiver recommendation changed since the previous collection. Best comparison: drop Virgil. Combined delta +31.0.",
-        "badge": "WAIVER UPDATE",
-        "player_id": 277,
-        "player": "Egan",
-        "club": "HUL",
-        "team_code": 88,
-        "position": "DEF",
-        "event_id": "6a075d80136dec3b",
-        "stream": "waiver:player:277",
         "decision_gameweek": 18,
         "first_seen": "2026-12-28T16:05:30.735161+00:00",
         "last_seen": "2026-12-28T16:05:30.735161+00:00",
@@ -172674,44 +173451,6 @@
         "position": "DEF",
         "event_id": "01f24c625a8787fb",
         "stream": "role:player:329",
-        "decision_gameweek": 18,
-        "first_seen": "2026-12-28T16:05:30.735161+00:00",
-        "last_seen": "2026-12-28T16:05:30.735161+00:00",
-        "occurrences": 1,
-        "status": "active"
-      },
-      {
-        "kind": "minutes_change",
-        "priority": "watch",
-        "title": "Florentino: expected minutes rose",
-        "detail": "Expected-minutes heuristic 64 → 74.",
-        "badge": "↑ MIN",
-        "player_id": 572,
-        "player": "Florentino",
-        "club": "IPS",
-        "team_code": 40,
-        "position": "MID",
-        "event_id": "1d6d811b9f650949",
-        "stream": "role:player:572",
-        "decision_gameweek": 18,
-        "first_seen": "2026-12-28T16:05:30.735161+00:00",
-        "last_seen": "2026-12-28T16:05:30.735161+00:00",
-        "occurrences": 1,
-        "status": "active"
-      },
-      {
-        "kind": "minutes_change",
-        "priority": "watch",
-        "title": "Frimpong: expected minutes rose",
-        "detail": "Expected-minutes heuristic 33 → 44.",
-        "badge": "↑ MIN",
-        "player_id": 357,
-        "player": "Frimpong",
-        "club": "LIV",
-        "team_code": 14,
-        "position": "DEF",
-        "event_id": "b0452ccb458b0433",
-        "stream": "role:player:357",
         "decision_gameweek": 18,
         "first_seen": "2026-12-28T16:05:30.735161+00:00",
         "last_seen": "2026-12-28T16:05:30.735161+00:00",
@@ -175028,19 +175767,11 @@
       }
     ],
     "new_item_ids": [
-      "87da900f35e84b25",
-      "840d11af49999b84",
-      "61aa537239b8b923",
-      "6279cec96c06ae73",
-      "cdbcf908fc9b4a9d",
-      "abb1cde771653c7b",
-      "e5207eba782c1990",
-      "9a700cf202b74c58",
-      "fdf7af6256d5de12",
-      "a54417860e62cfa6",
-      "085cd27c22ab1088",
-      "12f62b8ed7f2ac91",
-      "26d32f1844d15c37"
+      "0048cff9f229d90d",
+      "ec4f6ec5262632cd",
+      "05e600812f7b1938",
+      "61a627f770eed9c6",
+      "4f5263205289ce28"
     ],
     "changed_player_ids": [
       12,
@@ -175055,6 +175786,7 @@
       223,
       224,
       229,
+      233,
       238,
       254,
       258,
@@ -175064,10 +175796,10 @@
       316,
       329,
       338,
-      357,
       358,
       359,
       367,
+      388,
       390,
       415,
       416,
@@ -175090,22 +175822,21 @@
       551,
       554,
       567,
-      572,
       574,
       584,
       589,
       643
     ],
     "summary": {
-      "critical": 1,
+      "critical": 2,
       "important": 16,
-      "watch": 43,
+      "watch": 42,
       "info": 0
     },
     "active_summary": {
-      "critical": 1,
+      "critical": 2,
       "important": 16,
-      "watch": 43,
+      "watch": 42,
       "info": 0
     },
     "note": "Updates persist for the current decision Gameweek; small score noise remains intentionally suppressed."
