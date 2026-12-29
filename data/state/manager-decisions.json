@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T08:05:23.212820+00:00",
+  "updated_at": "2026-12-29T12:05:22.431962+00:00",
   "managers": {
     "307364": {
       "transactions": [
@@ -2068,14 +2068,15 @@
           ],
           "value_delta": 6.5,
           "outcome": {
-            "status": "pending",
+            "status": "stopped",
             "observed_gameweeks": 3,
             "target_gameweeks": 4,
             "points_gain": 0.0,
             "incoming_started_points": 4.0,
             "incoming_starts": 3,
             "excess_points_per_player_week": -0.37
-          }
+          },
+          "ended_gameweek": 18
         },
         {
           "evaluation_version": 1,
@@ -2116,14 +2117,15 @@
           ],
           "value_delta": 40.3,
           "outcome": {
-            "status": "pending",
+            "status": "stopped",
             "observed_gameweeks": 1,
             "target_gameweeks": 4,
             "points_gain": 3.0,
             "incoming_started_points": 3.0,
             "incoming_starts": 1,
             "excess_points_per_player_week": -0.9
-          }
+          },
+          "ended_gameweek": 18
         },
         {
           "evaluation_version": 1,
@@ -2167,6 +2169,46 @@
             }
           ],
           "value_delta": 87.9,
+          "outcome": {
+            "status": "pending",
+            "observed_gameweeks": 0,
+            "target_gameweeks": 4,
+            "points_gain": null,
+            "incoming_started_points": null,
+            "incoming_starts": 0,
+            "excess_points_per_player_week": null
+          }
+        },
+        {
+          "evaluation_version": 1,
+          "eligible": true,
+          "expected_gains": {
+            "18": 0.6,
+            "19": 0.7,
+            "20": 0.6,
+            "21": 0.2
+          },
+          "observations": {},
+          "fingerprint": "2026-12-29T12:05:22.431962+00:00:18:338:399",
+          "captured_at": "2026-12-29T12:05:22.431962+00:00",
+          "gameweek": 18,
+          "adds": [
+            {
+              "player_id": 338,
+              "player": "Ampadu",
+              "position": "MID",
+              "roster_score": 70.1
+            }
+          ],
+          "drops": [
+            {
+              "player_id": 399,
+              "player": "Cherki",
+              "position": "MID",
+              "roster_score": 75.2
+            }
+          ],
+          "value_delta": -5.1,
           "outcome": {
             "status": "pending",
             "observed_gameweeks": 0,
@@ -11525,6 +11567,28 @@
       "from_team": "Free pool",
       "to_team": "Gooseboys",
       "captured_at": "2026-12-28T19:08:22.966187+00:00",
+      "gameweek": 18,
+      "source": "ownership snapshot"
+    },
+    {
+      "type": "add",
+      "player_id": 338,
+      "player": "Ampadu",
+      "club": "LEE",
+      "from_team": "Free pool",
+      "to_team": "My own Wirtz enemy",
+      "captured_at": "2026-12-29T12:05:22.431962+00:00",
+      "gameweek": 18,
+      "source": "ownership snapshot"
+    },
+    {
+      "type": "drop",
+      "player_id": 399,
+      "player": "Cherki",
+      "club": "MCI",
+      "from_team": "My own Wirtz enemy",
+      "to_team": "Free pool",
+      "captured_at": "2026-12-29T12:05:22.431962+00:00",
       "gameweek": 18,
       "source": "ownership snapshot"
     }
