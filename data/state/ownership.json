@@ -3037,9 +3037,9 @@
     "status": "a",
     "owner_raw": null,
     "owner_entry_id": null,
-    "chance_next_round": 100,
-    "news": "",
-    "news_added": "2026-10-19T22:30:08.721497Z"
+    "chance_next_round": 0,
+    "news": "Ineligible to face parent club - Expected back 6 Jan",
+    "news_added": "2026-12-29T22:00:07.320463Z"
   },
   {
     "player_id": 218,
@@ -3843,8 +3843,8 @@
     "status": "a",
     "owner_raw": null,
     "owner_entry_id": null,
-    "chance_next_round": 0,
-    "news": "Suspended until 2 Jan",
+    "chance_next_round": 100,
+    "news": "",
     "news_added": "2026-12-26T19:30:06.574478Z"
   },
   {
@@ -7197,8 +7197,8 @@
     "status": "a",
     "owner_raw": null,
     "owner_entry_id": null,
-    "chance_next_round": 0,
-    "news": "Suspended until 2 Jan",
+    "chance_next_round": 100,
+    "news": "",
     "news_added": "2026-12-26T18:30:07.088281Z"
   },
   {
