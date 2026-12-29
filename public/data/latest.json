@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T04:05:25.350600+00:00",
+  "generated_at": "2026-12-29T08:05:23.212820+00:00",
   "league_id": "58312",
   "league_name": "SD13 Þeir síðustu urðu fyrstir",
   "current_gameweek": 17,
@@ -5154,7 +5154,7 @@
       "position": "GKP",
       "status": "a",
       "chance_next_round": 0,
-      "news": "Unspecified injury - Expected back 3 Jan",
+      "news": "Knee injury - Expected back 3 Jan",
       "news_added": "2026-12-28T16:00:06.892853Z",
       "event_points": 0,
       "total_points": 0,
@@ -5334,7 +5334,7 @@
         "injury_return_signal": "out",
         "expected_return": "2027-01-03",
         "expected_return_gameweek": 19,
-        "health_trend": "stable",
+        "health_trend": "news-changed",
         "roster_score": 38.5,
         "stash_score": 48.2,
         "recommendation": "PASS",
@@ -122325,7 +122325,7 @@
       "position": "GKP",
       "status": "a",
       "chance_next_round": 0,
-      "news": "Unspecified injury - Expected back 3 Jan",
+      "news": "Knee injury - Expected back 3 Jan",
       "news_added": "2026-12-28T16:00:06.892853Z",
       "event_points": 0,
       "total_points": 0,
@@ -122505,7 +122505,7 @@
         "injury_return_signal": "out",
         "expected_return": "2027-01-03",
         "expected_return_gameweek": 19,
-        "health_trend": "stable",
+        "health_trend": "news-changed",
         "roster_score": 38.5,
         "stash_score": 48.2,
         "recommendation": "PASS",
@@ -171055,7 +171055,7 @@
       "18": {
         "baseline": {
           "model": "v0.3",
-          "captured_at": "2026-12-29T04:05:25.350600+00:00",
+          "captured_at": "2026-12-29T08:05:23.212820+00:00",
           "captured_phase": "SCHEDULED",
           "calibration_eligible": true,
           "exclusion_reason": null,
@@ -171188,7 +171188,7 @@
         },
         "challenger": {
           "model": "v0.3",
-          "captured_at": "2026-12-29T04:05:25.350600+00:00",
+          "captured_at": "2026-12-29T08:05:23.212820+00:00",
           "captured_phase": "SCHEDULED",
           "calibration_eligible": true,
           "exclusion_reason": null,
@@ -172377,25 +172377,6 @@
       {
         "kind": "availability",
         "priority": "important",
-        "title": "Dubravka: availability fell",
-        "detail": "Availability Score 100 → 0 (-100).",
-        "badge": "↓ FIT",
-        "player_id": 497,
-        "player": "Dubravka",
-        "club": "TOT",
-        "team_code": 6,
-        "position": "GKP",
-        "event_id": "e53eb3f64bbefbe9",
-        "stream": "availability:player:497",
-        "decision_gameweek": 18,
-        "first_seen": "2026-12-28T16:05:30.735161+00:00",
-        "last_seen": "2026-12-28T16:05:30.735161+00:00",
-        "occurrences": 1,
-        "status": "active"
-      },
-      {
-        "kind": "availability",
-        "priority": "important",
         "title": "Schlager: availability fell",
         "detail": "Availability Score 100 → 75 (-25).",
         "badge": "↓ FIT",
@@ -172656,6 +172637,25 @@
         "decision_gameweek": 18,
         "first_seen": "2026-12-26T16:05:27.290132+00:00",
         "last_seen": "2026-12-26T16:05:27.290132+00:00",
+        "occurrences": 1,
+        "status": "active"
+      },
+      {
+        "kind": "player_news",
+        "priority": "watch",
+        "title": "Dubravka: player news changed",
+        "detail": "Knee injury - Expected back 3 Jan",
+        "badge": "NEWS",
+        "player_id": 497,
+        "player": "Dubravka",
+        "club": "TOT",
+        "team_code": 6,
+        "position": "GKP",
+        "event_id": "6d4df2f6bb3c5568",
+        "stream": "availability:player:497",
+        "decision_gameweek": 18,
+        "first_seen": "2026-12-29T08:05:23.212820+00:00",
+        "last_seen": "2026-12-29T08:05:23.212820+00:00",
         "occurrences": 1,
         "status": "active"
       },
@@ -175766,7 +175766,9 @@
         ]
       }
     ],
-    "new_item_ids": [],
+    "new_item_ids": [
+      "6d4df2f6bb3c5568"
+    ],
     "changed_player_ids": [
       12,
       28,
@@ -175823,14 +175825,14 @@
     ],
     "summary": {
       "critical": 2,
-      "important": 16,
-      "watch": 42,
+      "important": 15,
+      "watch": 43,
       "info": 0
     },
     "active_summary": {
       "critical": 2,
-      "important": 16,
-      "watch": 42,
+      "important": 15,
+      "watch": 43,
       "info": 0
     },
     "note": "Updates persist for the current decision Gameweek; small score noise remains intentionally suppressed."
