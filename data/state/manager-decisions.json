@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T17:00:18.796679+00:00",
+  "updated_at": "2026-12-29T20:05:28.505163+00:00",
   "managers": {
     "307364": {
       "transactions": [
@@ -11590,6 +11590,116 @@
       "to_team": "Free pool",
       "captured_at": "2026-12-29T12:05:22.431962+00:00",
       "gameweek": 18,
+      "source": "ownership snapshot"
+    },
+    {
+      "type": "status_change",
+      "player_id": 61,
+      "player": "Truffert",
+      "club": "BOU",
+      "from_team": "Free pool",
+      "to_team": "Free pool",
+      "captured_at": "2026-12-29T20:05:28.505163+00:00",
+      "gameweek": 19,
+      "source": "ownership snapshot"
+    },
+    {
+      "type": "status_change",
+      "player_id": 223,
+      "player": "Mateta",
+      "club": "CRY",
+      "from_team": "Free pool",
+      "to_team": "Free pool",
+      "captured_at": "2026-12-29T20:05:28.505163+00:00",
+      "gameweek": 19,
+      "source": "ownership snapshot"
+    },
+    {
+      "type": "status_change",
+      "player_id": 233,
+      "player": "Mykolenko",
+      "club": "EVE",
+      "from_team": "Free pool",
+      "to_team": "Free pool",
+      "captured_at": "2026-12-29T20:05:28.505163+00:00",
+      "gameweek": 19,
+      "source": "ownership snapshot"
+    },
+    {
+      "type": "status_change",
+      "player_id": 286,
+      "player": "Belloumi",
+      "club": "HUL",
+      "from_team": "Free pool",
+      "to_team": "Free pool",
+      "captured_at": "2026-12-29T20:05:28.505163+00:00",
+      "gameweek": 19,
+      "source": "ownership snapshot"
+    },
+    {
+      "type": "status_change",
+      "player_id": 358,
+      "player": "Kerkez",
+      "club": "LIV",
+      "from_team": "Free pool",
+      "to_team": "Free pool",
+      "captured_at": "2026-12-29T20:05:28.505163+00:00",
+      "gameweek": 19,
+      "source": "ownership snapshot"
+    },
+    {
+      "type": "status_change",
+      "player_id": 388,
+      "player": "Guéhi",
+      "club": "MCI",
+      "from_team": "Free pool",
+      "to_team": "Free pool",
+      "captured_at": "2026-12-29T20:05:28.505163+00:00",
+      "gameweek": 19,
+      "source": "ownership snapshot"
+    },
+    {
+      "type": "status_change",
+      "player_id": 399,
+      "player": "Cherki",
+      "club": "MCI",
+      "from_team": "Free pool",
+      "to_team": "Free pool",
+      "captured_at": "2026-12-29T20:05:28.505163+00:00",
+      "gameweek": 19,
+      "source": "ownership snapshot"
+    },
+    {
+      "type": "status_change",
+      "player_id": 554,
+      "player": "Tzolis",
+      "club": "ARS",
+      "from_team": "Free pool",
+      "to_team": "Free pool",
+      "captured_at": "2026-12-29T20:05:28.505163+00:00",
+      "gameweek": 19,
+      "source": "ownership snapshot"
+    },
+    {
+      "type": "status_change",
+      "player_id": 690,
+      "player": "Watson",
+      "club": "CHE",
+      "from_team": "Free pool",
+      "to_team": "Free pool",
+      "captured_at": "2026-12-29T20:05:28.505163+00:00",
+      "gameweek": 19,
+      "source": "ownership snapshot"
+    },
+    {
+      "type": "status_change",
+      "player_id": 691,
+      "player": "Benamar",
+      "club": "CRY",
+      "from_team": "Free pool",
+      "to_team": "Free pool",
+      "captured_at": "2026-12-29T20:05:28.505163+00:00",
+      "gameweek": 19,
       "source": "ownership snapshot"
     }
   ]

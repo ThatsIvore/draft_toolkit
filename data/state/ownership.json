@@ -1586,6 +1586,19 @@
     "news_added": "2026-09-04T14:00:08.328779Z"
   },
   {
+    "player_id": 388,
+    "player": "Guéhi",
+    "club": "MCI",
+    "team_id": 15,
+    "position": "DEF",
+    "status": "a",
+    "owner_raw": null,
+    "owner_entry_id": null,
+    "chance_next_round": 100,
+    "news": "",
+    "news_added": "2026-11-07T21:30:08.741792Z"
+  },
+  {
     "player_id": 482,
     "player": "Hudson-Odoi",
     "club": "NFO",
@@ -2145,6 +2158,19 @@
     "news_added": null
   },
   {
+    "player_id": 233,
+    "player": "Mykolenko",
+    "club": "EVE",
+    "team_id": 9,
+    "position": "DEF",
+    "status": "a",
+    "owner_raw": null,
+    "owner_entry_id": null,
+    "chance_next_round": 100,
+    "news": "",
+    "news_added": "2026-10-24T19:00:09.907289Z"
+  },
+  {
     "player_id": 142,
     "player": "James",
     "club": "CHE",
@@ -2249,6 +2275,19 @@
     "news_added": null
   },
   {
+    "player_id": 223,
+    "player": "Mateta",
+    "club": "CRY",
+    "team_id": 8,
+    "position": "FWD",
+    "status": "a",
+    "owner_raw": null,
+    "owner_entry_id": null,
+    "chance_next_round": 0,
+    "news": "Hamstring injury - Unknown return date",
+    "news_added": "2026-12-20T16:00:07.049290Z"
+  },
+  {
     "player_id": 312,
     "player": "Taylor",
     "club": "IPS",
@@ -2296,8 +2335,8 @@
     "status": "a",
     "owner_raw": null,
     "owner_entry_id": null,
-    "chance_next_round": 50,
-    "news": "Calf injury - 50% chance of playing",
+    "chance_next_round": 100,
+    "news": "",
     "news_added": "2026-12-17T22:00:06.258956Z"
   },
   {
@@ -2556,8 +2595,8 @@
     "status": "a",
     "owner_raw": null,
     "owner_entry_id": null,
-    "chance_next_round": 50,
-    "news": "Groin injury - 50% chance of playing",
+    "chance_next_round": 100,
+    "news": "",
     "news_added": "2026-12-23T14:30:06.427147Z"
   },
   {
@@ -2777,9 +2816,9 @@
     "status": "a",
     "owner_raw": null,
     "owner_entry_id": null,
-    "chance_next_round": 100,
-    "news": "",
-    "news_added": "2026-12-14T20:30:05.733564Z"
+    "chance_next_round": 75,
+    "news": "Illness - 75% chance of playing",
+    "news_added": "2026-12-29T19:00:06.689901Z"
   },
   {
     "player_id": 486,
@@ -3014,6 +3053,19 @@
     "chance_next_round": 75,
     "news": "Unspecified injury - 75% chance of playing",
     "news_added": "2026-12-18T16:00:07.962804Z"
+  },
+  {
+    "player_id": 554,
+    "player": "Tzolis",
+    "club": "ARS",
+    "team_id": 1,
+    "position": "MID",
+    "status": "a",
+    "owner_raw": null,
+    "owner_entry_id": null,
+    "chance_next_round": 100,
+    "news": "",
+    "news_added": "2026-10-02T15:00:11.091226Z"
   },
   {
     "player_id": 187,
@@ -3505,9 +3557,9 @@
     "status": "a",
     "owner_raw": null,
     "owner_entry_id": null,
-    "chance_next_round": 100,
-    "news": "",
-    "news_added": "2026-07-23T12:01:23.848657Z"
+    "chance_next_round": 75,
+    "news": "Knee injury - 75% chance of playing",
+    "news_added": "2026-12-29T19:00:06.755876Z"
   },
   {
     "player_id": 173,
@@ -3731,6 +3783,19 @@
     "news_added": "2026-09-11T18:00:09.154412Z"
   },
   {
+    "player_id": 399,
+    "player": "Cherki",
+    "club": "MCI",
+    "team_id": 15,
+    "position": "MID",
+    "status": "a",
+    "owner_raw": null,
+    "owner_entry_id": null,
+    "chance_next_round": null,
+    "news": "",
+    "news_added": null
+  },
+  {
     "player_id": 335,
     "player": "Stach",
     "club": "LEE",
@@ -3739,8 +3804,8 @@
     "status": "a",
     "owner_raw": null,
     "owner_entry_id": null,
-    "chance_next_round": 50,
-    "news": "Knock - 50% chance of playing",
+    "chance_next_round": 100,
+    "news": "",
     "news_added": "2026-12-23T14:30:06.433985Z"
   },
   {
@@ -4366,6 +4431,19 @@
     "chance_next_round": 0,
     "news": "Has joined Burnley on loan for the rest of the season",
     "news_added": "2026-08-18T14:11:56.324656Z"
+  },
+  {
+    "player_id": 61,
+    "player": "Truffert",
+    "club": "BOU",
+    "team_id": 3,
+    "position": "DEF",
+    "status": "a",
+    "owner_raw": null,
+    "owner_entry_id": null,
+    "chance_next_round": 0,
+    "news": "Suspended until 2 Jan",
+    "news_added": "2026-12-26T16:30:06.788154Z"
   },
   {
     "player_id": 573,
@@ -5135,6 +5213,19 @@
     "news_added": "2026-09-17T07:30:09.329041Z"
   },
   {
+    "player_id": 286,
+    "player": "Belloumi",
+    "club": "HUL",
+    "team_id": 11,
+    "position": "MID",
+    "status": "a",
+    "owner_raw": null,
+    "owner_entry_id": null,
+    "chance_next_round": 100,
+    "news": "",
+    "news_added": "2026-11-10T19:00:09.431074Z"
+  },
+  {
     "player_id": 568,
     "player": "Barco",
     "club": "CHE",
@@ -5172,6 +5263,19 @@
     "chance_next_round": 100,
     "news": "",
     "news_added": "2026-12-26T20:30:06.695036Z"
+  },
+  {
+    "player_id": 358,
+    "player": "Kerkez",
+    "club": "LIV",
+    "team_id": 14,
+    "position": "DEF",
+    "status": "a",
+    "owner_raw": null,
+    "owner_entry_id": null,
+    "chance_next_round": 0,
+    "news": "Suspended until 2 Jan",
+    "news_added": "2026-12-26T19:30:06.293423Z"
   },
   {
     "player_id": 451,
@@ -6976,8 +7080,8 @@
     "status": "a",
     "owner_raw": null,
     "owner_entry_id": null,
-    "chance_next_round": 0,
-    "news": "Calf injury - Unknown return date",
+    "chance_next_round": 50,
+    "news": "Calf injury - 50% chance of playing",
     "news_added": "2026-12-20T16:00:07.509779Z"
   },
   {
@@ -7683,116 +7787,12 @@
     "news_added": null
   },
   {
-    "player_id": 388,
-    "player": "Guéhi",
-    "club": "MCI",
-    "team_id": 15,
-    "position": "DEF",
-    "status": "l",
-    "owner_raw": null,
-    "owner_entry_id": null,
-    "chance_next_round": 100,
-    "news": "",
-    "news_added": "2026-11-07T21:30:08.741792Z"
-  },
-  {
-    "player_id": 233,
-    "player": "Mykolenko",
-    "club": "EVE",
-    "team_id": 9,
-    "position": "DEF",
-    "status": "l",
-    "owner_raw": null,
-    "owner_entry_id": null,
-    "chance_next_round": 100,
-    "news": "",
-    "news_added": "2026-10-24T19:00:09.907289Z"
-  },
-  {
-    "player_id": 223,
-    "player": "Mateta",
-    "club": "CRY",
-    "team_id": 8,
-    "position": "FWD",
-    "status": "l",
-    "owner_raw": null,
-    "owner_entry_id": null,
-    "chance_next_round": 0,
-    "news": "Hamstring injury - Unknown return date",
-    "news_added": "2026-12-20T16:00:07.049290Z"
-  },
-  {
-    "player_id": 554,
-    "player": "Tzolis",
-    "club": "ARS",
-    "team_id": 1,
-    "position": "MID",
-    "status": "l",
-    "owner_raw": null,
-    "owner_entry_id": null,
-    "chance_next_round": 100,
-    "news": "",
-    "news_added": "2026-10-02T15:00:11.091226Z"
-  },
-  {
-    "player_id": 399,
-    "player": "Cherki",
-    "club": "MCI",
-    "team_id": 15,
-    "position": "MID",
-    "status": "l",
-    "owner_raw": null,
-    "owner_entry_id": null,
-    "chance_next_round": null,
-    "news": "",
-    "news_added": null
-  },
-  {
-    "player_id": 61,
-    "player": "Truffert",
-    "club": "BOU",
-    "team_id": 3,
-    "position": "DEF",
-    "status": "l",
-    "owner_raw": null,
-    "owner_entry_id": null,
-    "chance_next_round": 0,
-    "news": "Suspended until 2 Jan",
-    "news_added": "2026-12-26T16:30:06.788154Z"
-  },
-  {
-    "player_id": 286,
-    "player": "Belloumi",
-    "club": "HUL",
-    "team_id": 11,
-    "position": "MID",
-    "status": "l",
-    "owner_raw": null,
-    "owner_entry_id": null,
-    "chance_next_round": 100,
-    "news": "",
-    "news_added": "2026-11-10T19:00:09.431074Z"
-  },
-  {
-    "player_id": 358,
-    "player": "Kerkez",
-    "club": "LIV",
-    "team_id": 14,
-    "position": "DEF",
-    "status": "l",
-    "owner_raw": null,
-    "owner_entry_id": null,
-    "chance_next_round": 0,
-    "news": "Suspended until 2 Jan",
-    "news_added": "2026-12-26T19:30:06.293423Z"
-  },
-  {
     "player_id": 690,
     "player": "Watson",
     "club": "CHE",
     "team_id": 6,
     "position": "MID",
-    "status": "l",
+    "status": "a",
     "owner_raw": null,
     "owner_entry_id": null,
     "chance_next_round": null,
@@ -7805,7 +7805,7 @@
     "club": "CRY",
     "team_id": 8,
     "position": "DEF",
-    "status": "l",
+    "status": "a",
     "owner_raw": null,
     "owner_entry_id": null,
     "chance_next_round": null,
