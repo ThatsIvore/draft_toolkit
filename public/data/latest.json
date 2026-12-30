@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T00:05:42.709911+00:00",
+  "generated_at": "2026-12-30T04:05:24.199687+00:00",
   "league_id": "58312",
   "league_name": "SD13 Þeir síðustu urðu fyrstir",
   "current_gameweek": 18,
@@ -10316,7 +10316,7 @@
         "attack_returns_per_90": 0.0,
         "projection": {
           "model": "calibrated-v1-2025-2026",
-          "base": 2.886,
+          "base": 2.879,
           "home": 0.266,
           "difficulty": -0.631,
           "match_minutes": 82.06,
@@ -12706,7 +12706,7 @@
         "injury_return_signal": "fit",
         "expected_return": null,
         "expected_return_gameweek": null,
-        "health_trend": "improving",
+        "health_trend": "stable",
         "roster_score": 63.6,
         "stash_score": 60.1,
         "recommendation": "PASS",
@@ -20077,7 +20077,7 @@
         "attack_returns_per_90": 0.05,
         "projection": {
           "model": "calibrated-v1-2025-2026",
-          "base": 3.226,
+          "base": 3.224,
           "home": 0.422,
           "difficulty": -0.779,
           "match_minutes": 82.06,
@@ -28732,7 +28732,7 @@
         "attack_returns_per_90": 0.14,
         "projection": {
           "model": "calibrated-v1-2025-2026",
-          "base": 3.303,
+          "base": 3.301,
           "home": 0.422,
           "difficulty": -0.779,
           "match_minutes": 82.06,
@@ -36609,7 +36609,7 @@
       "assists": 1,
       "clean_sheets": 5,
       "bonus": 4,
-      "expected_goal_involvements": "1.45",
+      "expected_goal_involvements": "1.48",
       "form": "1.8",
       "points_per_game": "3.4",
       "expected_points_next": null,
@@ -36690,7 +36690,7 @@
         "attack_returns_per_90": 0.07,
         "projection": {
           "model": "calibrated-v1-2025-2026",
-          "base": 3.025,
+          "base": 3.024,
           "home": 0.422,
           "difficulty": -0.779,
           "match_minutes": 82.06,
@@ -40905,7 +40905,7 @@
         "attack_returns_per_90": 0.12,
         "projection": {
           "model": "calibrated-v1-2025-2026",
-          "base": 3.518,
+          "base": 3.517,
           "home": 0.26,
           "difficulty": -0.551,
           "match_minutes": 82.06,
@@ -42325,7 +42325,7 @@
         "attack_returns_per_90": 0.14,
         "projection": {
           "model": "calibrated-v1-2025-2026",
-          "base": 2.757,
+          "base": 2.755,
           "home": 0.26,
           "difficulty": -0.551,
           "match_minutes": 82.06,
@@ -45447,7 +45447,7 @@
         "attack_returns_per_90": 0.52,
         "projection": {
           "model": "calibrated-v1-2025-2026",
-          "base": 4.199,
+          "base": 4.196,
           "home": 0.26,
           "difficulty": -0.551,
           "match_minutes": 82.06,
@@ -49416,7 +49416,7 @@
         "attack_returns_per_90": 0.5,
         "projection": {
           "model": "calibrated-v1-2025-2026",
-          "base": 3.35,
+          "base": 3.352,
           "home": 0.26,
           "difficulty": -0.551,
           "match_minutes": 82.06,
@@ -53648,7 +53648,7 @@
         "attack_returns_per_90": 0.38,
         "projection": {
           "model": "calibrated-v1-2025-2026",
-          "base": 4.144,
+          "base": 4.143,
           "home": 0.26,
           "difficulty": -0.551,
           "match_minutes": 82.06,
@@ -59731,7 +59731,7 @@
         "attack_returns_per_90": 0.1,
         "projection": {
           "model": "calibrated-v1-2025-2026",
-          "base": 2.894,
+          "base": 2.891,
           "home": 0.422,
           "difficulty": -0.779,
           "match_minutes": 82.06,
@@ -61337,7 +61337,7 @@
         "attack_returns_per_90": 0.76,
         "projection": {
           "model": "calibrated-v1-2025-2026",
-          "base": 4.268,
+          "base": 4.265,
           "home": 0.26,
           "difficulty": -0.551,
           "match_minutes": 82.06,
@@ -63427,7 +63427,7 @@
         "attack_returns_per_90": 0.27,
         "projection": {
           "model": "calibrated-v1-2025-2026",
-          "base": 3.378,
+          "base": 3.374,
           "home": 0.422,
           "difficulty": -0.779,
           "match_minutes": 82.06,
@@ -72872,7 +72872,7 @@
       "assists": 0,
       "clean_sheets": 1,
       "bonus": 0,
-      "expected_goal_involvements": "1.16",
+      "expected_goal_involvements": "1.13",
       "form": "0.8",
       "points_per_game": "1.0",
       "expected_points_next": null,
@@ -72953,7 +72953,7 @@
         "attack_returns_per_90": 0.17,
         "projection": {
           "model": "calibrated-v1-2025-2026",
-          "base": 3.73,
+          "base": 3.72,
           "home": 0.26,
           "difficulty": -0.551,
           "match_minutes": 82.06,
@@ -74851,7 +74851,7 @@
         "attack_returns_per_90": 0.11,
         "projection": {
           "model": "calibrated-v1-2025-2026",
-          "base": 3.316,
+          "base": 3.314,
           "home": 0.422,
           "difficulty": -0.779,
           "match_minutes": 82.06,
@@ -82235,7 +82235,7 @@
       "assists": 1,
       "clean_sheets": 4,
       "bonus": 3,
-      "expected_goal_involvements": "2.41",
+      "expected_goal_involvements": "2.42",
       "form": "1.5",
       "points_per_game": "2.3",
       "expected_points_next": null,
@@ -90221,7 +90221,7 @@
         "attack_returns_per_90": 0.02,
         "projection": {
           "model": "calibrated-v1-2025-2026",
-          "base": 3.388,
+          "base": 3.387,
           "home": 0.422,
           "difficulty": -0.779,
           "match_minutes": 82.06,
@@ -92567,7 +92567,7 @@
         "attack_returns_per_90": 0.14,
         "projection": {
           "model": "calibrated-v1-2025-2026",
-          "base": 3.008,
+          "base": 3.007,
           "home": 0.26,
           "difficulty": -0.551,
           "match_minutes": 82.06,
@@ -102424,7 +102424,7 @@
         "attack_returns_per_90": 0.11,
         "projection": {
           "model": "calibrated-v1-2025-2026",
-          "base": 2.986,
+          "base": 2.983,
           "home": 0.26,
           "difficulty": -0.551,
           "match_minutes": 82.06,
@@ -118629,7 +118629,7 @@
         "injury_return_signal": "fit",
         "expected_return": null,
         "expected_return_gameweek": null,
-        "health_trend": "new-baseline",
+        "health_trend": "stable",
         "roster_score": 49.1,
         "stash_score": 42.8,
         "recommendation": "PASS",
@@ -142684,7 +142684,7 @@
         "injury_return_signal": "near-return",
         "expected_return": null,
         "expected_return_gameweek": null,
-        "health_trend": "worsening",
+        "health_trend": "stable",
         "roster_score": 72.6,
         "stash_score": 62.9,
         "recommendation": "WATCH",
@@ -156841,7 +156841,7 @@
           "assists": 2,
           "clean_sheets": 5,
           "bonus": 13,
-          "expected_goal_involvements": "6.10",
+          "expected_goal_involvements": "6.12",
           "form": "3.3",
           "points_per_game": "4.3",
           "expected_points_next": null,
@@ -156922,7 +156922,7 @@
             "attack_returns_per_90": 0.36,
             "projection": {
               "model": "calibrated-v1-2025-2026",
-              "base": 4.076,
+              "base": 4.077,
               "home": 0.26,
               "difficulty": -0.551,
               "match_minutes": 82.06,
@@ -159382,7 +159382,7 @@
         "assists": 2,
         "clean_sheets": 5,
         "bonus": 13,
-        "expected_goal_involvements": "6.10",
+        "expected_goal_involvements": "6.12",
         "form": "3.3",
         "points_per_game": "4.3",
         "expected_points_next": null,
@@ -159463,7 +159463,7 @@
           "attack_returns_per_90": 0.36,
           "projection": {
             "model": "calibrated-v1-2025-2026",
-            "base": 4.076,
+            "base": 4.077,
             "home": 0.26,
             "difficulty": -0.551,
             "match_minutes": 82.06,
@@ -171751,7 +171751,7 @@
       "19": {
         "baseline": {
           "model": "v0.3",
-          "captured_at": "2026-12-30T00:05:42.709911+00:00",
+          "captured_at": "2026-12-30T04:05:24.199687+00:00",
           "captured_phase": "SCHEDULED",
           "calibration_eligible": true,
           "exclusion_reason": null,
@@ -171884,7 +171884,7 @@
         },
         "challenger": {
           "model": "v0.3",
-          "captured_at": "2026-12-30T00:05:42.709911+00:00",
+          "captured_at": "2026-12-30T04:05:24.199687+00:00",
           "captured_phase": "SCHEDULED",
           "calibration_eligible": true,
           "exclusion_reason": null,
@@ -175418,9 +175418,7 @@
         ]
       }
     ],
-    "new_item_ids": [
-      "d8be1d513c11aaff"
-    ],
+    "new_item_ids": [],
     "changed_player_ids": [
       238,
       401,
