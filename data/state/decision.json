@@ -1,6 +1,6 @@
 {
   "schema_version": 4,
-  "captured_at": "2026-12-31T18:42:17.505576+00:00",
+  "captured_at": "2026-12-31T20:05:33.641931+00:00",
   "gameweek": 19,
   "scoring_gameweek": 18,
   "scoring_phase": "FINAL",
@@ -12785,7 +12785,7 @@
       "availability_score": 0.0,
       "expected_minutes": 0.0,
       "role_evidence": "LOW",
-      "health_trend": "worsening",
+      "health_trend": "stable",
       "recommendation": "PASS",
       "roster_score": 30.3,
       "stash_score": 44.8,
@@ -12813,7 +12813,7 @@
       "availability_score": 50.0,
       "expected_minutes": 10.0,
       "role_evidence": "LOW",
-      "health_trend": "improving",
+      "health_trend": "stable",
       "recommendation": "PASS",
       "roster_score": 37.6,
       "stash_score": 35.7,
@@ -21758,7 +21758,7 @@
       "19": {
         "baseline": {
           "model": "v0.3",
-          "captured_at": "2026-12-31T18:42:17.505576+00:00",
+          "captured_at": "2026-12-31T20:05:33.641931+00:00",
           "captured_phase": "SCHEDULED",
           "calibration_eligible": true,
           "exclusion_reason": null,
@@ -21891,7 +21891,7 @@
         },
         "challenger": {
           "model": "v0.3",
-          "captured_at": "2026-12-31T18:42:17.505576+00:00",
+          "captured_at": "2026-12-31T20:05:33.641931+00:00",
           "captured_phase": "SCHEDULED",
           "calibration_eligible": true,
           "exclusion_reason": null,
@@ -25780,14 +25780,7 @@
         ]
       }
     ],
-    "new_item_ids": [
-      "4bcf972d2e60406e",
-      "0a1fcc00370fb02d",
-      "612b546e9d45539a",
-      "d258fdf57d7b053f",
-      "0d1f8623b4be61c1",
-      "ca40747f5fdda971"
-    ],
+    "new_item_ids": [],
     "changed_player_ids": [
       9,
       14,

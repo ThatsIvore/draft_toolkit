@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T18:42:17.505576+00:00",
+  "generated_at": "2026-12-31T20:05:33.641931+00:00",
   "league_id": "58312",
   "league_name": "SD13 Þeir síðustu urðu fyrstir",
   "current_gameweek": 18,
@@ -9,7 +9,7 @@
     "available_count": 499,
     "locked_count": 4,
     "tracked_players": 695,
-    "ownership_changes": 2,
+    "ownership_changes": 0,
     "injured_or_doubtful_count": 111
   },
   "my_squad": [
@@ -105985,7 +105985,7 @@
         "injury_return_signal": "out",
         "expected_return": "2027-01-24",
         "expected_return_gameweek": 22,
-        "health_trend": "worsening",
+        "health_trend": "stable",
         "roster_score": 30.3,
         "stash_score": 44.8,
         "recommendation": "PASS",
@@ -106219,7 +106219,7 @@
         "injury_return_signal": "return-watch",
         "expected_return": null,
         "expected_return_gameweek": null,
-        "health_trend": "improving",
+        "health_trend": "stable",
         "roster_score": 37.6,
         "stash_score": 35.7,
         "recommendation": "PASS",
@@ -142765,7 +142765,7 @@
         "injury_return_signal": "out",
         "expected_return": "2027-01-24",
         "expected_return_gameweek": 22,
-        "health_trend": "worsening",
+        "health_trend": "stable",
         "roster_score": 30.3,
         "stash_score": 44.8,
         "recommendation": "PASS",
@@ -142970,7 +142970,7 @@
         "injury_return_signal": "return-watch",
         "expected_return": null,
         "expected_return_gameweek": null,
-        "health_trend": "improving",
+        "health_trend": "stable",
         "roster_score": 37.6,
         "stash_score": 35.7,
         "recommendation": "PASS",
@@ -146380,7 +146380,7 @@
   },
   "league_activity_summary": {
     "retained": 343,
-    "new_this_collection": 2,
+    "new_this_collection": 0,
     "limit": 500
   },
   "transfer_reviews": [
@@ -172418,7 +172418,7 @@
       "19": {
         "baseline": {
           "model": "v0.3",
-          "captured_at": "2026-12-31T18:42:17.505576+00:00",
+          "captured_at": "2026-12-31T20:05:33.641931+00:00",
           "captured_phase": "SCHEDULED",
           "calibration_eligible": true,
           "exclusion_reason": null,
@@ -172551,7 +172551,7 @@
         },
         "challenger": {
           "model": "v0.3",
-          "captured_at": "2026-12-31T18:42:17.505576+00:00",
+          "captured_at": "2026-12-31T20:05:33.641931+00:00",
           "captured_phase": "SCHEDULED",
           "calibration_eligible": true,
           "exclusion_reason": null,
@@ -177129,14 +177129,7 @@
         ]
       }
     ],
-    "new_item_ids": [
-      "4bcf972d2e60406e",
-      "0a1fcc00370fb02d",
-      "612b546e9d45539a",
-      "d258fdf57d7b053f",
-      "0d1f8623b4be61c1",
-      "ca40747f5fdda971"
-    ],
+    "new_item_ids": [],
     "changed_player_ids": [
       9,
       14,
