@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-31T12:05:24.050030+00:00",
+  "updated_at": "2026-12-31T16:05:50.340761+00:00",
   "managers": {
     "307364": {
       "transactions": [
@@ -868,6 +868,13 @@
               "excess_points": 3.1,
               "incoming_started_points": 7.0,
               "incoming_starts": 1
+            },
+            "18": {
+              "points_gain": -1.0,
+              "expected_gain": 0.6,
+              "excess_points": -1.6,
+              "incoming_started_points": 2.0,
+              "incoming_starts": 1
             }
           },
           "fingerprint": "2026-12-25T11:35:22.908513+00:00:17:52,87:397,5",
@@ -904,12 +911,12 @@
           "value_delta": -8.7,
           "outcome": {
             "status": "pending",
-            "observed_gameweeks": 1,
+            "observed_gameweeks": 2,
             "target_gameweeks": 4,
-            "points_gain": 4.0,
-            "incoming_started_points": 7.0,
-            "incoming_starts": 1,
-            "excess_points_per_player_week": 1.55
+            "points_gain": 3.0,
+            "incoming_started_points": 9.0,
+            "incoming_starts": 2,
+            "excess_points_per_player_week": 0.38
           }
         },
         {
@@ -921,7 +928,15 @@
             "20": 2.5,
             "21": 3.1
           },
-          "observations": {},
+          "observations": {
+            "18": {
+              "points_gain": 2.0,
+              "expected_gain": 3.1,
+              "excess_points": -1.1,
+              "incoming_started_points": 2.0,
+              "incoming_starts": 1
+            }
+          },
           "fingerprint": "2026-12-28T18:15:53.214077+00:00:18:649:223",
           "captured_at": "2026-12-28T18:15:53.214077+00:00",
           "gameweek": 18,
@@ -944,12 +959,12 @@
           "value_delta": 26.8,
           "outcome": {
             "status": "pending",
-            "observed_gameweeks": 0,
+            "observed_gameweeks": 1,
             "target_gameweeks": 4,
-            "points_gain": null,
-            "incoming_started_points": null,
-            "incoming_starts": 0,
-            "excess_points_per_player_week": null
+            "points_gain": 2.0,
+            "incoming_started_points": 2.0,
+            "incoming_starts": 1,
+            "excess_points_per_player_week": -1.1
           }
         }
       ],
@@ -2173,7 +2188,15 @@
             "20": 1.0,
             "21": -2.2
           },
-          "observations": {},
+          "observations": {
+            "18": {
+              "points_gain": 15.0,
+              "expected_gain": 7.0,
+              "excess_points": 8.0,
+              "incoming_started_points": 1.0,
+              "incoming_starts": 1
+            }
+          },
           "fingerprint": "2026-12-28T18:15:53.214077+00:00:18:533,599:358,61",
           "captured_at": "2026-12-28T18:15:53.214077+00:00",
           "gameweek": 18,
@@ -2208,12 +2231,12 @@
           "value_delta": 87.9,
           "outcome": {
             "status": "pending",
-            "observed_gameweeks": 0,
+            "observed_gameweeks": 1,
             "target_gameweeks": 4,
-            "points_gain": null,
-            "incoming_started_points": null,
-            "incoming_starts": 0,
-            "excess_points_per_player_week": null
+            "points_gain": 15.0,
+            "incoming_started_points": 1.0,
+            "incoming_starts": 1,
+            "excess_points_per_player_week": 4.0
           }
         },
         {
@@ -2225,7 +2248,15 @@
             "20": 0.6,
             "21": 0.2
           },
-          "observations": {},
+          "observations": {
+            "18": {
+              "points_gain": 0.0,
+              "expected_gain": 0.6,
+              "excess_points": -0.6,
+              "incoming_started_points": 3.0,
+              "incoming_starts": 1
+            }
+          },
           "fingerprint": "2026-12-29T12:05:22.431962+00:00:18:338:399",
           "captured_at": "2026-12-29T12:05:22.431962+00:00",
           "gameweek": 18,
@@ -2248,12 +2279,12 @@
           "value_delta": -5.1,
           "outcome": {
             "status": "pending",
-            "observed_gameweeks": 0,
+            "observed_gameweeks": 1,
             "target_gameweeks": 4,
-            "points_gain": null,
-            "incoming_started_points": null,
-            "incoming_starts": 0,
-            "excess_points_per_player_week": null
+            "points_gain": 0.0,
+            "incoming_started_points": 3.0,
+            "incoming_starts": 1,
+            "excess_points_per_player_week": -0.6
           }
         }
       ],
@@ -3601,6 +3632,13 @@
               "excess_points": 0.0,
               "incoming_started_points": 6.0,
               "incoming_starts": 1
+            },
+            "18": {
+              "points_gain": 2.0,
+              "expected_gain": -0.7,
+              "excess_points": 2.7,
+              "incoming_started_points": 3.0,
+              "incoming_starts": 1
             }
           },
           "fingerprint": "2026-12-26T10:46:52.431355+00:00:17:113:533",
@@ -3625,12 +3663,12 @@
           "value_delta": 3.7,
           "outcome": {
             "status": "pending",
-            "observed_gameweeks": 1,
+            "observed_gameweeks": 2,
             "target_gameweeks": 4,
-            "points_gain": 0.0,
-            "incoming_started_points": 6.0,
-            "incoming_starts": 1,
-            "excess_points_per_player_week": 0.0
+            "points_gain": 2.0,
+            "incoming_started_points": 9.0,
+            "incoming_starts": 2,
+            "excess_points_per_player_week": 1.35
           }
         }
       ],
@@ -4564,6 +4602,13 @@
               "excess_points": -6.9,
               "incoming_started_points": 8.0,
               "incoming_starts": 2
+            },
+            "18": {
+              "points_gain": -4.0,
+              "expected_gain": 1.4,
+              "excess_points": -5.4,
+              "incoming_started_points": 4.0,
+              "incoming_starts": 2
             }
           },
           "fingerprint": "2026-12-18T20:34:03.376306+00:00:16:566,88:412,87",
@@ -4600,12 +4645,12 @@
           "value_delta": -0.9,
           "outcome": {
             "status": "pending",
-            "observed_gameweeks": 2,
+            "observed_gameweeks": 3,
             "target_gameweeks": 4,
-            "points_gain": -8.0,
-            "incoming_started_points": 10.0,
-            "incoming_starts": 4,
-            "excess_points_per_player_week": -2.58
+            "points_gain": -12.0,
+            "incoming_started_points": 14.0,
+            "incoming_starts": 6,
+            "excess_points_per_player_week": -2.62
           }
         }
       ],
@@ -6002,6 +6047,13 @@
               "excess_points": 9.5,
               "incoming_started_points": 0,
               "incoming_starts": 0
+            },
+            "18": {
+              "points_gain": -2.0,
+              "expected_gain": -0.4,
+              "excess_points": -1.6,
+              "incoming_started_points": 0,
+              "incoming_starts": 0
             }
           },
           "fingerprint": "2026-12-25T23:32:02.292713+00:00:17:114:502",
@@ -6026,12 +6078,12 @@
           "value_delta": 2.9,
           "outcome": {
             "status": "pending",
-            "observed_gameweeks": 1,
+            "observed_gameweeks": 2,
             "target_gameweeks": 4,
-            "points_gain": 9.0,
+            "points_gain": 7.0,
             "incoming_started_points": 0,
             "incoming_starts": 0,
-            "excess_points_per_player_week": 9.5
+            "excess_points_per_player_week": 3.95
           }
         },
         {
@@ -6084,7 +6136,15 @@
             "20": 0.0,
             "21": 0.0
           },
-          "observations": {},
+          "observations": {
+            "18": {
+              "points_gain": 4.0,
+              "expected_gain": 0.2,
+              "excess_points": 3.8,
+              "incoming_started_points": 14.0,
+              "incoming_starts": 1
+            }
+          },
           "fingerprint": "2026-12-28T18:15:53.214077+00:00:18:429:554",
           "captured_at": "2026-12-28T18:15:53.214077+00:00",
           "gameweek": 18,
@@ -6107,12 +6167,12 @@
           "value_delta": -7.6,
           "outcome": {
             "status": "pending",
-            "observed_gameweeks": 0,
+            "observed_gameweeks": 1,
             "target_gameweeks": 4,
-            "points_gain": null,
-            "incoming_started_points": null,
-            "incoming_starts": 0,
-            "excess_points_per_player_week": null
+            "points_gain": 4.0,
+            "incoming_started_points": 14.0,
+            "incoming_starts": 1,
+            "excess_points_per_player_week": 3.8
           }
         }
       ],
@@ -7409,6 +7469,13 @@
               "excess_points": -0.20000000000000018,
               "incoming_started_points": 4.0,
               "incoming_starts": 2
+            },
+            "18": {
+              "points_gain": -1.0,
+              "expected_gain": 2.5,
+              "excess_points": -3.5,
+              "incoming_started_points": 6.0,
+              "incoming_starts": 2
             }
           },
           "fingerprint": "2026-12-12T01:34:34.762737+00:00:15:127,156:591,94",
@@ -7444,13 +7511,13 @@
           ],
           "value_delta": 22.4,
           "outcome": {
-            "status": "pending",
-            "observed_gameweeks": 3,
+            "status": "complete",
+            "observed_gameweeks": 4,
             "target_gameweeks": 4,
-            "points_gain": 35.0,
-            "incoming_started_points": 42.0,
-            "incoming_starts": 6,
-            "excess_points_per_player_week": 4.82
+            "points_gain": 34.0,
+            "incoming_started_points": 48.0,
+            "incoming_starts": 8,
+            "excess_points_per_player_week": 3.17
           }
         },
         {
@@ -7474,6 +7541,13 @@
               "points_gain": 4.0,
               "expected_gain": 2.1,
               "excess_points": 1.9,
+              "incoming_started_points": 0,
+              "incoming_starts": 0
+            },
+            "18": {
+              "points_gain": 1.0,
+              "expected_gain": 2.4,
+              "excess_points": -1.4,
               "incoming_started_points": 0,
               "incoming_starts": 0
             }
@@ -7500,12 +7574,12 @@
           "value_delta": 8.4,
           "outcome": {
             "status": "pending",
-            "observed_gameweeks": 2,
+            "observed_gameweeks": 3,
             "target_gameweeks": 4,
-            "points_gain": 5.0,
+            "points_gain": 6.0,
             "incoming_started_points": 2.0,
             "incoming_starts": 1,
-            "excess_points_per_player_week": 0.4
+            "excess_points_per_player_week": -0.2
           }
         },
         {
@@ -7523,6 +7597,13 @@
               "expected_gain": 0.7,
               "excess_points": 0.30000000000000004,
               "incoming_started_points": 1.0,
+              "incoming_starts": 1
+            },
+            "18": {
+              "points_gain": 6.0,
+              "expected_gain": 0.7,
+              "excess_points": 5.3,
+              "incoming_started_points": 7.0,
               "incoming_starts": 1
             }
           },
@@ -7548,12 +7629,12 @@
           "value_delta": 7.7,
           "outcome": {
             "status": "pending",
-            "observed_gameweeks": 1,
+            "observed_gameweeks": 2,
             "target_gameweeks": 4,
-            "points_gain": 1.0,
-            "incoming_started_points": 1.0,
-            "incoming_starts": 1,
-            "excess_points_per_player_week": 0.3
+            "points_gain": 7.0,
+            "incoming_started_points": 8.0,
+            "incoming_starts": 2,
+            "excess_points_per_player_week": 2.8
           }
         },
         {
@@ -7565,7 +7646,15 @@
             "20": 1.8,
             "21": 1.8
           },
-          "observations": {},
+          "observations": {
+            "18": {
+              "points_gain": -1.0,
+              "expected_gain": 0.9,
+              "excess_points": -1.9,
+              "incoming_started_points": 0.0,
+              "incoming_starts": 1
+            }
+          },
           "fingerprint": "2026-12-28T18:15:53.214077+00:00:18:515:286",
           "captured_at": "2026-12-28T18:15:53.214077+00:00",
           "gameweek": 18,
@@ -7588,12 +7677,12 @@
           "value_delta": -9.8,
           "outcome": {
             "status": "pending",
-            "observed_gameweeks": 0,
+            "observed_gameweeks": 1,
             "target_gameweeks": 4,
-            "points_gain": null,
-            "incoming_started_points": null,
-            "incoming_starts": 0,
-            "excess_points_per_player_week": null
+            "points_gain": -1.0,
+            "incoming_started_points": 0.0,
+            "incoming_starts": 1,
+            "excess_points_per_player_week": -1.9
           }
         },
         {
@@ -7605,7 +7694,15 @@
             "20": 0.2,
             "21": -2.3
           },
-          "observations": {},
+          "observations": {
+            "18": {
+              "points_gain": -7.0,
+              "expected_gain": -0.1,
+              "excess_points": -6.9,
+              "incoming_started_points": 9.0,
+              "incoming_starts": 2
+            }
+          },
           "fingerprint": "2026-12-28T19:08:22.966187+00:00:18:229,534:233,388",
           "captured_at": "2026-12-28T19:08:22.966187+00:00",
           "gameweek": 18,
@@ -7640,12 +7737,12 @@
           "value_delta": 5.7,
           "outcome": {
             "status": "pending",
-            "observed_gameweeks": 0,
+            "observed_gameweeks": 1,
             "target_gameweeks": 4,
-            "points_gain": null,
-            "incoming_started_points": null,
-            "incoming_starts": 0,
-            "excess_points_per_player_week": null
+            "points_gain": -7.0,
+            "incoming_started_points": 9.0,
+            "incoming_starts": 2,
+            "excess_points_per_player_week": -3.45
           }
         }
       ],

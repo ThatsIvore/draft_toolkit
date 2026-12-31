@@ -1269,8 +1269,8 @@
     "status": "a",
     "owner_raw": null,
     "owner_entry_id": null,
-    "chance_next_round": 0,
-    "news": "Concussion - Expected back 2 Jan",
+    "chance_next_round": 75,
+    "news": "Concussion - 75% chance of playing",
     "news_added": "2026-12-23T12:00:06.636171Z"
   },
   {
@@ -2218,9 +2218,9 @@
     "status": "a",
     "owner_raw": null,
     "owner_entry_id": null,
-    "chance_next_round": 100,
-    "news": "",
-    "news_added": "2026-12-02T19:30:06.130822Z"
+    "chance_next_round": 75,
+    "news": "Ankle injury - 75% chance of playing",
+    "news_added": "2026-12-31T15:30:07.132035Z"
   },
   {
     "player_id": 314,
@@ -4480,9 +4480,9 @@
     "status": "a",
     "owner_raw": null,
     "owner_entry_id": null,
-    "chance_next_round": 100,
-    "news": "",
-    "news_added": "2026-11-27T15:30:06.231137Z"
+    "chance_next_round": 0,
+    "news": "Concussion - Expected back 5 Jan",
+    "news_added": "2026-12-31T16:00:06.890055Z"
   },
   {
     "player_id": 210,
