@@ -4160,19 +4160,6 @@
     "news_added": "2026-08-14T23:00:06.272027Z"
   },
   {
-    "player_id": 159,
-    "player": "Caicedo",
-    "club": "CHE",
-    "team_id": 6,
-    "position": "MID",
-    "status": "a",
-    "owner_raw": null,
-    "owner_entry_id": null,
-    "chance_next_round": 100,
-    "news": "",
-    "news_added": "2026-12-13T14:00:06.087368Z"
-  },
-  {
     "player_id": 506,
     "player": "Udogie",
     "club": "TOT",
@@ -7080,8 +7067,8 @@
     "status": "a",
     "owner_raw": null,
     "owner_entry_id": null,
-    "chance_next_round": 50,
-    "news": "Calf injury - 50% chance of playing",
+    "chance_next_round": 0,
+    "news": "Calf injury - Expected back 24 Jan",
     "news_added": "2026-12-20T16:00:07.509779Z"
   },
   {
@@ -7093,8 +7080,8 @@
     "status": "a",
     "owner_raw": null,
     "owner_entry_id": null,
-    "chance_next_round": 0,
-    "news": "Ankle injury - Expected back 2 Jan",
+    "chance_next_round": 50,
+    "news": "Ankle injury - 50% chance of playing",
     "news_added": "2026-12-18T15:00:07.016936Z"
   },
   {
@@ -7824,6 +7811,19 @@
     "chance_next_round": null,
     "news": "",
     "news_added": null
+  },
+  {
+    "player_id": 628,
+    "player": "Barcola",
+    "club": "LIV",
+    "team_id": 14,
+    "position": "MID",
+    "status": "l",
+    "owner_raw": null,
+    "owner_entry_id": null,
+    "chance_next_round": 75,
+    "news": "Leg injury - 75% chance of playing",
+    "news_added": "2026-12-30T22:00:07.108686Z"
   },
   {
     "player_id": 693,
@@ -8749,6 +8749,19 @@
     "news_added": null
   },
   {
+    "player_id": 159,
+    "player": "Caicedo",
+    "club": "CHE",
+    "team_id": 6,
+    "position": "MID",
+    "status": "o",
+    "owner_raw": 334397,
+    "owner_entry_id": 334397,
+    "chance_next_round": 100,
+    "news": "",
+    "news_added": "2026-12-13T14:00:06.087368Z"
+  },
+  {
     "player_id": 534,
     "player": "Hume",
     "club": "SUN",
@@ -9007,19 +9020,6 @@
     "chance_next_round": 100,
     "news": "",
     "news_added": "2026-10-25T17:00:10.080582Z"
-  },
-  {
-    "player_id": 628,
-    "player": "Barcola",
-    "club": "LIV",
-    "team_id": 14,
-    "position": "MID",
-    "status": "o",
-    "owner_raw": 334397,
-    "owner_entry_id": 334397,
-    "chance_next_round": 75,
-    "news": "Leg injury - 75% chance of playing",
-    "news_added": "2026-12-30T22:00:07.108686Z"
   },
   {
     "player_id": 649,

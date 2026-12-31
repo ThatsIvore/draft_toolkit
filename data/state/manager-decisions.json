@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-31T16:28:11.519746+00:00",
+  "updated_at": "2026-12-31T18:42:17.505576+00:00",
   "managers": {
     "307364": {
       "transactions": [
@@ -2285,6 +2285,46 @@
             "incoming_started_points": 3.0,
             "incoming_starts": 1,
             "excess_points_per_player_week": -0.6
+          }
+        },
+        {
+          "evaluation_version": 1,
+          "eligible": true,
+          "expected_gains": {
+            "19": 1.8,
+            "20": 2.4,
+            "21": 2.3,
+            "22": 1.4
+          },
+          "observations": {},
+          "fingerprint": "2026-12-31T18:42:17.505576+00:00:19:159:628",
+          "captured_at": "2026-12-31T18:42:17.505576+00:00",
+          "gameweek": 19,
+          "adds": [
+            {
+              "player_id": 159,
+              "player": "Caicedo",
+              "position": "MID",
+              "roster_score": 82.3
+            }
+          ],
+          "drops": [
+            {
+              "player_id": 628,
+              "player": "Barcola",
+              "position": "MID",
+              "roster_score": 58.5
+            }
+          ],
+          "value_delta": 23.8,
+          "outcome": {
+            "status": "pending",
+            "observed_gameweeks": 0,
+            "target_gameweeks": 4,
+            "points_gain": null,
+            "incoming_started_points": null,
+            "incoming_starts": 0,
+            "excess_points_per_player_week": null
           }
         }
       ],
@@ -12018,6 +12058,28 @@
       "from_team": "Free pool",
       "to_team": "Free pool",
       "captured_at": "2026-12-29T20:05:28.505163+00:00",
+      "gameweek": 19,
+      "source": "ownership snapshot"
+    },
+    {
+      "type": "add",
+      "player_id": 159,
+      "player": "Caicedo",
+      "club": "CHE",
+      "from_team": "Free pool",
+      "to_team": "My own Wirtz enemy",
+      "captured_at": "2026-12-31T18:42:17.505576+00:00",
+      "gameweek": 19,
+      "source": "ownership snapshot"
+    },
+    {
+      "type": "drop",
+      "player_id": 628,
+      "player": "Barcola",
+      "club": "LIV",
+      "from_team": "My own Wirtz enemy",
+      "to_team": "Free pool",
+      "captured_at": "2026-12-31T18:42:17.505576+00:00",
       "gameweek": 19,
       "source": "ownership snapshot"
     }
