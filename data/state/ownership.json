@@ -3518,8 +3518,8 @@
     "status": "a",
     "owner_raw": null,
     "owner_entry_id": null,
-    "chance_next_round": 75,
-    "news": "Thigh injury - 75% chance of playing",
+    "chance_next_round": 25,
+    "news": "Thigh injury - 25% chance of playing",
     "news_added": "2026-12-30T20:00:07.158787Z"
   },
   {
