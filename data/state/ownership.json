@@ -60,9 +60,9 @@
     "status": "a",
     "owner_raw": null,
     "owner_entry_id": null,
-    "chance_next_round": 100,
-    "news": "",
-    "news_added": "2026-08-20T14:00:07.949090Z"
+    "chance_next_round": 75,
+    "news": "Unspecified injury - 75% chance of playing",
+    "news_added": "2026-12-30T23:30:06.123149Z"
   },
   {
     "player_id": 64,
@@ -3323,8 +3323,8 @@
     "status": "a",
     "owner_raw": null,
     "owner_entry_id": null,
-    "chance_next_round": 0,
-    "news": "Suspended until 2 Jan",
+    "chance_next_round": 100,
+    "news": "",
     "news_added": "2026-12-21T21:30:05.731548Z"
   },
   {
@@ -5273,8 +5273,8 @@
     "status": "a",
     "owner_raw": null,
     "owner_entry_id": null,
-    "chance_next_round": 0,
-    "news": "Suspended until 2 Jan",
+    "chance_next_round": 100,
+    "news": "",
     "news_added": "2026-12-26T19:30:06.293423Z"
   },
   {
@@ -5312,8 +5312,8 @@
     "status": "a",
     "owner_raw": null,
     "owner_entry_id": null,
-    "chance_next_round": 75,
-    "news": "Unspecified injury - 75% chance of playing",
+    "chance_next_round": 50,
+    "news": "Unspecified injury - 50% chance of playing",
     "news_added": "2026-12-30T19:00:07.609742Z"
   },
   {
@@ -6807,9 +6807,9 @@
     "status": "a",
     "owner_raw": null,
     "owner_entry_id": null,
-    "chance_next_round": 100,
-    "news": "",
-    "news_added": "2026-11-26T21:00:06.487816Z"
+    "chance_next_round": 50,
+    "news": "Unspecified injury - 50% chance of playing",
+    "news_added": "2026-12-30T23:30:06.572698Z"
   },
   {
     "player_id": 613,
@@ -7819,6 +7819,32 @@
     "team_id": 11,
     "position": "DEF",
     "status": "a",
+    "owner_raw": null,
+    "owner_entry_id": null,
+    "chance_next_round": null,
+    "news": "",
+    "news_added": null
+  },
+  {
+    "player_id": 693,
+    "player": "Ezenwata",
+    "club": "CHE",
+    "team_id": 6,
+    "position": "FWD",
+    "status": "l",
+    "owner_raw": null,
+    "owner_entry_id": null,
+    "chance_next_round": null,
+    "news": "",
+    "news_added": null
+  },
+  {
+    "player_id": 694,
+    "player": "Kindon",
+    "club": "SUN",
+    "team_id": 20,
+    "position": "DEF",
+    "status": "l",
     "owner_raw": null,
     "owner_entry_id": null,
     "chance_next_round": null,
@@ -8887,8 +8913,8 @@
     "status": "o",
     "owner_raw": 339421,
     "owner_entry_id": 339421,
-    "chance_next_round": 75,
-    "news": "Thigh injury - 75% chance of playing",
+    "chance_next_round": 0,
+    "news": "Hamstring injury - Expected back 31 Jan",
     "news_added": "2026-12-26T19:00:06.575674Z"
   },
   {
