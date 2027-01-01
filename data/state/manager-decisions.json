@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-01T17:30:15.969996+00:00",
+  "updated_at": "2027-01-01T20:05:16.397725+00:00",
   "managers": {
     "307364": {
       "transactions": [
@@ -6255,6 +6255,46 @@
             "incoming_starts": 1,
             "excess_points_per_player_week": 3.8
           }
+        },
+        {
+          "evaluation_version": 1,
+          "eligible": true,
+          "expected_gains": {
+            "20": -0.9,
+            "21": -1.6,
+            "22": 0.5,
+            "23": 0.6
+          },
+          "observations": {},
+          "fingerprint": "2027-01-01T20:05:16.397725+00:00:20:539:230",
+          "captured_at": "2027-01-01T20:05:16.397725+00:00",
+          "gameweek": 20,
+          "adds": [
+            {
+              "player_id": 539,
+              "player": "O'Nien",
+              "position": "DEF",
+              "roster_score": 77.9
+            }
+          ],
+          "drops": [
+            {
+              "player_id": 230,
+              "player": "Branthwaite",
+              "position": "DEF",
+              "roster_score": 81.6
+            }
+          ],
+          "value_delta": -3.7,
+          "outcome": {
+            "status": "pending",
+            "observed_gameweeks": 0,
+            "target_gameweeks": 4,
+            "points_gain": null,
+            "incoming_started_points": null,
+            "incoming_starts": 0,
+            "excess_points_per_player_week": null
+          }
         }
       ],
       "lineups": {
@@ -12144,6 +12184,83 @@
       "to_team": "Vængir Júpíters",
       "captured_at": "2027-01-01T17:30:15.969996+00:00",
       "gameweek": 19,
+      "source": "ownership snapshot"
+    },
+    {
+      "type": "status_change",
+      "player_id": 57,
+      "player": "Petrović",
+      "club": "BOU",
+      "from_team": "Free pool",
+      "to_team": "Free pool",
+      "captured_at": "2027-01-01T20:05:16.397725+00:00",
+      "gameweek": 20,
+      "source": "ownership snapshot"
+    },
+    {
+      "type": "drop",
+      "player_id": 230,
+      "player": "Branthwaite",
+      "club": "EVE",
+      "from_team": "Weapon X",
+      "to_team": "Free pool",
+      "captured_at": "2027-01-01T20:05:16.397725+00:00",
+      "gameweek": 20,
+      "source": "ownership snapshot"
+    },
+    {
+      "type": "add",
+      "player_id": 539,
+      "player": "O'Nien",
+      "club": "SUN",
+      "from_team": "Free pool",
+      "to_team": "Weapon X",
+      "captured_at": "2027-01-01T20:05:16.397725+00:00",
+      "gameweek": 20,
+      "source": "ownership snapshot"
+    },
+    {
+      "type": "status_change",
+      "player_id": 628,
+      "player": "Barcola",
+      "club": "LIV",
+      "from_team": "Free pool",
+      "to_team": "Free pool",
+      "captured_at": "2027-01-01T20:05:16.397725+00:00",
+      "gameweek": 20,
+      "source": "ownership snapshot"
+    },
+    {
+      "type": "status_change",
+      "player_id": 693,
+      "player": "Ezenwata",
+      "club": "CHE",
+      "from_team": "Free pool",
+      "to_team": "Free pool",
+      "captured_at": "2027-01-01T20:05:16.397725+00:00",
+      "gameweek": 20,
+      "source": "ownership snapshot"
+    },
+    {
+      "type": "status_change",
+      "player_id": 694,
+      "player": "Kindon",
+      "club": "SUN",
+      "from_team": "Free pool",
+      "to_team": "Free pool",
+      "captured_at": "2027-01-01T20:05:16.397725+00:00",
+      "gameweek": 20,
+      "source": "ownership snapshot"
+    },
+    {
+      "type": "status_change",
+      "player_id": 695,
+      "player": "Scott",
+      "club": "SUN",
+      "from_team": "Free pool",
+      "to_team": "Free pool",
+      "captured_at": "2027-01-01T20:05:16.397725+00:00",
+      "gameweek": 20,
       "source": "ownership snapshot"
     }
   ]
