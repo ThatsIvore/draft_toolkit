@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-01T16:05:17.447150+00:00",
+  "updated_at": "2027-01-01T17:30:15.969996+00:00",
   "managers": {
     "307364": {
       "transactions": [
@@ -542,7 +542,8 @@
             "incoming_started_points": 0,
             "incoming_starts": 0,
             "excess_points_per_player_week": 2.12
-          }
+          },
+          "ended_gameweek": 19
         },
         {
           "evaluation_version": 1,
@@ -965,6 +966,46 @@
             "incoming_started_points": 2.0,
             "incoming_starts": 1,
             "excess_points_per_player_week": -1.1
+          }
+        },
+        {
+          "evaluation_version": 1,
+          "eligible": true,
+          "expected_gains": {
+            "19": 0.5,
+            "20": 0.8,
+            "21": -2.2,
+            "22": 0.2
+          },
+          "observations": {},
+          "fingerprint": "2027-01-01T17:30:15.969996+00:00:19:467:57",
+          "captured_at": "2027-01-01T17:30:15.969996+00:00",
+          "gameweek": 19,
+          "adds": [
+            {
+              "player_id": 467,
+              "player": "Sels",
+              "position": "GKP",
+              "roster_score": 76.8
+            }
+          ],
+          "drops": [
+            {
+              "player_id": 57,
+              "player": "Petrović",
+              "position": "GKP",
+              "roster_score": 83.3
+            }
+          ],
+          "value_delta": -6.5,
+          "outcome": {
+            "status": "pending",
+            "observed_gameweeks": 0,
+            "target_gameweeks": 4,
+            "points_gain": null,
+            "incoming_started_points": null,
+            "incoming_starts": 0,
+            "excess_points_per_player_week": null
           }
         }
       ],
@@ -12080,6 +12121,28 @@
       "from_team": "My own Wirtz enemy",
       "to_team": "Free pool",
       "captured_at": "2026-12-31T18:42:17.505576+00:00",
+      "gameweek": 19,
+      "source": "ownership snapshot"
+    },
+    {
+      "type": "drop",
+      "player_id": 57,
+      "player": "Petrović",
+      "club": "BOU",
+      "from_team": "Vængir Júpíters",
+      "to_team": "Free pool",
+      "captured_at": "2027-01-01T17:30:15.969996+00:00",
+      "gameweek": 19,
+      "source": "ownership snapshot"
+    },
+    {
+      "type": "add",
+      "player_id": 467,
+      "player": "Sels",
+      "club": "NFO",
+      "from_team": "Free pool",
+      "to_team": "Vængir Júpíters",
+      "captured_at": "2027-01-01T17:30:15.969996+00:00",
       "gameweek": 19,
       "source": "ownership snapshot"
     }

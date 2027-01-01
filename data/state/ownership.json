@@ -247,19 +247,6 @@
     "news_added": "2026-11-08T14:30:09.504002Z"
   },
   {
-    "player_id": 467,
-    "player": "Sels",
-    "club": "NFO",
-    "team_id": 18,
-    "position": "GKP",
-    "status": "a",
-    "owner_raw": null,
-    "owner_entry_id": null,
-    "chance_next_round": null,
-    "news": "",
-    "news_added": null
-  },
-  {
     "player_id": 251,
     "player": "Lecomte",
     "club": "FUL",
@@ -1698,8 +1685,8 @@
     "status": "a",
     "owner_raw": null,
     "owner_entry_id": null,
-    "chance_next_round": 75,
-    "news": "Unspecified injury - 75% chance of playing",
+    "chance_next_round": 50,
+    "news": "Hamstring injury - 50% chance of playing",
     "news_added": "2026-12-30T22:00:06.659890Z"
   },
   {
@@ -3519,7 +3506,7 @@
     "owner_raw": null,
     "owner_entry_id": null,
     "chance_next_round": 25,
-    "news": "Thigh injury - 25% chance of playing",
+    "news": "Hip injury - 25% chance of playing",
     "news_added": "2026-12-30T20:00:07.158787Z"
   },
   {
@@ -4233,9 +4220,9 @@
     "status": "a",
     "owner_raw": null,
     "owner_entry_id": null,
-    "chance_next_round": 100,
-    "news": "",
-    "news_added": "2026-08-15T16:00:07.590566Z"
+    "chance_next_round": 75,
+    "news": "Illness - 75% chance of playing",
+    "news_added": "2027-01-01T16:30:06.937651Z"
   },
   {
     "player_id": 240,
@@ -5260,9 +5247,9 @@
     "status": "a",
     "owner_raw": null,
     "owner_entry_id": null,
-    "chance_next_round": 100,
-    "news": "",
-    "news_added": "2026-12-26T19:30:06.293423Z"
+    "chance_next_round": 75,
+    "news": "Illness - 75% chance of playing",
+    "news_added": "2027-01-01T16:30:07.225323Z"
   },
   {
     "player_id": 451,
@@ -7813,6 +7800,19 @@
     "news_added": null
   },
   {
+    "player_id": 57,
+    "player": "Petrović",
+    "club": "BOU",
+    "team_id": 3,
+    "position": "GKP",
+    "status": "l",
+    "owner_raw": null,
+    "owner_entry_id": null,
+    "chance_next_round": null,
+    "news": "",
+    "news_added": null
+  },
+  {
     "player_id": 628,
     "player": "Barcola",
     "club": "LIV",
@@ -7886,6 +7886,19 @@
     "status": "o",
     "owner_raw": 336654,
     "owner_entry_id": 336654,
+    "chance_next_round": null,
+    "news": "",
+    "news_added": null
+  },
+  {
+    "player_id": 467,
+    "player": "Sels",
+    "club": "NFO",
+    "team_id": 18,
+    "position": "GKP",
+    "status": "o",
+    "owner_raw": 307364,
+    "owner_entry_id": 307364,
     "chance_next_round": null,
     "news": "",
     "news_added": null
@@ -8549,19 +8562,6 @@
     "status": "o",
     "owner_raw": 336654,
     "owner_entry_id": 336654,
-    "chance_next_round": null,
-    "news": "",
-    "news_added": null
-  },
-  {
-    "player_id": 57,
-    "player": "Petrović",
-    "club": "BOU",
-    "team_id": 3,
-    "position": "GKP",
-    "status": "o",
-    "owner_raw": 307364,
-    "owner_entry_id": 307364,
     "chance_next_round": null,
     "news": "",
     "news_added": null
