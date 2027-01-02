@@ -1,6 +1,6 @@
 {
   "schema_version": 4,
-  "captured_at": "2027-01-02T08:05:49.543920+00:00",
+  "captured_at": "2027-01-02T12:05:18.684772+00:00",
   "gameweek": 20,
   "scoring_gameweek": 19,
   "scoring_phase": "LIVE",
@@ -4212,18 +4212,18 @@
       "team_code": 1,
       "position": "DEF",
       "status": "a",
-      "chance_next_round": 75,
-      "news": "Unspecified injury - 75% chance of playing",
-      "availability_score": 75.0,
-      "expected_minutes": 22.5,
+      "chance_next_round": 100,
+      "news": "",
+      "availability_score": 100.0,
+      "expected_minutes": 30.0,
       "role_evidence": "MEDIUM",
-      "health_trend": "stable",
+      "health_trend": "improving",
       "recommendation": "PASS",
-      "roster_score": 42.9,
-      "stash_score": 34.7,
-      "waiver_action": "HOLD / WATCH",
+      "roster_score": 49.4,
+      "stash_score": 44.5,
+      "waiver_action": "CONSIDER",
       "waiver_drop_player": "Virgil",
-      "waiver_delta": -3.6,
+      "waiver_delta": 4.3,
       "lineup_role": null,
       "fixture_phase": "SCHEDULED",
       "transfer_record_id": null,
@@ -21941,7 +21941,7 @@
       "20": {
         "baseline": {
           "model": "v0.3",
-          "captured_at": "2027-01-02T08:05:49.543920+00:00",
+          "captured_at": "2027-01-02T12:05:18.684772+00:00",
           "captured_phase": "SCHEDULED",
           "calibration_eligible": true,
           "exclusion_reason": null,
@@ -22074,7 +22074,7 @@
         },
         "challenger": {
           "model": "v0.3",
-          "captured_at": "2027-01-02T08:05:49.543920+00:00",
+          "captured_at": "2027-01-02T12:05:18.684772+00:00",
           "captured_phase": "SCHEDULED",
           "calibration_eligible": true,
           "exclusion_reason": null,
@@ -22606,6 +22606,25 @@
         "decision_gameweek": 20,
         "first_seen": "2027-01-01T22:17:56.270889+00:00",
         "last_seen": "2027-01-01T22:17:56.270889+00:00",
+        "occurrences": 1,
+        "status": "active"
+      },
+      {
+        "kind": "availability",
+        "priority": "watch",
+        "title": "Martinez: availability improved",
+        "detail": "Availability Score 75 → 100 (+25).",
+        "badge": "↑ FIT",
+        "player_id": 419,
+        "player": "Martinez",
+        "club": "MUN",
+        "team_code": 1,
+        "position": "DEF",
+        "event_id": "3283f50857ab0090",
+        "stream": "availability:player:419",
+        "decision_gameweek": 20,
+        "first_seen": "2027-01-02T12:05:18.684772+00:00",
+        "last_seen": "2027-01-02T12:05:18.684772+00:00",
         "occurrences": 1,
         "status": "active"
       },
@@ -25035,7 +25054,9 @@
         ]
       }
     ],
-    "new_item_ids": [],
+    "new_item_ids": [
+      "3283f50857ab0090"
+    ],
     "changed_player_ids": [
       12,
       137,
@@ -25043,18 +25064,19 @@
       233,
       244,
       247,
+      419,
       543
     ],
     "summary": {
       "critical": 0,
       "important": 6,
-      "watch": 3,
+      "watch": 4,
       "info": 2
     },
     "active_summary": {
       "critical": 0,
       "important": 5,
-      "watch": 3,
+      "watch": 4,
       "info": 0
     },
     "note": "Updates persist for the current decision Gameweek; small score noise remains intentionally suppressed."

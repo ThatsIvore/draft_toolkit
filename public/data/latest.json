@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T08:05:49.543920+00:00",
+  "generated_at": "2027-01-02T12:05:18.684772+00:00",
   "league_id": "58312",
   "league_name": "SD13 Þeir síðustu urðu fyrstir",
   "current_gameweek": 19,
@@ -10,7 +10,7 @@
     "locked_count": 0,
     "tracked_players": 695,
     "ownership_changes": 0,
-    "injured_or_doubtful_count": 116
+    "injured_or_doubtful_count": 115
   },
   "my_squad": [
     {
@@ -34413,8 +34413,8 @@
       "team_code": 1,
       "position": "DEF",
       "status": "a",
-      "chance_next_round": 75,
-      "news": "Unspecified injury - 75% chance of playing",
+      "chance_next_round": 100,
+      "news": "",
       "news_added": "2026-12-07T15:00:06.115927Z",
       "event_points": 0,
       "total_points": 10,
@@ -34491,16 +34491,16 @@
         "baseline_score": 27.6,
         "fixture_score": 52.0,
         "future_fixture_score": 48.0,
-        "availability_score": 75.0,
+        "availability_score": 100.0,
         "post_return_fixture_score": null,
-        "stash_fixture_score": 31.2,
-        "start_probability": 25.0,
-        "expected_minutes": 22.5,
-        "usage_score": 25.0,
+        "stash_fixture_score": 48.0,
+        "start_probability": 33.3,
+        "expected_minutes": 30.0,
+        "usage_score": 33.3,
         "sample_confidence": 57.6,
         "role_evidence": "MEDIUM",
-        "floor_score": 41.9,
-        "upside_score": 40.1,
+        "floor_score": 49.0,
+        "upside_score": 48.9,
         "points_per_90": 2.21,
         "attack_returns_per_90": 0.04,
         "projection": {
@@ -34587,12 +34587,12 @@
           ]
         },
         "return_projection": null,
-        "injury_return_signal": "near-return",
+        "injury_return_signal": "fit",
         "expected_return": null,
         "expected_return_gameweek": null,
-        "health_trend": "stable",
-        "roster_score": 42.9,
-        "stash_score": 34.7,
+        "health_trend": "improving",
+        "roster_score": 49.4,
+        "stash_score": 44.5,
         "recommendation": "PASS",
         "recommendation_reason": "Current value does not justify using a roster spot."
       },
@@ -34602,28 +34602,36 @@
         "drop_player": "Virgil",
         "drop_club": "LIV",
         "position": "DEF",
-        "roster_delta": -4.8,
-        "immediate_delta": 8.4,
-        "future_delta": -12.1,
-        "floor_delta": -6.2,
-        "upside_delta": -10.7,
-        "combined_delta": -3.6,
+        "roster_delta": 1.7,
+        "immediate_delta": 16.9,
+        "future_delta": -2.3,
+        "floor_delta": 0.9,
+        "upside_delta": -1.9,
+        "combined_delta": 4.3,
         "confidence": "LOW",
         "preseason_guardrail": false,
-        "true_stash_candidate": true,
-        "action": "HOLD / WATCH",
-        "comparison_action": "KEEP ROSTER",
+        "true_stash_candidate": false,
+        "action": "CONSIDER",
+        "comparison_action": "CONSIDER",
         "policy_revision": "20261225.1",
-        "reason": "Overall improvement is below the priority threshold of 20 heuristic points. Comparison evidence is not HIGH. The move reduces the projected floor. The move reduces four-Gameweek roster value. Production baseline 27.6 versus 67.8: more than 5 points lower. Incoming player is not fully available. Expected minutes are below 65.",
+        "reason": "Overall improvement is below the priority threshold of 20 heuristic points. Comparison evidence is not HIGH. The move reduces four-Gameweek roster value. Production baseline 27.6 versus 67.8: more than 5 points lower. Expected minutes are below 65.",
         "priority_checks_failed": [
           "Overall improvement is below the priority threshold of 20 heuristic points.",
           "Comparison evidence is not HIGH.",
-          "The move reduces the projected floor.",
           "The move reduces four-Gameweek roster value.",
           "Production baseline 27.6 versus 67.8: more than 5 points lower.",
-          "Incoming player is not fully available.",
           "Expected minutes are below 65."
-        ]
+        ],
+        "projected_points_gain": {
+          "gameweeks": [
+            20,
+            21,
+            22,
+            23
+          ],
+          "next": 0.0,
+          "window": 0.0
+        }
       }
     },
     {
@@ -129109,198 +129117,6 @@
       }
     },
     {
-      "player_id": 419,
-      "player": "Martinez",
-      "club": "MUN",
-      "team_id": 16,
-      "team_code": 1,
-      "position": "DEF",
-      "status": "a",
-      "chance_next_round": 75,
-      "news": "Unspecified injury - 75% chance of playing",
-      "news_added": "2026-12-07T15:00:06.115927Z",
-      "event_points": 0,
-      "total_points": 10,
-      "minutes": 791,
-      "starts": 10,
-      "goals_scored": 0,
-      "assists": 0,
-      "clean_sheets": 0,
-      "bonus": 0,
-      "expected_goal_involvements": "1.17",
-      "form": "0.0",
-      "points_per_game": "0.9",
-      "expected_points_next": null,
-      "fixtures": [
-        {
-          "gameweek": 20,
-          "matches": [
-            {
-              "opponent_id": 17,
-              "opponent": "NEW",
-              "venue": "H",
-              "difficulty": 3,
-              "kickoff_time": "2027-01-07T20:00:00Z",
-              "started": false,
-              "finished": false
-            }
-          ]
-        },
-        {
-          "gameweek": 21,
-          "matches": [
-            {
-              "opponent_id": 2,
-              "opponent": "AVL",
-              "venue": "A",
-              "difficulty": 3,
-              "kickoff_time": "2027-01-16T17:30:00Z",
-              "started": false,
-              "finished": false
-            }
-          ]
-        },
-        {
-          "gameweek": 22,
-          "matches": [
-            {
-              "opponent_id": 14,
-              "opponent": "LIV",
-              "venue": "H",
-              "difficulty": 4,
-              "kickoff_time": "2027-01-24T16:30:00Z",
-              "started": false,
-              "finished": false
-            }
-          ]
-        },
-        {
-          "gameweek": 23,
-          "matches": [
-            {
-              "opponent_id": 4,
-              "opponent": "BRE",
-              "venue": "A",
-              "difficulty": 4,
-              "kickoff_time": "2027-02-01T20:00:00Z",
-              "started": false,
-              "finished": false
-            }
-          ]
-        }
-      ],
-      "intelligence": {
-        "model": "v0.6.2",
-        "baseline_score": 27.6,
-        "fixture_score": 52.0,
-        "future_fixture_score": 48.0,
-        "availability_score": 75.0,
-        "post_return_fixture_score": null,
-        "stash_fixture_score": 31.2,
-        "start_probability": 25.0,
-        "expected_minutes": 22.5,
-        "usage_score": 25.0,
-        "sample_confidence": 57.6,
-        "role_evidence": "MEDIUM",
-        "floor_score": 41.9,
-        "upside_score": 40.1,
-        "points_per_90": 2.21,
-        "attack_returns_per_90": 0.04,
-        "projection": {
-          "model": "calibrated-v1-2025-2026",
-          "base": 2.194,
-          "home": 0.422,
-          "difficulty": -0.779,
-          "match_minutes": 82.06,
-          "minutes_reliability": 0.9161
-        },
-        "historical_prior_active": true,
-        "recent_match_evidence": {
-          "version": "v1",
-          "status": "available",
-          "score": 50.0,
-          "grade": null,
-          "adjustment": 0.0,
-          "confidence": 0.0,
-          "completed_gameweeks": 4,
-          "appearances": 0,
-          "minutes": 0,
-          "starts": 0,
-          "gameweeks": [
-            {
-              "gameweek": 18,
-              "minutes": 0,
-              "starts": 0,
-              "points": 0,
-              "bonus": 0,
-              "bps": 0,
-              "xg": 0.0,
-              "xa": 0.0,
-              "xgi": 0.0,
-              "defensive_contribution": 0,
-              "played": false,
-              "grade_score": null,
-              "grade": null
-            },
-            {
-              "gameweek": 17,
-              "minutes": 0,
-              "starts": 0,
-              "points": 0,
-              "bonus": 0,
-              "bps": 0,
-              "xg": 0.0,
-              "xa": 0.0,
-              "xgi": 0.0,
-              "defensive_contribution": 0,
-              "played": false,
-              "grade_score": null,
-              "grade": null
-            },
-            {
-              "gameweek": 16,
-              "minutes": 0,
-              "starts": 0,
-              "points": 0,
-              "bonus": 0,
-              "bps": 0,
-              "xg": 0.0,
-              "xa": 0.0,
-              "xgi": 0.0,
-              "defensive_contribution": 0,
-              "played": false,
-              "grade_score": null,
-              "grade": null
-            },
-            {
-              "gameweek": 15,
-              "minutes": 0,
-              "starts": 0,
-              "points": 0,
-              "bonus": 0,
-              "bps": 0,
-              "xg": 0.0,
-              "xa": 0.0,
-              "xgi": 0.0,
-              "defensive_contribution": 0,
-              "played": false,
-              "grade_score": null,
-              "grade": null
-            }
-          ]
-        },
-        "return_projection": null,
-        "injury_return_signal": "near-return",
-        "expected_return": null,
-        "expected_return_gameweek": null,
-        "health_trend": "stable",
-        "roster_score": 42.9,
-        "stash_score": 34.7,
-        "recommendation": "PASS",
-        "recommendation_reason": "Current value does not justify using a roster spot."
-      }
-    },
-    {
       "player_id": 233,
       "player": "Mykolenko",
       "club": "EVE",
@@ -145918,7 +145734,7 @@
       "monitor": 4,
       "dated_returns": 2,
       "decision_count": 6,
-      "active_watch_count": 110,
+      "active_watch_count": 109,
       "transfer_alerts": 0,
       "early_pickups": 0
     },
@@ -173446,7 +173262,7 @@
       "20": {
         "baseline": {
           "model": "v0.3",
-          "captured_at": "2027-01-02T08:05:49.543920+00:00",
+          "captured_at": "2027-01-02T12:05:18.684772+00:00",
           "captured_phase": "SCHEDULED",
           "calibration_eligible": true,
           "exclusion_reason": null,
@@ -173579,7 +173395,7 @@
         },
         "challenger": {
           "model": "v0.3",
-          "captured_at": "2027-01-02T08:05:49.543920+00:00",
+          "captured_at": "2027-01-02T12:05:18.684772+00:00",
           "captured_phase": "SCHEDULED",
           "calibration_eligible": true,
           "exclusion_reason": null,
@@ -174800,6 +174616,25 @@
         "decision_gameweek": 20,
         "first_seen": "2027-01-01T22:17:56.270889+00:00",
         "last_seen": "2027-01-01T22:17:56.270889+00:00",
+        "occurrences": 1,
+        "status": "active"
+      },
+      {
+        "kind": "availability",
+        "priority": "watch",
+        "title": "Martinez: availability improved",
+        "detail": "Availability Score 75 → 100 (+25).",
+        "badge": "↑ FIT",
+        "player_id": 419,
+        "player": "Martinez",
+        "club": "MUN",
+        "team_code": 1,
+        "position": "DEF",
+        "event_id": "3283f50857ab0090",
+        "stream": "availability:player:419",
+        "decision_gameweek": 20,
+        "first_seen": "2027-01-02T12:05:18.684772+00:00",
+        "last_seen": "2027-01-02T12:05:18.684772+00:00",
         "occurrences": 1,
         "status": "active"
       },
@@ -177229,7 +177064,9 @@
         ]
       }
     ],
-    "new_item_ids": [],
+    "new_item_ids": [
+      "3283f50857ab0090"
+    ],
     "changed_player_ids": [
       12,
       137,
@@ -177237,18 +177074,19 @@
       233,
       244,
       247,
+      419,
       543
     ],
     "summary": {
       "critical": 0,
       "important": 6,
-      "watch": 3,
+      "watch": 4,
       "info": 2
     },
     "active_summary": {
       "critical": 0,
       "important": 5,
-      "watch": 3,
+      "watch": 4,
       "info": 0
     },
     "note": "Updates persist for the current decision Gameweek; small score noise remains intentionally suppressed."
